@@ -524,3 +524,46 @@ footer a:focus-visible,.hero a:focus-visible{outline-color:#f3c98a}
    expands the tap area without changing line layout */
 @media(max-width:640px){.sec-head p a,.sec-head li a,.section p a,.split p a,.page-body p a,.why-box p a,main td a{padding-top:10px;padding-bottom:10px}}
 @media(max-width:640px){.contact-card{padding:22px}.contact-line a{font-size:.92rem}}
+
+/* ---- queue34 job1 13 Dec 2026: CSP stage 2, inline style attributes -> utility classes ----
+   Every former style="..." value (32 distinct) is one utility below, verbatim.
+   Selector is doubled (.u-x.u-x = specificity 0,2,0) and this block is last in
+   the file, so each utility wins exactly where the inline style used to win
+   (e.g. .crisis-item .big color, .page-body h2 margin, .foot-final a color,
+   .crisis-grid 3 columns even under the 860px media query, as inline did).
+   No !important: the learn-page certificate is shown by JS setting
+   box.style.display='block' (CSSOM), which must keep overriding .u-cert-box.
+   Honeypot inputs use .u-hidden; no rule sets display on them, so they stay
+   hidden. Do not add new inline style attributes: CSP style-src-attr is 'none'. */
+.u-hidden.u-hidden{display:none}
+.u-mb8.u-mb8{margin:0 0 8px}
+.u-mt12-w340.u-mt12-w340{margin-top:12px;max-width:340px}
+.u-white-bold-mb10.u-white-bold-mb10{color:#fff;font-weight:700;margin-bottom:10px}
+.u-white-bold.u-white-bold{color:#fff;font-weight:700}
+.u-minw560.u-minw560{min-width:560px}
+.u-display-135.u-display-135{font-family:'Fraunces',Georgia,serif;font-size:1.35rem;font-weight:900}
+.u-mt16.u-mt16{margin-top:16px}
+.u-w100.u-w100{width:100%}
+.u-founder-img.u-founder-img{max-width:320px;width:100%;height:auto;border-radius:12px}
+.u-mt18.u-mt18{margin-top:18px}
+.u-crisis-top.u-crisis-top{border-top:3px solid #e07f13;padding-top:18px}
+.u-big-num.u-big-num{font-family:'Fraunces',Georgia,serif;font-size:clamp(2.2rem,4vw,3rem);font-weight:900;color:var(--ink);line-height:1}
+.u-m10-8-fs105.u-m10-8-fs105{margin:10px 0 8px;font-size:1.05rem}
+.u-mt26.u-mt26{margin-top:26px}
+.u-sec-56-110.u-sec-56-110{padding-top:56px;padding-bottom:110px}
+.u-sec-8-56.u-sec-8-56{padding-top:8px;padding-bottom:56px}
+.u-mt66.u-mt66{margin-top:66px}
+.u-amber-light.u-amber-light{color:#f3c98a}
+.u-amber-light-bold.u-amber-light-bold{color:#f3c98a;font-weight:700}
+.u-h66.u-h66{height:66px}
+.u-pt56.u-pt56{padding-top:56px}
+.u-mt66-pb76.u-mt66-pb76{margin-top:66px;padding-bottom:76px}
+.u-mt06em.u-mt06em{margin-top:.6em}
+.u-mt8.u-mt8{margin-top:8px}
+.u-ink2-mt4.u-ink2-mt4{color:var(--ink2);margin-top:4px}
+.u-grid3.u-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.u-why-light.u-why-light{margin-top:44px;border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;background:var(--bg2)}
+.u-display-140-mb10.u-display-140-mb10{font-family:'Fraunces',Georgia,serif;font-size:1.4rem;font-weight:900;margin-bottom:10px}
+.u-m0.u-m0{margin:0}
+.u-display-145.u-display-145{font-family:'Fraunces',Georgia,serif;font-size:1.45rem;font-weight:900}
+.u-cert-box.u-cert-box{border:2px solid var(--line,#ccc);padding:24px;display:none}
