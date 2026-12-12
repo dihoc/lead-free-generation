@@ -1,0 +1,4 @@
+Contact: mailto:contact@leadfreegeneration.org
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, vi
+Canonical: https://leadfreegeneration.org/.well-known/security.txt
