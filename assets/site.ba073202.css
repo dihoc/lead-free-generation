@@ -618,3 +618,66 @@ nav.links a.cta{margin-left:6px;padding:10px 14px}
 /* Articles/News prominence without amber underline (thay bao 13 Dec 2026 16:37) */
 nav.links a.nav-articles,.mobile-menu a.nav-articles{font-weight:800;color:var(--green2);border:0;box-shadow:none;text-decoration:none;background:none}
 nav.links a.nav-articles:hover,nav.links a.nav-articles:active,.mobile-menu a.nav-articles:hover,.mobile-menu a.nav-articles:active{border:0;box-shadow:none;text-decoration:none;background:none}
+
+/* ---- header two-row, no-overlap by construction (13 Dec 2026 17:09) ----
+   Root cause of the recurring overlap: the one-row header needs ~1403px
+   (EN; more in fr/ru) but .nav-in was capped at 1360px, so at EVERY width
+   above the 1240px hamburger breakpoint the nowrap nav overflowed its
+   flex box leftwards over the brand and cut the tagline. Raising the
+   breakpoint alone cannot fix a capped container. Structural fix:
+   brand + search/CTA on row 1, the 9 nav links on their own row 2
+   (grid areas, separate rows => overlap is impossible), hamburger
+   below 1280px. Tagline is shown in full at every width (wraps under
+   the brand name on narrow screens, never hidden, never cut).
+   DOM (build.py): .brand | nav.links (links only) | .header-actions
+   (search + CTA) | .menu-btn. This block is last and wins over the
+   earlier one-row/1240px rules above; do not re-add a one-row header. */
+.nav-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"brand . actions" "nav nav nav";align-items:center;column-gap:16px;row-gap:2px;max-width:1220px;padding:10px 22px 4px}
+.brand{grid-area:brand;flex:none;min-width:0}
+.brand-text{display:flex;flex-direction:column;min-width:0}
+.brand .b-name{display:block;white-space:nowrap;font-size:1.08rem}
+.brand .b-tag{display:block;white-space:nowrap;font-size:.66rem;line-height:1.35}
+nav.links{grid-area:nav;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 2px;margin:0;min-width:0;border-top:1px solid var(--line);padding-top:2px}
+nav.links a{white-space:nowrap;font-size:.87rem;padding:8px 7px}
+.has-sub>a{padding-left:8px;white-space:nowrap}
+.sub-btn{min-width:24px}
+.header-actions{grid-area:actions;display:flex;align-items:center;gap:10px;justify-self:end;min-width:0}
+.header-actions .header-search{margin:0}
+.header-actions .header-search input{width:170px}
+.header-actions a.cta{background:var(--amber);color:#fff;padding:11px 20px;border-radius:999px;font-weight:800;text-decoration:none;white-space:nowrap;min-height:44px;display:inline-flex;align-items:center;font-size:.9rem}
+@media (prefers-color-scheme: dark){.header-actions a.cta{color:#1a1206}}
+.header-actions a.cta:hover{filter:brightness(1.06)}
+.menu-btn{grid-area:menu;margin:0}
+@media(min-width:1280px){html{scroll-padding-top:122px}section{scroll-margin-top:122px}}
+@media(max-width:1279px){
+  .nav-in{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand actions menu";padding:10px 18px}
+  nav.links{display:none}
+  .menu-btn{display:inline-flex}
+  .header-actions .header-search{display:none}
+  .brand .b-tag{white-space:normal}
+  html{scroll-padding-top:92px}section{scroll-margin-top:92px}
+}
+@media(max-width:640px){
+  .cta-full{display:none}
+  .cta-short{display:inline}
+}
+@media(max-width:480px){
+  .nav-in{padding:8px 12px;column-gap:8px}
+  .brand{gap:7px}
+  .brand img{width:28px;height:28px}
+  .brand .b-name{font-size:.92rem}
+  .brand .b-tag{font-size:.6rem;letter-spacing:.02em}
+  .header-actions a.cta{padding:9px 12px;font-size:.82rem}
+}
+@media(max-width:560px){
+  /* CTA lives in the hamburger menu here; brand+tagline keep full room */
+  .header-actions{display:none}
+}
+@media(max-width:374px){
+  .brand .b-name{font-size:.88rem}
+}
+/* Articles/News: bold green, no amber streak/underline in any state */
+nav.links a.nav-articles,.mobile-menu a.nav-articles,
+nav.links a.nav-articles:hover,nav.links a.nav-articles:active,nav.links a.nav-articles:focus-visible,
+nav.links a.nav-articles[aria-current],.mobile-menu a.nav-articles:hover,.mobile-menu a.nav-articles:active{
+  font-weight:800;color:var(--green2);border:0;box-shadow:none;text-decoration:none;background:none}
