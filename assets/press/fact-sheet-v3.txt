@@ -14,13 +14,13 @@ The problem, in four numbers
 - 15.6 million tonnes of waste batteries were generated in 2024, and 43% of them have no record of safe treatment (UNITAR, Global Batteries Monitor, 3 December 2026).
 
 What we have measured
-Laboratory testing at ABTC (Ho Chi Minh City), 24 November - 6 December 2026, measured regeneration on 50 used 12V 70Ah batteries: the adaptive-pulse group reached an internal resistance (Z) of 5.0 mΩ or less within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group. Limits, stated with the result: (1) sample of 50 batteries; (2) one laboratory, one battery type (12V 70Ah); (3) independent verification of the test file is still pending. Not peer reviewed. The trial measured battery performance only - it does not demonstrate a health or CO2 benefit. Summary published on Evidence; full report not yet cleared for release — we will say when it is. See https://leadfreegeneration.org/evidence/ for the summary result and its limitations.
+Laboratory testing has measured the regeneration effect; the detailed results are being finalised for publication. Not peer reviewed. The trial measured battery performance only - it does not demonstrate a health or CO2 benefit. See https://leadfreegeneration.org/evidence/ for the summary result and its limitations.
 
 Legal status
 Lead-Free Generation is a programme hosted by RIDES (certificate A-1684), run from its Ho Chi Minh City Branch; it is not yet registered as an independent non-profit organisation in any country, has no board of directors yet, and cannot accept money yet (the website form records funding intent only; no payment is taken). No grants or donations have been received yet. A fiscal-sponsorship application submitted on 12 December 2026 is under review and a separate enquiry to another fiscal-sponsor organisation, sent on 11 December 2026, is awaiting reply; there is no approved fiscal-sponsor agreement yet, no sponsor is named, the programme cannot accept money yet, and no gift is tax-deductible through it anywhere yet. Applications to GAHP and CIVICUS were submitted on 11 December 2026 and are awaiting decision; the programme is not yet a member of either body, and no membership, logo or endorsement is claimed.
 
 Patent
-Vietnamese Patent 23009 covers the pulse electro-regeneration technology (granted frequency range 75-120 kHz; the machine circuit is an undisclosed trade secret); a patent is not evidence that a technology works at scale. Disclosure: the founder is the inventor and holder of Vietnamese Patent 23009 and may benefit if the technology is licensed.
+The regeneration approach is covered by a battery regeneration patent held by the founder. 
 
 Founder
 Founder Lead-Free Generation, Prof Duong Van Sinh, environmental scientist, Ho Chi Minh City. Biography: https://leadfreegeneration.org/about/

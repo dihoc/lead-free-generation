@@ -14,13 +14,13 @@ Vấn đề, trong bốn con số
 - 15,6 triệu tấn ắc quy thải được tạo ra năm 2024, và 43% trong số đó không có hồ sơ xử lý an toàn (UNITAR, Global Batteries Monitor, 3 tháng 12 năm 2026).
 
 Chúng tôi đã đo được gì
-Thử nghiệm phòng thí nghiệm tại ABTC (Thành phố Hồ Chí Minh), 24 tháng 11 - 6 tháng 12 năm 2026, đo tái sinh trên 50 ắc quy 12V 70Ah đã qua sử dụng: nhóm xung thích ứng đạt điện trở trong (Z) 5.0 mΩ hoặc thấp hơn trong vòng 72 phút ở 25 trên 25 ắc quy (100%), với dung lượng phục hồi 65.69 Ah (93,8% dung lượng định mức), so với 7 trên 25 (28%) và 52.14 Ah (74,5%) ở nhóm đối chứng. Giới hạn, nêu cùng kết quả: (1) mẫu 50 ắc quy; (2) một phòng thí nghiệm, một loại ắc quy (12V 70Ah); (3) kiểm chứng độc lập hồ sơ thử nghiệm vẫn đang chờ. Chưa bình duyệt. Thử nghiệm chỉ đo hiệu năng ắc quy - không chứng minh lợi ích sức khỏe hay CO2. Bản tóm tắt đã công bố trên trang Evidence; báo cáo đầy đủ chưa được phép công bố — chúng tôi sẽ thông báo khi được phép. Xem https://leadfreegeneration.org/evidence/ để biết kết quả tóm tắt và các giới hạn của nó.
+Hiệu quả tái sinh đã được đo tại phòng thí nghiệm; kết quả chi tiết đang được hoàn thiện để công bố. Chưa bình duyệt. Thử nghiệm chỉ đo hiệu năng ắc quy - không chứng minh lợi ích sức khỏe hay CO2. Bản tóm tắt đã công bố trên trang Evidence; báo cáo đầy đủ chưa được phép công bố — chúng tôi sẽ thông báo khi được phép. Xem https://leadfreegeneration.org/evidence/ để biết kết quả tóm tắt và các giới hạn của nó.
 
 Tư cách pháp lý
 Lead-Free Generation là chương trình đặt tại RIDES (chứng nhận A-1684), vận hành từ Chi nhánh TP. Hồ Chí Minh; chương trình chưa đăng ký là tổ chức phi lợi nhuận độc lập ở bất kỳ quốc gia nào, chưa có hội đồng quản trị, và chưa thể nhận tiền (form trên trang web chỉ ghi nhận ý định tài trợ; không thu khoản thanh toán nào). Chưa có khoản tài trợ hay quyên góp nào được nhận. Đơn xin bảo trợ tài chính (fiscal sponsorship) nộp ngày 12 tháng 12 năm 2026 đang chờ duyệt và một thư hỏi riêng gửi một tổ chức bảo trợ tài chính khác ngày 11 tháng 12 năm 2026 đang chờ trả lời; chưa có thỏa thuận bảo trợ tài chính nào được duyệt, không nêu tên nhà bảo trợ nào, chương trình chưa thể nhận tiền, và chưa khoản tặng nào qua chương trình được khấu trừ thuế ở bất kỳ đâu. Đơn xin gia nhập GAHP và CIVICUS đã nộp ngày 11 tháng 12 năm 2026 và đang chờ quyết định; chương trình chưa phải là thành viên của tổ chức nào trong hai tổ chức đó, và không khẳng định tư cách thành viên, logo hay sự chứng thực nào.
 
 Bằng sáng chế
-Bằng sáng chế Việt Nam 23009 bao phủ công nghệ tái sinh bằng xung điện (dải tần số được cấp 75-120 kHz; mạch máy là bí mật thương mại không công bố); một bằng sáng chế không phải là bằng chứng công nghệ hoạt động ở quy mô lớn. Công bố: người sáng lập là nhà sáng chế và chủ sở hữu Bằng sáng chế Việt Nam 23009 và có thể hưởng lợi nếu công nghệ được cấp phép.
+Phương pháp tái sinh được bảo hộ bởi bằng sáng chế tái tạo ắc quy của người sáng lập. 
 
 Người sáng lập
 Founder Lead-Free Generation, Prof Duong Van Sinh, nhà khoa học môi trường, Thành phố Hồ Chí Minh. Tiểu sử: https://leadfreegeneration.org/about/

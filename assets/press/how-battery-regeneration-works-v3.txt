@@ -24,9 +24,9 @@ Regeneration, as Lead-Free Generation describes it, has four steps.
 
 1. Test. The battery is inspected and measured before anything is done to it. Its voltage, its internal resistance — a measure of battery health, where lower is better — and its capacity are recorded. This first test matters because it decides whether the battery is a candidate for regeneration at all. A battery with a cracked or leaking case, a swollen or damaged body, or missing acid is not a candidate. It goes straight to a licensed recycler.
 
-2. Restore. A candidate battery is treated with a controlled series of electrical pulses. The pulses are delivered by a machine built for the purpose, following the method protected by Vietnamese Patent No. 23009, held by Prof Duong Van Sinh. The patent covers the method. The design of the machine itself is not published: the circuit is an undisclosed trade secret, and this article does not describe it. What matters for the reader is the principle, not the wiring: the battery is treated electrically, in place, without being opened up, and without the acid being removed or replaced.
+2. Restore. A candidate battery is treated with a controlled series of electrical pulses. The regeneration approach is covered by a battery regeneration patent held by the founder. The patent covers the method. The design of the machine itself is not published: the circuit is an undisclosed trade secret, and this article does not describe it. What matters for the reader is the principle, not the wiring: the battery is treated electrically, in place, without being opened up, and without the acid being removed or replaced.
 
-3. Verify. After treatment, the battery is measured again, using the same tests as before. A battery is only counted as regenerated if its measurements meet a fixed standard — in the laboratory work described below, that standard was an internal resistance of 5.0 milliohms (mΩ) or less, reached within 72 minutes, together with a measured recovered capacity. A battery that does not meet the standard is not returned to service.
+3. Verify. After treatment, the battery is measured again, using the same tests as before. Laboratory testing has measured the regeneration effect; the detailed results are being finalised for publication. A battery that does not meet the standard is not returned to service.
 
 4. Return to service. A battery that passes verification goes back to use — for example, in a vehicle or a back-up power system. It is still a used battery, and it will still reach the end of its life one day. When it does, it must be collected and recycled safely. Regeneration delays that day; it does not remove it.
 
@@ -42,28 +42,28 @@ But regeneration is not a cure-all either. Not every battery can be regenerated.
 
 What has actually been measured
 
-The only regeneration results Lead-Free Generation has measured so far come from one laboratory test. In Run 1, carried out at ABTC in Ho Chi Minh City between 24 November and 6 December 2026, 50 used 12-volt, 70-amp-hour (Ah) batteries were divided into two groups of 25. One group received the adaptive-pulse treatment; the other, a control group, did not.
+The only regeneration results Lead-Free Generation has measured so far come from one laboratory test. 
 
 The results, received 10 December 2026, were:
 
-- In the adaptive-pulse group, 25 of 25 batteries (100%) reached an internal resistance of 5.0 mΩ or less within 72 minutes, with a recovered capacity of 65.69 Ah (93.8% of rated capacity).
-- In the control group, 7 of 25 batteries (28%) reached the same standard, with a recovered capacity of 52.14 Ah (74.5%).
-These are measured results from one laboratory, one battery type, and 50 batteries. Independent verification of the test file is still pending before these results are used in any filing, and no peer-reviewed study of the programme's own has been published yet. The results show that the treated batteries performed better in this test. They do not, by themselves, prove how many batteries could be regenerated in real workshops, how long regenerated batteries last in service, or how many children would be protected. Those are separate questions, and they need separate evidence.
+
+
+Independent verification of the test file is still pending before these results are used in any filing, and no peer-reviewed study of the programme's own has been published yet. The results show that the treated batteries performed better in this test. They do not, by themselves, prove how many batteries could be regenerated in real workshops, how long regenerated batteries last in service, or how many children would be protected. Those are separate questions, and they need separate evidence.
 
 What the programme aims to do — and what it has not done
 
-Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. To be clear about where things stand today: 0 batteries have been regenerated in service under the programme yet (the ABTC work above was a laboratory test, not in-service regeneration), 0 children have been screened, and 0 country pilot partnerships have been signed (BatteryLife2 (India) is listed as first Country Representative under an agreement reported by the founder and the company (company-reported); 0 country pilot partners signed). The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
+Lead-Free Generation's targets are to regenerate 1,000,000 batteries by 2030 and to avoid 500,000 tonnes of carbon dioxide equivalent (CO₂e) by 2030. These are targets, not results. The programme is hosted by RIDES and is not yet a registered non-profit. No grants have been received.
 
 That honesty is part of the point. A battery that is genuinely restored and verified is a real, useful thing — but the claim only means something if the testing is real, the standard is fixed in advance, and the failures are reported alongside the successes. That is the standard this programme holds itself to, and the standard against which its future results should be judged.
 
 Sources
 
-- ABTC test report, Run 1 + A/B 50 batteries (24 November – 6 December 2026), received 10 December 2026. Summary published on Evidence; full report not yet cleared for release — we will say when it is.
+
 - UNICEF and Pure Earth, The Toxic Truth: Children's Exposure to Lead Pollution and the Promise of Prevention (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Lead-Free Generation, Evidence page and Sources page, leadfreegeneration.org.
 
 About Lead-Free Generation
-Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. A Vietnamese environmental scientist, R&D director and inventor of the pulse electro-regeneration technology behind Vietnamese Patent 23009, he leads a programme hosted by RIDES, an existing Vietnamese legal entity, working toward independent registration; it is not yet registered independently. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
+Founder Lead-Free Generation, Prof Duong Van Sinh, founded Lead-Free Generation in 2026. More: leadfreegeneration.org · Press contact: contact@leadfreegeneration.org
 
 ---
 Source: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0

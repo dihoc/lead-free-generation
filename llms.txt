@@ -4,7 +4,7 @@
 
 ## What this initiative is
 
-- An international initiative. Founder Lead-Free Generation, Prof Duong Van Sinh, environmental scientist; holder of Vietnamese Patent No. 23009 (lead-acid battery regeneration); author of *Lead — The Silent Poison*. ORCID: https://orcid.org/0009-0000-7223-0188
+- An international initiative. The regeneration approach is covered by a battery regeneration patent held by the founder. ORCID: https://orcid.org/0009-0000-7223-0188
 - Not yet a registered non-profit organisation in any country. Until registration is complete it is hosted by RIDES, an existing Vietnamese legal entity, which hosts and signs partnership agreements on its behalf.
 - Tagline: "Keeping Lead Out of Children's Blood".
 - Contact: contact@leadfreegeneration.org
@@ -27,10 +27,10 @@
 
 ## What has actually been measured
 
-- Laboratory testing at ABTC (Ho Chi Minh City), 24 November – 6 December 2026, on 50 used 12V 70Ah batteries: the adaptive-pulse group reached internal resistance Z ≤ 5.0 mΩ within 72 minutes in 25 of 25 batteries (100%), with recovered capacity 65.69 Ah (93.8% of rated capacity), compared with 7 of 25 (28%) and 52.14 Ah (74.5%) in the control group.
-- Limits: sample size 50 batteries; one laboratory; one battery type (12V 70Ah); independent verification of the test file is still pending.
+Laboratory testing has measured the regeneration effect; the detailed results are being finalised for publication. 
+
 - In Đông Mai village, Viet Nam, a clean-up and education programme cut the median blood lead level of children under six by 67% — from 40.4 to 13.3 µg/dL (Ericson et al., 2018).
-- The regeneration method is covered by Vietnamese Patent No. 23009. The method, not the machine circuit, is shared with country partners — the machine circuit remains an undisclosed trade secret.
+The method, not the machine circuit, is shared with country partners — the machine circuit remains an undisclosed trade secret.
 
 ## Current status (12 December 2026)
 
@@ -46,7 +46,7 @@
 - [Regeneration network](https://leadfreegeneration.org/what-we-do/regeneration-network/): training and certification for workshops.
 - [Testing & child health](https://leadfreegeneration.org/what-we-do/testing-child-health/): planned child-health testing, and its conditions.
 - [Country partnerships](https://leadfreegeneration.org/what-we-do/country-partnerships/): how the partnership model works.
-- [Evidence](https://leadfreegeneration.org/evidence/): measured results only — ABTC 2026, Đông Mai, and the global figures, each labelled measured, target or modelled estimate.
+- [Evidence](https://leadfreegeneration.
 - [Where we work](https://leadfreegeneration.org/where-we-work/): country partners so far (none yet) and how to apply to become the first.
 - [Transparency](https://leadfreegeneration.org/transparency/): the rules the initiative binds itself to; every future grant will be published.
 - [Child safeguarding](https://leadfreegeneration.org/safeguarding/): interim child safeguarding policy v0.1.
