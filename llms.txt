@@ -610,8 +610,6 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/updates/chelation-what-it-can-and-cannot-do/
 - https://leadfreegeneration.org/updates/finger-prick-lead-testing/
 - https://leadfreegeneration.org/updates/protecting-children-from-lead-at-home/
-- https://leadfreegeneration.org/updates/esg-and-used-lead-acid-batteries/
-- https://leadfreegeneration.org/updates/carbon-credits-and-battery-regeneration/
 - https://leadfreegeneration.org/updates/lead-in-spices-cosmetics-and-traditional-medicines/
 - https://leadfreegeneration.org/updates/the-global-scale-of-childhood-lead-poisoning/
 - https://leadfreegeneration.org/updates/battery-waste-at-scale/
@@ -701,3 +699,5 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/updates/regeneration-reconditioning-desulphation/
 - https://leadfreegeneration.org/updates/what-makes-pulse-regeneration-different/
 - https://leadfreegeneration.org/updates/how-safe-is-battery-regeneration/
+- https://leadfreegeneration.org/updates/esg-and-used-lead-acid-batteries/
+- https://leadfreegeneration.org/updates/carbon-credits-and-battery-regeneration/
