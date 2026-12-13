@@ -38,6 +38,11 @@ function redirectBack(request, ok, newsletter) {
   let url;
   try {
     url = new URL(request.headers.get("Referer") || "https://leadfreegeneration.org/contact/");
+    // Open-redirect guard (full review 13 Dec 2026): only ever redirect
+    // back to this site, never to a host supplied in the Referer header.
+    if (url.protocol !== "https:" || url.hostname !== "leadfreegeneration.org") {
+      url = new URL("https://leadfreegeneration.org/contact/");
+    }
   } catch (e) {
     url = new URL("https://leadfreegeneration.org/contact/");
   }
@@ -136,7 +141,7 @@ export async function onRequestPost(context) {
       + "<p><strong>Preferred language for our reply:</strong> " + esc(language) + "</p>";
   } else {
     subject = "New message via leadfreegeneration.org contact form"
-      + (category ? " — " + category : "");
+      + (category ? " — " + category.replace(/[\r\n]+/g, " ") : "");
     text = [
       "I am writing as: " + category,
       "Preferred language for our reply: " + language,
