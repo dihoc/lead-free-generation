@@ -34,7 +34,7 @@ Fourth, do not call 5 µg/dL a “safe level”. It is an action level: WHO's 20
 
 How to write it
 
-Write it like this: “An estimated up to 815 million children aged 19 and under worldwide — roughly one in three — have blood lead levels at or above 5 µg/dL, the level at which WHO says action is required; 5 µg/dL is not a safety threshold (WHO/IHME modelled estimate, October 2026).” Keep “estimated”, “up to”, the age range, the threshold, the source and date; if space forces a cut, cut “one in three”, not “estimated”.
+Write it like this: “An estimated up to 815 million children aged 19 and under worldwide — roughly one in three — have blood lead levels at or above 5 µg/dL, the level at which WHO says action is required; 5 µg/dL is a reference level, not a safety threshold (WHO/IHME modelled estimate, October 2026).” Keep “estimated”, “up to”, the age range, the threshold, the source and date; if space forces a cut, cut “one in three”, not “estimated”.
 
 What we do not claim
 

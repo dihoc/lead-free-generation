@@ -24,7 +24,7 @@ Myth 2: "Only children near smelters and factories are at risk"
 
 Children who live near smelters and informal battery recycling sites are at high risk — that is real, and it is why Lead-Free Generation exists. But they are far from the only children at risk.
 
-Lead reaches children through many routes: paint and dust in older homes, lead pipes and solder in drinking water, contaminated soil, food grown or stored in lead-glazed pottery, and traditional medicines and cosmetics. In the United States, the most common source of childhood lead exposure is lead-based paint in homes built before 1978, according to the US Environmental Protection Agency (EPA). Globally, 815 million children — roughly one in three — have blood lead levels of 5 µg/dL or more (WHO/IHME estimate, October 2026). A problem that touches one child in three cannot be confined to a few factory towns.
+Lead reaches children through many routes: paint and dust in older homes, lead pipes and solder in drinking water, contaminated soil, food grown or stored in lead-glazed pottery, and traditional medicines and cosmetics. In the United States, the most common source of childhood lead exposure is lead-based paint in homes built before 1978, according to the US Environmental Protection Agency (EPA). Globally, up to 815 million children aged 19 and under — roughly one in three — have blood lead levels of 5 µg/dL or more (WHO/IHME modelled estimate, October 2026); 5 µg/dL is a reference level, not a safety threshold. A problem that touches one child in three cannot be confined to a few factory towns.
 
 Myth 3: "You can tell by looking at a child"
 
@@ -57,7 +57,7 @@ Myths about lead are not harmless misunderstandings. A parent who believes a lit
 Sources
 
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026): 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME modelled estimate, October 2026): up to 815 million children aged 19 and under with blood lead at or above 5 µg/dL; 5 µg/dL is a reference level, not a safety threshold.
 - Institute for Health Metrics and Evaluation / Global Burden of Disease 2023, via WHO lead fact sheet (updated 10 June 2026): more than 3.5 million deaths globally in 2023 attributed to lead exposure, primarily cardiovascular effects.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021).
 - Rogan, W. J., Dietrich, K. N., Ware, J. H., et al., "The effect of chelation therapy with succimer on neuropsychological development in children exposed to lead," New England Journal of Medicine 344(19): 1421–1426 (2001).

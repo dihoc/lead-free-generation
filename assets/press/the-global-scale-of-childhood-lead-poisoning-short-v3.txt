@@ -9,13 +9,13 @@ Short version (600-800 words) of the full article; figures and sources unchanged
 
 ---
 
-815 million children — roughly one child in three — carry lead in their blood at levels that call for action. This article sets out the size of the problem, in numbers, and what those numbers mean.
+Up to 815 million children aged 19 and under — roughly one child in three — carry lead in their blood at or above 5 µg/dL, a reference level, not a safety threshold (WHO/IHME modelled estimate, October 2026). This article sets out the size of the problem, in numbers, and what those numbers mean.
 
 “Behind a figure such as 815 million children are individual homes, workshops and batteries; our work starts with the battery in front of us.” — Prof Duong Van Sinh, founder of Lead-Free Generation
 
 One child in three
 
-The headline figure is this: 815 million children worldwide — roughly one in three — have blood lead levels of 5 micrograms per decilitre (µg/dL) or more (WHO/IHME estimate, October 2026). That figure is an estimate, not a count of children individually tested — no country has tested every child. The 5 µg/dL line is not a "safe" level. The World Health Organization states that there is no level of lead exposure known to be without harmful effects, and its 2021 clinical guideline recommends that the source of exposure should be identified and action taken to reduce or end it for anyone at or above 5 µg/dL (WHO, 2021; WHO, 2025). Below that level, harm is still possible: WHO notes that blood lead concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children.
+The headline figure is this: up to 815 million children aged 19 and under worldwide — roughly one in three — have blood lead levels of 5 micrograms per decilitre (µg/dL) or more (WHO/IHME modelled estimate, October 2026); 5 µg/dL is a reference level, not a safety threshold. That figure is an estimate, not a count of children individually tested — no country has tested every child. The 5 µg/dL line is not a "safe" level. The World Health Organization states that there is no level of lead exposure known to be without harmful effects, and its 2021 clinical guideline recommends that the source of exposure should be identified and action taken to reduce or end it for anyone at or above 5 µg/dL (WHO, 2021; WHO, 2025). Below that level, harm is still possible: WHO notes that blood lead concentrations as low as 3.5 µg/dL have been associated with reduced intelligence in children.
 
 765 million IQ points lost
 
@@ -29,7 +29,7 @@ Sources
 - UNICEF and Pure Earth, The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020) — nearly half of affected children in South Asia; up to 50% of lead-acid batteries in low- and middle-income countries recycled informally; more than 12 million informal recyclers.
 - World Bank (2023), reported via Pure Earth — 765 million IQ points lost by children under five to lead in 2019, about 95% in low- and middle-income countries; lead exposure cost about USD 6 trillion in 2019, 6.9% of global GDP (modelled estimate).
 - World Health Organization, Lead poisoning and health (fact sheet, October 2025) — no level of lead exposure known to be without harmful effects; children absorb four to five times as much lead as adults from an ingested dose; lead permanently affects brain development, IQ, attention and educational attainment.
-- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026) — 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME modelled estimate, October 2026) — up to 815 million children aged 19 and under with blood lead at or above 5 µg/dL; 5 µg/dL is a reference level, not a safety threshold.
 - World Health Organization, Guideline for clinical management of exposure to lead (2021) — identify and end the source of exposure at blood lead of 5 µg/dL or more.
 
 About Lead-Free Generation

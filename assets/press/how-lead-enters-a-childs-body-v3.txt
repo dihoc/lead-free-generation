@@ -52,14 +52,14 @@ Exposure can begin before a child is born. Lead stored in a mother's bones can b
 
 What this means for a family
 
-No single route explains every child's exposure, and in most places several routes act together: dust on the floor, soil in the yard, water from an old pipe, air from a nearby workshop. 815 million children worldwide — roughly one in three — have blood lead levels of 5 µg/dL or more, the level at which WHO says action is required (WHO/IHME estimate, October 2026).
+No single route explains every child's exposure, and in most places several routes act together: dust on the floor, soil in the yard, water from an old pipe, air from a nearby workshop. Up to 815 million children aged 19 and under worldwide — roughly one in three — have blood lead levels of 5 µg/dL or more (WHO/IHME modelled estimate, October 2026); 5 µg/dL is a reference level, not a safety threshold.
 
 The practical lesson follows the routes. Because lead enters by swallowing and breathing, the protections are concrete: keep dust down with damp cleaning, wash children's hands and faces often (ATSDR, 2007), keep them from playing in contaminated soil, find out whether your water pipes contain lead, and keep children away from smelting, battery breaking and paint stripping. And because the dose is daily, the most important step is always the same: find the source and stop it.
 
 Sources
 
 - World Health Organization. Lead poisoning and health (fact sheet, October 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME estimate, October 2026): 815 million children with blood lead at or above 5 µg/dL.
+- World Health Organization / Institute for Health Metrics and Evaluation (WHO/IHME modelled estimate, October 2026): up to 815 million children aged 19 and under with blood lead at or above 5 µg/dL; 5 µg/dL is a reference level, not a safety threshold.
 - UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - Agency for Toxic Substances and Disease Registry (ATSDR), US Centers for Disease Control and Prevention. ToxFAQs: Lead (2007).
 

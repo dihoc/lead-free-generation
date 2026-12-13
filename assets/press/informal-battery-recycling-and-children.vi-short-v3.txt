@@ -29,7 +29,7 @@ Nguồn
 
 - UNICEF and Pure Earth. The Toxic Truth: Children's exposure to lead pollution undermines a generation of potential (2020). https://www.unicef.org/reports/toxic-truth-childrens-exposure-to-lead-pollution-2020
 - World Health Organization. Lead poisoning and health (tờ thông tin, tháng 10 năm 2025). https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health
-- World Health Organization / Institute for Health Metrics and Evaluation (ước tính WHO/IHME, tháng 10 năm 2026): 815 triệu trẻ em có nồng độ chì trong máu từ 5 µg/dL trở lên.
+- World Health Organization / Institute for Health Metrics and Evaluation (ước tính mô hình WHO/IHME, tháng 10 năm 2026): có tới 815 triệu trẻ em từ 19 tuổi trở xuống có nồng độ chì trong máu từ 5 µg/dL trở lên; 5 µg/dL là mức tham chiếu, không phải ngưỡng an toàn.
 - Ericson, B. và cộng sự (2018). Đông Mai, Việt Nam: chương trình làm sạch và giáo dục của Pure Earth/CECD (2013–2015); nồng độ chì trong máu trung vị của trẻ em dưới sáu tuổi giảm 67%, từ 40,4 xuống 13,3 µg/dL. https://pubmed.ncbi.nlm.nih.gov/29154175/
 - United Nations Institute for Training and Research (UNITAR). Global Batteries Monitor (3 tháng 12 năm 2026). https://unitar.org/about/news-stories/press/unitar-documents-huge-surge-waste-batteries-evs-renewables-digital-technologies-boom
 - Lead-Free Generation. What we do and Transparency (10 tháng 12 năm 2026): mục tiêu chương trình và số liệu đã kiểm chứng. https://leadfreegeneration.org

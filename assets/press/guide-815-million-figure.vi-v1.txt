@@ -34,7 +34,7 @@ Thứ tư, đừng gọi 5 µg/dL là “mức an toàn”. Đó là ngưỡng h
 
 Viết thế nào cho đúng
 
-Hãy viết như thế này: “Ước tính 815 triệu trẻ em trên thế giới — khoảng một trong ba trẻ — có nồng độ chì trong máu từ 5 µg/dL trở lên, mức WHO nói phải hành động (ước tính WHO/IHME, tháng 10/2026).” Giữ chữ “ước tính”, ngưỡng, nguồn và ngày; nếu phải cắt vì thiếu chỗ, cắt “một trong ba trẻ”, đừng cắt “ước tính”.
+Hãy viết như thế này: “Ước tính có tới 815 triệu trẻ em từ 19 tuổi trở xuống trên thế giới — khoảng một trong ba trẻ — có nồng độ chì trong máu từ 5 µg/dL trở lên; 5 µg/dL là mức tham chiếu, không phải ngưỡng an toàn (ước tính mô hình WHO/IHME, tháng 10/2026).” Giữ chữ “ước tính”, “có tới”, độ tuổi, ngưỡng, nguồn và ngày; nếu phải cắt vì thiếu chỗ, cắt “một trong ba trẻ”, đừng cắt “ước tính”.
 
 Điều chúng tôi không khẳng định
 
@@ -43,7 +43,7 @@ Hướng dẫn này không tái tạo mô hình của WHO hay IHME, và chúng t
 Nguồn
 
 - UNICEF và Pure Earth, The Toxic Truth (2020) — khoảng 800 triệu trẻ em ở mức từ 5 µg/dL trở lên (mô hình IHME); gần một nửa ở Nam Á; khoảng 90% ở các nước thu nhập thấp và trung bình.
-- Tổ chức Y tế Thế giới / Viện Đo lường và Đánh giá Sức khỏe (ước tính WHO/IHME, tháng 10/2026) — 815 triệu trẻ em có chì trong máu từ 5 µg/dL trở lên.
+- Tổ chức Y tế Thế giới / Viện Đo lường và Đánh giá Sức khỏe (ước tính mô hình WHO/IHME, tháng 10/2026) — có tới 815 triệu trẻ em từ 19 tuổi trở xuống có chì trong máu từ 5 µg/dL trở lên; 5 µg/dL là mức tham chiếu, không phải ngưỡng an toàn.
 - Tổ chức Y tế Thế giới, Hướng dẫn quản lý lâm sàng phơi nhiễm chì (2021) — xác định và chấm dứt nguồn phơi nhiễm ở mức chì trong máu từ 5 µg/dL trở lên.
 - Tổ chức Y tế Thế giới, Nhiễm độc chì và sức khỏe (tờ thông tin, tháng 10/2025) — không có mức an toàn đã biết; 3,5 µg/dL liên quan tới giảm trí tuệ ở trẻ em.
 - Viện Đo lường và Đánh giá Sức khỏe, Gánh nặng Bệnh tật Toàn cầu 2023, qua tờ thông tin chì của WHO (cập nhật 10 tháng 6 năm 2026) — hơn 3,5 triệu ca tử vong năm 2023 do phơi nhiễm chì.

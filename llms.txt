@@ -12,7 +12,7 @@
 
 ## The problem
 
-- 815 million children worldwide — roughly one child in three — have blood lead levels at or above 5 µg/dL (WHO, October 2026 release). There is no known safe level of lead exposure (WHO).
+- Up to 815 million children aged 19 and under worldwide — roughly one child in three — have blood lead levels at or above 5 µg/dL (WHO/IHME modelled estimate, October 2026); 5 µg/dL is a reference level, not a safety threshold. There is no known safe level of lead exposure (WHO).
 - Children under five lost 765 million IQ points to lead in 2019, about 95% of them in low- and middle-income countries (World Bank, 2023, via Pure Earth).
 - Lead exposure cost about $6 trillion globally in 2019 — 6.9% of world GDP (World Bank, 2023).
 - More than 3.5 million deaths globally in 2023 were attributed to lead exposure, primarily cardiovascular effects (IHME / Global Burden of Disease 2023, via WHO lead fact sheet, updated 10 June 2026).
