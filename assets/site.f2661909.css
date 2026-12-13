@@ -596,3 +596,27 @@ nav.links a.nav-articles{font-weight:800;box-shadow:inset 0 -3px 0 var(--amber)}
   .brand .b-name{font-size:.82rem}
   nav.links a.cta{padding:9px 10px;font-size:.8rem}
 }
+
+/* ---- header one-row compact + hero gap 13 Dec 2026 16:35 ---- */
+.nav-in{flex-wrap:nowrap;max-width:1360px;padding:10px 18px;gap:8px}
+.brand .b-name{font-size:1.02rem}
+.brand .b-tag{font-size:.62rem}
+nav.links{flex-wrap:nowrap;gap:0}
+nav.links a{white-space:nowrap;font-size:.86rem;padding:8px 7px}
+.has-sub>a{padding-left:7px}
+.sub-btn{min-width:22px}
+.header-search{margin-left:6px;gap:4px}
+.header-search input{width:118px;padding:8px 10px}
+.header-search button{padding:8px 11px}
+nav.links a.cta{margin-left:6px;padding:10px 14px}
+.hero-in{padding:52px 22px 68px}
+@media(min-width:1025px){html{scroll-padding-top:84px}section{scroll-margin-top:84px}}
+@media(max-width:1240px){
+  nav.links>a:not(.cta),nav.links .has-sub,nav.links .header-search{display:none}
+  .menu-btn{display:inline-flex;margin-left:8px}
+  .brand .b-tag{display:none}
+}
+@media(max-width:760px){.hero-in{padding:36px 18px 52px}}
+/* Articles/News prominence without amber underline (thay bao 13 Dec 2026 16:37) */
+nav.links a.nav-articles{font-weight:800;color:var(--green2);box-shadow:none}
+.mobile-menu a.nav-articles{font-weight:800;color:var(--green2);box-shadow:none}
