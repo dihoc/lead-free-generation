@@ -40,6 +40,14 @@
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
 
+/assets/icon-192.png
+  ! Cache-Control
+  Cache-Control: public, max-age=14400, must-revalidate
+
+/assets/icon-512.png
+  ! Cache-Control
+  Cache-Control: public, max-age=14400, must-revalidate
+
 /assets/founder-*
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
