@@ -31,6 +31,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
 
+/assets/mask-icon.svg
+  ! Cache-Control
+  Cache-Control: public, max-age=14400, must-revalidate
+
 /assets/favicon-32.png
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
