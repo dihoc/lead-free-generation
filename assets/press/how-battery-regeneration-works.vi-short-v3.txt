@@ -23,7 +23,7 @@ Bốn bước: kiểm tra, phục hồi, xác minh, đưa trở lại sử dụn
 
 Những gì thực sự đã được đo lường
 
-Kết quả tái sinh duy nhất mà Lead-Free Generation đã đo lường cho đến nay đến từ một thử nghiệm phòng thí nghiệm. Một nhóm nhận xử lý xung thích ứng; nhóm còn lại, nhóm đối chứng, thì không.
+Kết quả tái sinh duy nhất mà Lead-Free Generation đã đo lường cho đến nay đến từ một thử nghiệm phòng thí nghiệm.
 
 Kết quả, nhận được ngày 10 tháng 12 năm 2026, là:
 
