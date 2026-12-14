@@ -70,7 +70,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Data](https://leadfreegeneration.org/data/): the data hub we plan to build; no dataset published yet.
 - [Policies](https://leadfreegeneration.org/policy/): child safeguarding v0.1 published; four more policies not yet published.
 - [Donor pack](https://leadfreegeneration.org/get-involved/donor-pack/): five planned funds, all unfunded, all costs to be confirmed.
-- [Updates](https://leadfreegeneration.org/updates/): 101 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
+- [Updates](https://leadfreegeneration.org/updates/): 119 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
 - [Sources](https://leadfreegeneration.org/sources/): every figure on the site, with its source, date and reference year.
 - [Privacy](https://leadfreegeneration.org/privacy/): the site has no server and stores nothing; how the contact form works.
 - [Terms of use](https://leadfreegeneration.org/terms/): how content may be shared; targets are targets, not results.
@@ -701,3 +701,21 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/updates/how-safe-is-battery-regeneration/
 - https://leadfreegeneration.org/updates/esg-and-used-lead-acid-batteries/
 - https://leadfreegeneration.org/updates/carbon-credits-and-battery-regeneration/
+- https://leadfreegeneration.org/updates/invitation-to-microfinance-and-livelihood-organisations/
+- https://leadfreegeneration.org/updates/invitation-to-housing-associations-and-social-landlords/
+- https://leadfreegeneration.org/updates/invitation-to-sports-and-outdoor-recreation-organisations/
+- https://leadfreegeneration.org/updates/invitation-to-corporate-social-responsibility-teams/
+- https://leadfreegeneration.org/updates/invitation-to-occupational-health-professionals/
+- https://leadfreegeneration.org/updates/invitation-to-translators-and-language-communities/
+- https://leadfreegeneration.org/updates/how-to-read-a-lead-acid-battery-label-and-date-code/
+- https://leadfreegeneration.org/updates/lead-in-pvc-and-vinyl-products/
+- https://leadfreegeneration.org/updates/monitoring-lead-in-air-near-smelters-and-recyclers/
+- https://leadfreegeneration.org/updates/how-blood-lead-surveillance-systems-work/
+- https://leadfreegeneration.org/updates/lead-safe-demolition/
+- https://leadfreegeneration.org/updates/lead-in-candle-wicks-incense-and-ritual-items/
+- https://leadfreegeneration.org/updates/dominican-republic-haina/
+- https://leadfreegeneration.org/updates/uruguay-montevideo/
+- https://leadfreegeneration.org/updates/armenia-alaverdi/
+- https://leadfreegeneration.org/updates/lead-and-hearing/
+- https://leadfreegeneration.org/updates/alice-hamilton-and-industrial-lead-poisoning/
+- https://leadfreegeneration.org/updates/news-brief-eu-lead-gunshot-restriction/
