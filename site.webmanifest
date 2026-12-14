@@ -13,6 +13,44 @@
   "display": "standalone",
   "background_color": "#14532d",
   "theme_color": "#14532d",
+  "shortcuts": [
+    {
+      "name": "Toolkit & education",
+      "short_name": "Toolkit",
+      "url": "/toolkit/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Articles / News",
+      "short_name": "Articles",
+      "url": "/updates/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "url": "/contact/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "/assets/icon-192.png",
