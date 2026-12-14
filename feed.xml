@@ -6,6 +6,9 @@
   <atom:link href="https://leadfreegeneration.org/feed.xml" rel="self" type="application/rss+xml" />
   <description>Plain-language explainers on childhood lead poisoning from Lead-Free Generation.</description>
   <language>en</language>
+  <copyright>© 2026 Lead-Free Generation. Content may be shared with attribution.</copyright>
+  <category>Childhood lead poisoning</category>
+  <ttl>1440</ttl>
   <image>
     <url>https://leadfreegeneration.org/assets/icon-512.png</url>
     <title>Lead-Free Generation — Updates</title>
