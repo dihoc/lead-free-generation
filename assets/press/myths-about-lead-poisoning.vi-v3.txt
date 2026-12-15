@@ -1,16 +1,16 @@
 Những ngộ nhận về nhiễm độc chì
 
-Lead-Free Generation - bài viết cho báo đăng lại
+Lead-Free Generation Organization - bài viết cho báo đăng lại
 Phiên bản: 11 tháng 12 năm 2026
 Đăng lần đầu: https://leadfreegeneration.org/updates/myths-about-lead-poisoning/
 Giấy phép: CC BY 4.0 - đăng lại miễn phí, kể cả trên báo thương mại, toàn bộ hoặc một phần. Dòng ghi nguồn in kèm bài:
-Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+Nguồn: Lead-Free Generation Organization (leadfreegeneration.org), CC BY 4.0
 
 ---
 
 Nhiễm độc chì bị hiểu lầm rộng rãi. Một số niềm tin phổ biến nhất về nó là sai — và những niềm tin sai nguy hiểm, vì chúng ngăn các gia đình hành động. Đây là sáu ngộ nhận, và những sự thật đã công bố sửa chúng.
 
-“Ngộ nhận nguy hiểm nhất là cho rằng một ít chì thì không sao. Không có mức nào được biết là an toàn cho trẻ, vì vậy phòng ngừa không thể chờ đến khi bệnh hiện rõ.” — Prof Duong Van Sinh, người sáng lập Lead-Free Generation
+“Ngộ nhận nguy hiểm nhất là cho rằng một ít chì thì không sao. Không có mức nào được biết là an toàn cho trẻ, vì vậy phòng ngừa không thể chờ đến khi bệnh hiện rõ.” — Prof Duong Van Sinh, người sáng lập Lead-Free Generation Organization
 
 Ngộ nhận 1: "Một ít chì thì vô hại"
 
@@ -22,7 +22,7 @@ Tổ chức Y tế Thế giới (WHO) nêu, trong tờ thông tin về nhiễm �
 
 Ngộ nhận 2: "Chỉ trẻ gần lò nấu chảy và nhà máy mới có nguy cơ"
 
-Trẻ sống gần lò nấu chảy và điểm tái chế ắc quy thủ công có nguy cơ cao — điều đó là thật, và đó là lý do Lead-Free Generation tồn tại. Nhưng các em còn xa mới là những trẻ duy nhất có nguy cơ.
+Trẻ sống gần lò nấu chảy và điểm tái chế ắc quy thủ công có nguy cơ cao — điều đó là thật, và đó là lý do Lead-Free Generation Organization tồn tại. Nhưng các em còn xa mới là những trẻ duy nhất có nguy cơ.
 
 Chì đến với trẻ qua nhiều con đường: sơn và bụi trong nhà cũ, ống dẫn và chất hàn chì trong nước uống, đất nhiễm bẩn, thực phẩm trồng hoặc cất trong đồ gốm tráng men chì, và thuốc truyền thống, mỹ phẩm. Ở Hoa Kỳ, nguồn phơi nhiễm chì ở trẻ em phổ biến nhất là sơn chứa chì trong nhà xây trước năm 1978, theo Cơ quan Bảo vệ Môi trường Hoa Kỳ (EPA). Trên toàn cầu, có tới 815 triệu trẻ em từ 19 tuổi trở xuống — khoảng một trong ba em — có nồng độ chì trong máu từ 5 µg/dL trở lên (ước tính mô hình WHO/IHME, tháng 10/2026); 5 µg/dL là mức tham chiếu, không phải ngưỡng an toàn. Một vấn đề chạm tới một trong ba trẻ em không thể bị giới hạn trong vài thị trấn nhà máy.
 
@@ -46,7 +46,7 @@ Nó chưa được giải quyết. Hơn 3,5 triệu ca tử vong trên toàn c�
 
 Ngộ nhận 6: "Dưới 5 µg/dL, trẻ an toàn"
 
-Con số 5 µg/dL xuất hiện khắp nơi trong công việc về chì, và nó thường bị hiểu lầm. Đó là ngưỡng WHO dùng để kích hoạt hành động: từ 5 µg/dL trở lên, tìm nguồn và ngăn phơi nhiễm (WHO, 2021). Lead-Free Generation dùng cùng con số 5 µg/dL làm ngưỡng chuyển tuyến của mình: chương trình sàng lọc, tư vấn và chuyển tuyến trẻ tới chăm sóc y tế; chương trình không chẩn đoán hay điều trị.
+Con số 5 µg/dL xuất hiện khắp nơi trong công việc về chì, và nó thường bị hiểu lầm. Đó là ngưỡng WHO dùng để kích hoạt hành động: từ 5 µg/dL trở lên, tìm nguồn và ngăn phơi nhiễm (WHO, 2021). Lead-Free Generation Organization dùng cùng con số 5 µg/dL làm ngưỡng chuyển tuyến của mình: chương trình sàng lọc, tư vấn và chuyển tuyến trẻ tới chăm sóc y tế; chương trình không chẩn đoán hay điều trị.
 
 Nhưng 5 µg/dL không phải là mức an toàn, và không cơ quan nào trình bày nó như vậy. Ở Hoa Kỳ, CDC dùng giá trị tham chiếu chì trong máu 3,5 µg/dL cho trẻ em, cập nhật năm 2021 — và CDC nêu rõ giá trị này không dựa trên sức khỏe và không phải là tiêu chuẩn quản lý. Nó đơn giản là mức mà trên đó một đứa trẻ có nhiều chì trong máu hơn 97,5% trẻ em Mỹ từ 1 đến 5 tuổi. Nói cách khác, nó là một dấu mốc thống kê, không phải ranh giới giữa an toàn và không an toàn.
 
@@ -68,8 +68,8 @@ Nguồn
 - US Environmental Protection Agency, Protect Your Family from Exposures to Lead (2026).
 - US Centers for Disease Control and Prevention / Agency for Toxic Substances and Disease Registry, Lead exposure and toxicity: information for health care professionals.
 
-Giới thiệu Lead-Free Generation
-Founder Lead-Free Generation, Prof Duong Van Sinh, đã sáng lập Lead-Free Generation năm 2026. Phương pháp tái sinh được bảo hộ bởi bằng sáng chế tái tạo ắc quy của người sáng lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
+Giới thiệu Lead-Free Generation Organization
+Founder Lead-Free Generation, Prof Duong Van Sinh, đã sáng lập Lead-Free Generation Organization năm 2026. Phương pháp tái sinh được bảo hộ bởi bằng sáng chế tái tạo ắc quy của người sáng lập. Tìm hiểu thêm: leadfreegeneration.org · Liên hệ báo chí: contact@leadfreegeneration.org
 
 ---
-Nguồn: Lead-Free Generation (leadfreegeneration.org), CC BY 4.0
+Nguồn: Lead-Free Generation Organization (leadfreegeneration.org), CC BY 4.0

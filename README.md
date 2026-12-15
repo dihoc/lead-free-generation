@@ -1,4 +1,4 @@
-# Lead-Free Generation
+# Lead-Free Generation Organization
 
 Public website for Prof Duong Van Sinh's global childhood lead protection programme: "Keeping Lead Out of Children's Blood".
 
