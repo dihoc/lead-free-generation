@@ -249,8 +249,8 @@
     Иллюстрации на этом сайте — оригинальные акварельные работы, созданные для этой инициативы; это временные иллюстрации, которые будут заменены настоящими фотографиями после первого выезда на место, и на них нет настоящих детей, мест или событий. Показатели, помеченные как «цель», — это цели, а не результаты.
   </div>
   <div class="foot-newsletter" id="newsletter">
-    <p><strong>Подписаться на рассылку</strong></p>
-    <form id="newsletter-form" action="/api/contact" method="POST">
+    <p id="newsletter-heading"><strong>Подписаться на рассылку</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
       <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="intent" value="newsletter">
       <input type="hidden" name="Preferred language" value="Russian">

@@ -236,8 +236,8 @@
     Ilustrasi di situs ini adalah karya seni asli bergaya cat air yang dibuat untuk inisiatif ini; ilustrasi ini bersifat sementara — akan diganti dengan foto asli setelah kunjungan lapangan pertama — dan tidak menggambarkan anak, tempat, atau peristiwa nyata. Angka berlabel “target” adalah tujuan, bukan hasil.
   </div>
   <div class="foot-newsletter" id="newsletter">
-    <p><strong>Daftar untuk buletin</strong></p>
-    <form id="newsletter-form" action="/api/contact" method="POST">
+    <p id="newsletter-heading"><strong>Daftar untuk buletin</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
       <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="intent" value="newsletter">
       <input type="hidden" name="Preferred language" value="Indonesian">

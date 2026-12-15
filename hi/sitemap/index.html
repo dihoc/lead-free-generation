@@ -396,8 +396,8 @@
     इस साइट के चित्र इस पहल के लिए बनाए गए मूल जलरंग-शैली के कलाकृतियाँ हैं; ये अस्थायी चित्र हैं — पहली क्षेत्र यात्रा के बाद इन्हें असली तस्वीरों से बदल दिया जाएगा — और इनमें कोई असली बच्चा, स्थल या घटना नहीं दिखाई गई है। “लक्ष्य” लेबल वाले आँकड़े उद्देश्य हैं, परिणाम नहीं।
   </div>
   <div class="foot-newsletter" id="newsletter">
-    <p><strong>न्यूज़लेटर के लिए साइन अप करें</strong></p>
-    <form id="newsletter-form" action="/api/contact" method="POST">
+    <p id="newsletter-heading"><strong>न्यूज़लेटर के लिए साइन अप करें</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
       <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="intent" value="newsletter">
       <input type="hidden" name="Preferred language" value="Hindi">

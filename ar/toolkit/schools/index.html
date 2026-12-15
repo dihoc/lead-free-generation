@@ -203,8 +203,8 @@
     الرسوم التوضيحية في هذا الموقع أعمال فنية أصلية بأسلوب الألوان المائية صُممت لهذه المبادرة؛ وهي رسوم توضيحية مؤقتة — ستُستبدل بصور حقيقية بعد أول زيارة ميدانية — ولا تصوّر أي طفل أو موقع أو حدث حقيقي. الأرقام الموصوفة بأنها «هدف» هي أهداف وليست نتائج.
   </div>
   <div class="foot-newsletter" id="newsletter">
-    <p><strong>اشترك في النشرة الإخبارية</strong></p>
-    <form id="newsletter-form" action="/api/contact" method="POST">
+    <p id="newsletter-heading"><strong>اشترك في النشرة الإخبارية</strong></p>
+    <form id="newsletter-form" aria-labelledby="newsletter-heading" action="/api/contact" method="POST">
       <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="intent" value="newsletter">
       <input type="hidden" name="Preferred language" value="Arabic">
