@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — التحديثات",
+  "home_page_url": "https://leadfreegeneration.org/ar/updates/",
+  "feed_url": "https://leadfreegeneration.org/ar/feed.json",
+  "description": "إبقاء الرصاص بعيدًا عن دم الأطفال",
+  "language": "ar",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-is-lead-free-generation-organization/",
+      "title": "ما هي Lead-Free Generation Organization؟",
+      "summary": "أسئلة شائعة صادقة عن العلامة: برنامج يقوده المؤسس، مقره في فيتنام، مبني حول شعار واحد — Keeping Lead Out of Children's Blood — وأصفار منشورة حيث لم تتحقق النتائج بعد.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "كيف تُجمع بطاريات الرصاص الحمضية المستعملة في فيتنام؟",
+      "summary": "عبر سلسلة تبدأ عند مكتب الورشة: تُستبدل البطارية القديمة، ويجمعها الجامعون وتجار الخردة، ثم تصل موثقة عبر المسار الرسمي إلى جهات إعادة تدوير مرخصة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/ar/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "هل يمكن استخدام بطاريات الرصاص الحمضية المستعملة مجددًا لتخزين الطاقة؟",
+      "summary": "أحيانًا — لكن فقط بعد الاختبار، وفقط في عمل أخف، وفقط مع تركيب آمن ومسار إعادة تدوير متفق عليه مسبقًا.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "كيف يمكن للمشترين معرفة ما إذا كان الرصاص المعاد تدويره قد أُنتج بأمان؟",
+      "summary": "لا تثبت أي شهادة واحدة ذلك. يحتاج المشترون إلى سلسلة أدلة: منشآت مسماة، وتراخيص، وتتبع، وتدقيقات.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/ar/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "من يدفع مقابل إعادة تدوير البطاريات بموجب EPR؟",
+      "summary": "بموجب المسؤولية الممتدة للمنتج، يدفع المنتج أو المستورد الذي يطرح بطارية في السوق مقابل نظام نهاية عمرها.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "ما هو الاقتصاد الدائري للبطاريات وكيف يعمل؟",
+      "summary": "يحافظ الاقتصاد الدائري على البطارية، ثم موادها، في استخدام آمن لأطول فترة ممكنة — بدلًا من معاملة البطارية المستعملة كنفايات أو خردة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/ar/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "هل يمكن إعادة توليد بطارية رصاص حمضية مغلقة؟",
+      "summary": "أحيانًا يمكن للبطارية المغلقة أن تتعافى من التفريغ أو الكبرتة، لكن لا يمكن فتحها أو تزويدها بالماء أو معاملتها كبطارية مفتوحة — والجفاف أو تلف المواد ينهي الحالة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/ar/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "أي البطاريات يمكن إعادة توليدها وأيها لا يمكن؟",
+      "summary": "لا تستطيع إعادة التوليد معالجة سوى بعض أسباب فقدان الأداء؛ فالبطارية ذات المواد المدمرة تحتاج إلى إعادة تدوير مرخصة، لا إلى دورة معالجة أخرى.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "كيف تنظف غبار الرصاص بأمان في المنزل؟",
+      "summary": "التنظيف الرطب ومكنسة HEPA حقيقية يحميان الأطفال؛ أما الكنس الجاف والمكنسة العادية فقد ينثران الغبار نفسه الذي تحاول إزالته.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "كم تدوم البطارية المعاد توليدها؟",
+      "summary": "لا يستطيع أحد أن يعد بصدق بعمر افتراضي عالمي لبطارية رصاص حمضية معاد توليدها. فالعمر المتبقي يعتمد على ما كان معطلًا، وما فُقد بالفعل من مواد، وكيف تُستخدم البطارية وتُشحن بعد ذلك، وما إذا كان تعافيها مثبتًا بالاختبار لا مؤكدًا بالتسويق.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-much-does-battery-regeneration-cost/",
+      "title": "كم تبلغ تكلفة إعادة توليد البطارية؟",
+      "summary": "لا يوجد سعر عالمي صادق واحد لإعادة توليد البطارية. فالتكلفة تعتمد على البطارية وحالتها والعمل المطلوب فعليًا والاختبار والنقل والضمان والقواعد المحلية — ولذلك ينبغي أن يأتي عرض السعر الشفاف بعد الفحص، لا قبله.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/ar/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "متى ينبغي فحص الطفل للرصاص؟",
+      "summary": "معظم الأطفال الذين لديهم رصاص في دمهم لا تظهر عليهم أعراض واضحة، ولذلك فإن انتظار أن يبدو الطفل مريضًا هو الاختبار الخاطئ. فالعمر والمكان والتعرض المحتمل — لا المظهر — ينبغي أن تدفع إلى حديث عن فحص الرصاص في الدم. هذا المقال معلومات عامة، وليس نصيحة طبية لطفل بعينه.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-is-a-car-battery-recycled/",
+      "title": "كيف تُعاد تدوير بطارية السيارة؟",
+      "summary": "لا تُفكك بطارية السيارة يدويًا في ساحة. ففي مصنع رسمي تُجمع كاملة، وتُكسر تحت السيطرة، وتُفصل إلى تيارات من الرصاص والبلاستيك والحمض، ويُحوَّل كل تيار مجددًا إلى منتج — غالبًا بطارية جديدة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/ar/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "هل يمكنك إزالة الكبريتات من بطارية رصاص حمضية في المنزل؟",
+      "summary": "أحيانًا تكون البطارية التي تبدو منتهية مجرد غير مشحونة بما يكفي — لكن الخط الفاصل بين الشحن الروتيني في المنزل والعمل الذي يخص ورشة متخصصة هو خط سلامة، لا مسألة ثقة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/ar/updates/which-batteries-can-go-in-household-trash/",
+      "title": "أي البطاريات يمكن أن تذهب إلى النفايات المنزلية؟",
+      "summary": "في كثير من المجتمعات، لا يجوز وضع سوى البطاريات القلوية وبطاريات الزنك والكربون العادية في النفايات المنزلية — وحتى عندئذ تُفضل إعادة التدوير حيثما وُجدت. أما بطاريات الليثيوم والبطاريات الزرية والقابلة لإعادة الشحن وبطاريات الرصاص الحمضية فمكانها نظام الجمع، لا سلة المهملات.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "ما أكثر مصادر تعرض الأطفال للرصاص شيوعًا؟",
+      "summary": "لا يوجد ترتيب عالمي واحد، لأن المصدر السائد يعتمد على مكان عيش الطفل. فالدهان والغبار يتصدران في المساكن القديمة؛ وإعادة تدوير البطاريات والصناعة تتصدران قرب تلك المواقع؛ والماء والتربة والمنتجات الاستهلاكية مهمة في كل مكان. يرتب هذا المقال المصادر حسب السياق، دون نسب مئوية مختلقة.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "ماذا يحدث إذا رميت بطارية سيارة في القمامة؟",
+      "summary": "بطارية السيارة في النفايات المنزلية لا تختفي. فهي تمر عبر نظام بُني للنفايات العادية، حاملة الرصاص والحمض الأكّال إلى أماكن لم تُصمم أبدًا لاحتوائهما — وتغادر حلقة إعادة تدوير كانت جاهزة لاستعادتها.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "ما علامات وأعراض التسمم بالرصاص لدى الأطفال؟",
+      "summary": "الإجابة الصادقة هي أنه عادة لا توجد علامات يمكن رؤيتها. فمعظم الأطفال الذين لديهم رصاص في دمهم يبدون ويتصرفون بصحة جيدة، ولذلك فإن فحص الدم — لا قائمة الأعراض — هو طريقة اكتشاف التسمم بالرصاص.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "كم تدوم بطارية الرصاص الحمضية؟",
+      "summary": "عادة ما تدوم بطارية السيارة من ثلاث إلى خمس سنوات، لكن هذا النطاق يخفي أكثر مما يكشف. فالحرارة وطبيعة العمل والشحن تحدد أين تقع البطارية ضمنه — أما بطاريات الاحتياط فتخضع لقواعد مختلفة تمامًا.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "كيفية قراءة نشرة بيانات سلامة بطارية الرصاص الحمضية: الأقسام الستة عشر المهمة",
+      "summary": "قبل تقييم بطارية لإعادة التوليد أو جمعها أو إرسالها لإعادة التدوير، ينبغي أن يقرأ شخص ما نشرة بيانات السلامة الخاصة بذلك المنتج بالضبط. وعند قراءتها بالترتيب الصحيح، تخبر أقسامها الستة عشر الورشة بما داخل البطارية، وما يمكن أن يؤذي الناس، وما يجب فعله في الدقائق الأولى بعد انسكاب أو رذاذ أو حريق.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}

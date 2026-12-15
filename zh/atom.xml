@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh">
+  <title>Lead-Free Generation Organization — 最新动态</title>
+  <subtitle>让铅远离儿童的血液</subtitle>
+  <link href="https://leadfreegeneration.org/zh/updates/" />
+  <link href="https://leadfreegeneration.org/zh/atom.xml" rel="self" type="application/atom+xml" />
+  <id>https://leadfreegeneration.org/zh/atom.xml</id>
+  <updated>2026-12-15T00:00:00+00:00</updated>
+  <author><name>Lead-Free Generation Organization</name></author>
+  <rights>© 2026 Lead-Free Generation Organization. Content may be shared with attribution.</rights>
+  <category term="Childhood lead poisoning" />
+  <icon>https://leadfreegeneration.org/assets/favicon-32.png</icon>
+  <logo>https://leadfreegeneration.org/assets/icon-512.png</logo>
+  <entry>
+    <title>什么是 Lead-Free Generation Organization？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/what-is-lead-free-generation-organization/" />
+    <id>https://leadfreegeneration.org/zh/updates/what-is-lead-free-generation-organization/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>一份诚实的品牌问答：一个由创始人领导、设在越南的项目，围绕一句口号——Keeping Lead Out of Children&#x27;s Blood——并在尚无结果之处公布零。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>越南如何回收废旧铅酸电池？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>通过一条始于维修店柜台的链条：旧电池以旧换新，由回收者和废品商汇集，正式渠道则有记录地送往持牌回收商。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>废旧铅酸电池能再次用于储能吗？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/" />
+    <id>https://leadfreegeneration.org/zh/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>有时可以——但必须先经过检测，只能用于更轻的用途，并且必须有安全安装和已商定的回收渠道。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>买家如何判断再生铅是否安全生产？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>没有任何单一证书能证明这一点。买家需要证据链：具名设施、许可证、可追溯性和审计。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>在 EPR 下，谁为电池回收付费？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/who-pays-for-battery-recycling-under-epr/" />
+    <id>https://leadfreegeneration.org/zh/updates/who-pays-for-battery-recycling-under-epr/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>根据生产者责任延伸制度，将电池投放市场的生产者或进口商为其报废处理系统付费。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>什么是电池循环经济，它如何运作？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/" />
+    <id>https://leadfreegeneration.org/zh/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>循环经济让电池及其材料尽可能长久地安全使用，而不是把废旧电池当作垃圾或废料。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>密封铅酸电池可以再生吗？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/can-a-sealed-lead-acid-battery-be-regenerated/" />
+    <id>https://leadfreegeneration.org/zh/updates/can-a-sealed-lead-acid-battery-be-regenerated/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>有时密封电池可以从放电或硫酸盐化中恢复，但它不能被打开、加水或像富液电池那样处理——干涸或材料损坏则意味着无望。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>哪些电池可以再生，哪些不能？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/which-batteries-can-be-regenerated-and-which-cannot/" />
+    <id>https://leadfreegeneration.org/zh/updates/which-batteries-can-be-regenerated-and-which-cannot/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>再生只能处理性能下降的某些原因；材料已损坏的电池需要持牌回收，而不是再来一个处理周期。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>如何在家中安全清洁铅尘？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-do-you-clean-lead-dust-safely-at-home/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-do-you-clean-lead-dust-safely-at-home/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>湿式清洁和真正的 HEPA 吸尘器能保护儿童；干扫和普通吸尘器则可能扩散你正试图清除的灰尘。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>再生电池能用多久？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-long-does-a-regenerated-battery-last/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-long-does-a-regenerated-battery-last/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>没有人能诚实地承诺再生铅酸电池的统一寿命。剩余寿命取决于原来出了什么问题、已经损失了多少材料、之后如何使用和充电，以及它的恢复是否由检测证明，而不是由营销宣称。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>电池再生成本多少？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-much-does-battery-regeneration-cost/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-much-does-battery-regeneration-cost/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>电池再生没有诚实的统一价格。成本取决于电池、其状况、实际需要的工作、检测、运输、保修和当地规则——这就是为什么透明报价应在检查之后，而不是之前。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>孩子何时应检测铅？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/when-should-a-child-be-tested-for-lead/" />
+    <id>https://leadfreegeneration.org/zh/updates/when-should-a-child-be-tested-for-lead/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>大多数血液中含铅的儿童没有明显症状，所以等孩子看起来生病是错误的检验。年龄、地点和可能的暴露——而不是外表——应促使人们讨论血铅检测。本文是一般信息，不是针对某个孩子的医疗建议。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>汽车电池如何回收？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-is-a-car-battery-recycled/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-is-a-car-battery-recycled/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>汽车电池不是在院子里手工拆解的。在正规工厂里，它被整块收集、在受控条件下破碎，分离成铅、塑料和酸等物流，每种物流再转化为产品——最常见的是新电池。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>能在家中对铅酸电池去硫酸盐化吗？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/can-you-desulfate-a-lead-acid-battery-at-home/" />
+    <id>https://leadfreegeneration.org/zh/updates/can-you-desulfate-a-lead-acid-battery-at-home/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>有时，看似报废的电池只是充电不足——但家中日常充电与应由专业维修店完成的工作之间的界线，是安全界线，而不是信心问题。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>哪些电池可以扔进家用垃圾？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/which-batteries-can-go-in-household-trash/" />
+    <id>https://leadfreegeneration.org/zh/updates/which-batteries-can-go-in-household-trash/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>在许多社区，只有普通碱性电池和锌碳电池可以扔进家用垃圾——即便如此，如有回收，仍应优先回收。锂电池、纽扣电池、充电电池和铅酸电池应进入回收系统，而不是垃圾桶。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>儿童铅暴露最常见的来源是什么？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/" />
+    <id>https://leadfreegeneration.org/zh/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>没有单一的全球排名，因为主要来源取决于孩子住在哪里。在较旧的住房中，油漆和灰尘占主导；在电池回收和工业场所附近，这些来源占主导；水、土壤和消费品在任何地方都重要。本文按情境梳理这些来源，不编造百分比。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>把汽车电池扔进垃圾桶会怎样？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/" />
+    <id>https://leadfreegeneration.org/zh/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>家用垃圾中的汽车电池不会消失。它会经过一个为普通废物设计的系统，把铅和腐蚀性酸带到从未设计来容纳它们的地方——并离开一个原本准备好接收它的回收循环。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>儿童铅中毒有哪些体征和症状？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/" />
+    <id>https://leadfreegeneration.org/zh/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>诚实的答案是，通常没有任何看得见的症状。大多数血液中含铅的儿童看起来和表现都很正常，这就是为什么血检——而不是症状清单——才是发现铅中毒的方法。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>铅酸电池能用多久？</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-long-does-a-lead-acid-battery-last/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-long-does-a-lead-acid-battery-last/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>汽车电池通常能用三到五年，但这个范围掩盖的比揭示的更多。热量、使用强度和充电决定电池的寿命位置——而备用电池则遵循完全不同的规则。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+  <entry>
+    <title>如何阅读铅酸电池安全数据表：重要的16个部分</title>
+    <link href="https://leadfreegeneration.org/zh/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/" />
+    <id>https://leadfreegeneration.org/zh/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/</id>
+    <published>2026-12-15T00:00:00+00:00</published>
+    <updated>2026-12-15T00:00:00+00:00</updated>
+    <summary>在评估电池能否再生、回收或送去回收处理之前，应有人阅读该确切产品的铅酸电池安全数据表。按正确顺序阅读，其16个部分会告诉维修店电池内部有什么、什么会伤害人，以及在泄漏、飞溅或起火后的最初几分钟应做什么。</summary>
+    <author><name>Lead-Free Generation Organization</name></author>
+    <category term="Childhood lead poisoning" />
+  </entry>
+</feed>

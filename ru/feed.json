@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — Обновления",
+  "home_page_url": "https://leadfreegeneration.org/ru/updates/",
+  "feed_url": "https://leadfreegeneration.org/ru/feed.json",
+  "description": "Не допускать свинец в кровь детей",
+  "language": "ru",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-lead-free-generation-organization/",
+      "title": "Что такое Lead-Free Generation Organization?",
+      "summary": "Честные ответы о бренде: программа под руководством основателя, размещённая во Вьетнаме, построенная вокруг одного лозунга — Keeping Lead Out of Children's Blood — и опубликованные нули там, где результатов ещё нет.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "Как во Вьетнаме собирают использованные свинцово-кислотные аккумуляторы?",
+      "summary": "Через цепочку, начинающуюся у стойки мастерской: старый аккумулятор сдают в обмен, его собирают сборщики и торговцы ломом, а по формальному пути он документированно идёт к лицензированным переработчикам.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "Можно ли снова использовать использованные свинцово-кислотные аккумуляторы для хранения энергии?",
+      "summary": "Иногда — но только после тестирования, только для более лёгкой работы и только при безопасной установке и заранее согласованном пути переработки.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "Как покупатели могут узнать, был ли переработанный свинец произведён безопасно?",
+      "summary": "Ни один отдельный сертификат этого не доказывает. Покупателям нужна цепочка доказательств: названные объекты, лицензии, прослеживаемость и аудиты.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/ru/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "Кто платит за переработку аккумуляторов в рамках EPR?",
+      "summary": "При расширенной ответственности производителя производитель или импортёр, выводящий аккумулятор на рынок, платит за его систему конца жизненного цикла.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "Что такое циркулярная экономика для аккумуляторов и как она работает?",
+      "summary": "Циркулярная экономика как можно дольше сохраняет аккумулятор, а затем его материалы, в безопасном использовании — вместо того чтобы считать использованный аккумулятор мусором или ломом.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "Можно ли регенерировать герметичный свинцово-кислотный аккумулятор?",
+      "summary": "Иногда герметичный аккумулятор может восстановиться после разряда или сульфатации, но его нельзя вскрывать, доливать воду или обращаться с ним как с залитым аккумулятором, — а высыхание или повреждение материала закрывают вопрос.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/ru/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "Какие аккумуляторы можно регенерировать, а какие нельзя?",
+      "summary": "Регенерация может устранить лишь некоторые причины потери производительности; аккумулятору с разрушенным материалом нужна лицензированная переработка, а не ещё один цикл обработки.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "Как безопасно убрать свинцовую пыль дома?",
+      "summary": "Влажная уборка и настоящий HEPA-пылесос защищают детей; сухое подметание и обычный пылесос могут разнести именно ту пыль, которую вы пытаетесь удалить.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "Сколько служит регенерированный аккумулятор?",
+      "summary": "Никто не может честно пообещать универсальный срок службы регенерированного свинцово-кислотного аккумулятора. Оставшийся срок зависит от того, что было не так, какой материал уже утрачен, как аккумулятор используют и заряжают после этого и доказано ли его восстановление тестированием, а не заявлено маркетингом.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-much-does-battery-regeneration-cost/",
+      "title": "Сколько стоит регенерация аккумулятора?",
+      "summary": "Честной универсальной цены на регенерацию аккумулятора не существует. Стоимость зависит от аккумулятора, его состояния, действительно необходимой работы, тестирования, транспортировки, гарантии и местных правил — поэтому прозрачная смета должна составляться после осмотра, а не до него.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/ru/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "Когда ребёнка следует проверить на свинец?",
+      "summary": "У большинства детей со свинцом в крови нет явных симптомов, поэтому ждать, пока ребёнок будет выглядеть больным, — неправильный тест. Возраст, место и возможное воздействие, а не внешность, должны стать поводом для разговора об анализе крови на свинец. Эта статья — общая информация, а не медицинская рекомендация для конкретного ребёнка.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-is-a-car-battery-recycled/",
+      "title": "Как перерабатывают автомобильный аккумулятор?",
+      "summary": "Автомобильный аккумулятор не разбирают вручную во дворе. На формальном предприятии его собирают целиком, вскрывают под контролем, разделяют на потоки свинца, пластика и кислоты, и каждый поток снова превращают в продукт — чаще всего в новый аккумулятор.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/ru/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "Можно ли десульфатировать свинцово-кислотный аккумулятор дома?",
+      "summary": "Иногда аккумулятор, который кажется исчерпанным, просто недозаряжен, — но граница между обычным домашним зарядом и работой, относящейся к специализированной мастерской, — это граница безопасности, а не вопрос уверенности.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/ru/updates/which-batteries-can-go-in-household-trash/",
+      "title": "Какие аккумуляторы и батареи можно выбрасывать в бытовой мусор?",
+      "summary": "Во многих сообществах в бытовой мусор можно выбрасывать только обычные щелочные и цинк-углеродные батареи — и даже тогда предпочтительна переработка, где она есть. Литиевые, кнопочные, перезаряжаемые и свинцово-кислотные аккумуляторы должны попадать в систему сбора, а не в мусорный бак.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "Каковы наиболее распространённые источники воздействия свинца на детей?",
+      "summary": "Единого глобального рейтинга нет, потому что главный источник зависит от того, где живёт ребёнок. В старом жилье преобладают краска и пыль; рядом с такими объектами — переработка аккумуляторов и промышленность; вода, почва и потребительские товары важны везде. Эта статья разбирает источники по контексту, без выдуманных процентов.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "Что происходит, если выбросить автомобильный аккумулятор в мусор?",
+      "summary": "Автомобильный аккумулятор в бытовом мусоре не исчезает. Он проходит через систему, созданную для обычных отходов, унося свинец и едкую кислоту в места, никогда не предназначенные для их содержания, — и покидает цикл переработки, который был готов принять его обратно.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "Каковы признаки и симптомы отравления свинцом у детей?",
+      "summary": "Честный ответ: обычно видимых признаков нет. Большинство детей со свинцом в крови выглядят и ведут себя нормально, поэтому отравление свинцом выявляют анализом крови, а не списком симптомов.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "Сколько служит свинцово-кислотный аккумулятор?",
+      "summary": "Автомобильный аккумулятор обычно служит от трёх до пяти лет, но этот диапазон скрывает больше, чем показывает. Жара, режим работы и зарядка решают, где окажется аккумулятор, — а для резервных аккумуляторов действуют совсем другие правила.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ru/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/ru/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "Как читать паспорт безопасности свинцово-кислотного аккумулятора: 16 разделов, которые имеют значение",
+      "summary": "Прежде чем аккумулятор оценят для регенерации, соберут или отправят на переработку, кто-то должен прочитать паспорт безопасности свинцово-кислотного аккумулятора именно этого изделия. Если читать в правильном порядке, его 16 разделов подскажут мастерской, что находится внутри аккумулятора, что может причинить вред людям и что делать в первые минуты после пролива, брызг или пожара.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}

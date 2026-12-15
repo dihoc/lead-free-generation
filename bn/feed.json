@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — আপডেট",
+  "home_page_url": "https://leadfreegeneration.org/bn/updates/",
+  "feed_url": "https://leadfreegeneration.org/bn/feed.json",
+  "description": "শিশুদের রক্ত থেকে সিসা দূরে রাখা",
+  "language": "bn",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-is-lead-free-generation-organization/",
+      "title": "Lead-Free Generation Organization কী?",
+      "summary": "ব্র্যান্ড সম্পর্কে সৎ প্রশ্নোত্তর: প্রতিষ্ঠাতার নেতৃত্বে ভিয়েতনামে অবস্থিত একটি কর্মসূচি, একটি স্লোগানকে ঘিরে গড়া — Keeping Lead Out of Children's Blood — এবং যেখানে এখনো ফল আসেনি সেখানে প্রকাশিত শূন্য।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "ভিয়েতনামে ব্যবহৃত লেড-অ্যাসিড ব্যাটারি কীভাবে সংগ্রহ করা হয়?",
+      "summary": "ওয়ার্কশপের কাউন্টার থেকে শুরু হওয়া একটি শৃঙ্খলের মাধ্যমে: পুরোনো ব্যাটারি বদলি দেওয়া হয়, সংগ্রাহক ও ভাঙারি ব্যবসায়ীরা তা জড়ো করেন, তারপর আনুষ্ঠানিক পথে নথিভুক্তভাবে লাইসেন্সপ্রাপ্ত পুনর্ব্যবহারকারীদের কাছে যায়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "ব্যবহৃত লেড-অ্যাসিড ব্যাটারি কি আবার শক্তি সঞ্চয়ের জন্য ব্যবহার করা যায়?",
+      "summary": "কখনো কখনো — তবে শুধু পরীক্ষার পর, শুধু হালকা কাজে, এবং শুধু নিরাপদ স্থাপন ও আগে থেকে সম্মত পুনর্ব্যবহারের পথ থাকলে।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "ক্রেতারা কীভাবে বুঝবেন পুনর্ব্যবহৃত সিসা নিরাপদে উৎপাদিত হয়েছে কি না?",
+      "summary": "কোনো একক সনদ তা প্রমাণ করে না। ক্রেতাদের প্রমাণের শৃঙ্খল দরকার: নামসহ স্থাপনা, লাইসেন্স, শনাক্তযোগ্যতা ও নিরীক্ষা।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/bn/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "EPR-এর অধীনে ব্যাটারি পুনর্ব্যবহারের খরচ কে দেয়?",
+      "summary": "বর্ধিত উৎপাদক দায়িত্বের অধীনে, যে উৎপাদক বা আমদানিকারক ব্যাটারি বাজারে আনে, সে-ই এর জীবনশেষ ব্যবস্থার খরচ দেয়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "ব্যাটারির জন্য বৃত্তাকার অর্থনীতি কী এবং এটি কীভাবে কাজ করে?",
+      "summary": "বৃত্তাকার অর্থনীতি ব্যাটারিকে, তারপর এর উপকরণকে, যতদিন সম্ভব নিরাপদ ব্যবহারে রাখে — ব্যবহৃত ব্যাটারিকে আবর্জনা বা ভাঙারি হিসেবে না দেখে।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "সিল করা লেড-অ্যাসিড ব্যাটারি কি পুনরুজ্জীবিত করা যায়?",
+      "summary": "কখনো কখনো সিল করা ব্যাটারি ডিসচার্জ বা সালফেশন থেকে সেরে উঠতে পারে, কিন্তু এটি খোলা, পানি দেওয়া বা প্লাবিত ব্যাটারির মতো প্রক্রিয়া করা যায় না — এবং শুকিয়ে যাওয়া বা উপকরণের ক্ষতি হলে বিষয়টি শেষ।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/bn/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "কোন ব্যাটারি পুনরুজ্জীবিত করা যায় আর কোনগুলো যায় না?",
+      "summary": "পুনরুজ্জীবন কর্মক্ষমতা হারানোর কিছু কারণই মোকাবিলা করতে পারে; ধ্বংসপ্রাপ্ত উপকরণসহ ব্যাটারির দরকার লাইসেন্সপ্রাপ্ত পুনর্ব্যবহার, আরেকটি প্রক্রিয়াকরণ চক্র নয়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "বাড়িতে কীভাবে নিরাপদে সিসার ধুলো পরিষ্কার করবেন?",
+      "summary": "ভেজা পরিষ্কার ও প্রকৃত HEPA ভ্যাকুয়াম শিশুদের রক্ষা করে; শুকনো ঝাড়ু ও সাধারণ ভ্যাকুয়াম সেই ধুলোই ছড়িয়ে দিতে পারে যা আপনি সরাতে চাইছেন।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "পুনরুজ্জীবিত ব্যাটারি কতদিন টেকে?",
+      "summary": "কেউ সততার সঙ্গে পুনরুজ্জীবিত লেড-অ্যাসিড ব্যাটারির সর্বজনীন আয়ু প্রতিশ্রুতি দিতে পারে না। অবশিষ্ট আয়ু নির্ভর করে কী খারাপ ছিল, ইতিমধ্যে কী উপকরণ হারিয়েছে, পরে ব্যাটারি কীভাবে ব্যবহার ও চার্জ করা হয়, এবং তার পুনরুদ্ধার বিপণনের দাবিতে নয়, পরীক্ষায় প্রমাণিত কি না তার ওপর।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-much-does-battery-regeneration-cost/",
+      "title": "ব্যাটারি পুনরুজ্জীবনের খরচ কত?",
+      "summary": "ব্যাটারি পুনরুজ্জীবনের কোনো সৎ সর্বজনীন দাম নেই। খরচ নির্ভর করে ব্যাটারি, তার অবস্থা, প্রকৃতপক্ষে প্রয়োজনীয় কাজ, পরীক্ষা, পরিবহন, ওয়ারেন্টি ও স্থানীয় নিয়মের ওপর — তাই স্বচ্ছ দর পরিদর্শনের পরে আসা উচিত, আগে নয়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/bn/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "কখন শিশুর সিসা পরীক্ষা করা উচিত?",
+      "summary": "রক্তে সিসা থাকা বেশিরভাগ শিশুর স্পষ্ট উপসর্গ থাকে না, তাই শিশুকে অসুস্থ দেখানোর অপেক্ষা ভুল পরীক্ষা। চেহারা নয় — বয়স, জায়গা ও সম্ভাব্য সংস্পর্শই রক্তে সিসা পরীক্ষা নিয়ে আলোচনার কারণ হওয়া উচিত। এই নিবন্ধটি সাধারণ তথ্য, কোনো নির্দিষ্ট শিশুর জন্য চিকিৎসা পরামর্শ নয়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-is-a-car-battery-recycled/",
+      "title": "গাড়ির ব্যাটারি কীভাবে পুনর্ব্যবহার করা হয়?",
+      "summary": "গাড়ির ব্যাটারি কোনো উঠোনে হাতে খোলা হয় না। আনুষ্ঠানিক কারখানায় এটি আস্ত সংগ্রহ করা হয়, নিয়ন্ত্রিতভাবে ভাঙা হয়, সিসা, প্লাস্টিক ও অ্যাসিডের ধারায় আলাদা করা হয়, এবং প্রতিটি ধারা আবার পণ্যে পরিণত হয় — বেশিরভাগ ক্ষেত্রে নতুন ব্যাটারিতে।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/bn/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "বাড়িতে কি লেড-অ্যাসিড ব্যাটারির সালফেশন দূর করা যায়?",
+      "summary": "কখনো কখনো শেষ হয়ে গেছে মনে হওয়া ব্যাটারি শুধু কম চার্জ করা — কিন্তু বাড়িতে নিয়মিত চার্জিং আর বিশেষজ্ঞ ওয়ার্কশপের কাজের মধ্যে সীমারেখা আত্মবিশ্বাসের বিষয় নয়, নিরাপত্তার সীমারেখা।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/bn/updates/which-batteries-can-go-in-household-trash/",
+      "title": "কোন ব্যাটারি গৃহস্থালি আবর্জনায় যাওয়া যায়?",
+      "summary": "অনেক সম্প্রদায়ে শুধু সাধারণ অ্যালকালাইন ও জিংক-কার্বন ব্যাটারি গৃহস্থালি আবর্জনায় যাওয়া যায় — এবং তখনো যেখানে পুনর্ব্যবহার আছে সেখানে তা-ই পছন্দনীয়। লিথিয়াম, বোতাম-সেল, রিচার্জেবল ও লেড-অ্যাসিড ব্যাটারির জায়গা সংগ্রহ ব্যবস্থায়, বিনে নয়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "শিশুদের সিসার সংস্পর্শের সবচেয়ে সাধারণ উৎস কী?",
+      "summary": "কোনো একক বৈশ্বিক ক্রম নেই, কারণ প্রধান উৎস নির্ভর করে শিশু কোথায় থাকে তার ওপর। পুরোনো আবাসনে রং ও ধুলো এগিয়ে; ওই স্থানগুলোর কাছে ব্যাটারি পুনর্ব্যবহার ও শিল্প এগিয়ে; পানি, মাটি ও ভোগ্যপণ্য সব জায়গায় গুরুত্বপূর্ণ। এই নিবন্ধটি বানানো শতাংশ ছাড়াই প্রসঙ্গ অনুযায়ী উৎসগুলো সাজায়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "গাড়ির ব্যাটারি আবর্জনায় ফেললে কী হয়?",
+      "summary": "গৃহস্থালি আবর্জনায় গাড়ির ব্যাটারি অদৃশ্য হয়ে যায় না। এটি সাধারণ বর্জ্যের জন্য তৈরি ব্যবস্থার মধ্য দিয়ে যায়, সিসা ও ক্ষয়কারী অ্যাসিড এমন জায়গায় নিয়ে যায় যেগুলো কখনো তা ধারণের জন্য তৈরি হয়নি — এবং এটি এমন এক পুনর্ব্যবহার চক্র ছেড়ে যায় যা তা ফিরিয়ে নিতে প্রস্তুত ছিল।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/bn/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "শিশুদের সিসা বিষক্রিয়ার লক্ষণ ও উপসর্গ কী?",
+      "summary": "সৎ উত্তর হলো সাধারণত দেখা যায় এমন কোনো লক্ষণ থাকে না। রক্তে সিসা থাকা বেশিরভাগ শিশুকে সুস্থ দেখায় ও তারা সুস্থ আচরণ করে, তাই উপসর্গের তালিকা নয় — রক্ত পরীক্ষাই সিসা বিষক্রিয়া খুঁজে পাওয়ার উপায়।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "লেড-অ্যাসিড ব্যাটারি কতদিন টেকে?",
+      "summary": "গাড়ির ব্যাটারি সাধারণত তিন থেকে পাঁচ বছর টেকে, কিন্তু এই পরিসর প্রকাশের চেয়ে বেশি লুকায়। তাপ, কাজের ধরন ও চার্জিং ঠিক করে ব্যাটারি কোথায় পড়বে — আর স্ট্যান্ডবাই ব্যাটারির নিয়ম সম্পূর্ণ আলাদা।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/bn/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/bn/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "লেড-অ্যাসিড ব্যাটারির নিরাপত্তা তথ্যপত্র কীভাবে পড়বেন: গুরুত্বপূর্ণ ১৬টি বিভাগ",
+      "summary": "কোনো ব্যাটারিকে পুনরুজ্জীবনের জন্য মূল্যায়ন, সংগ্রহ বা পুনর্ব্যবহারের জন্য পাঠানোর আগে, কারো উচিত ঠিক সেই পণ্যের নিরাপত্তা তথ্যপত্র পড়া। সঠিক ক্রমে পড়লে এর ১৬টি বিভাগ ওয়ার্কশপকে জানায় ব্যাটারির ভেতরে কী আছে, কী মানুষের ক্ষতি করতে পারে, এবং ছড়িয়ে পড়া, ছিটকে পড়া বা আগুনের পর প্রথম মিনিটগুলোতে কী করতে হবে।",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}

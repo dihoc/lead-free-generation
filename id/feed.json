@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — Pembaruan",
+  "home_page_url": "https://leadfreegeneration.org/id/updates/",
+  "feed_url": "https://leadfreegeneration.org/id/feed.json",
+  "description": "Menjaga Timbal Jauh dari Darah Anak-Anak",
+  "language": "id",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-lead-free-generation-organization/",
+      "title": "Apa itu Lead-Free Generation Organization?",
+      "summary": "Tanya jawab merek yang jujur: program yang dipimpin pendirinya, berbasis di Vietnam, dibangun di sekitar satu slogan — Keeping Lead Out of Children's Blood — dan angka nol yang diterbitkan di tempat hasil belum ada.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/id/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "Bagaimana aki timbal-asam bekas dikumpulkan di Vietnam?",
+      "summary": "Melalui rantai yang dimulai di meja bengkel: aki lama ditukar tambah, dikumpulkan oleh pengumpul dan pedagang besi tua, lalu melalui jalur formal terdokumentasi ke pendaur ulang berizin.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/id/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "Bisakah aki timbal-asam bekas digunakan lagi untuk penyimpanan energi?",
+      "summary": "Kadang-kadang — tetapi hanya setelah pengujian, hanya untuk pekerjaan yang lebih ringan, dan hanya dengan pemasangan yang aman serta jalur daur ulang yang sudah disepakati.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/id/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "Bagaimana pembeli dapat mengetahui apakah timbal daur ulang diproduksi dengan aman?",
+      "summary": "Tidak ada satu sertifikat pun yang membuktikannya. Pembeli membutuhkan rantai bukti: fasilitas yang disebutkan namanya, izin, ketertelusuran, dan audit.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/id/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "Siapa yang membayar daur ulang aki dalam EPR?",
+      "summary": "Dalam tanggung jawab produsen yang diperluas, produsen atau importir yang memasarkan aki membayar sistem akhir masa pakainya.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/id/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "Apa itu ekonomi sirkular untuk aki dan bagaimana cara kerjanya?",
+      "summary": "Ekonomi sirkular menjaga aki, lalu materialnya, dalam penggunaan yang aman selama mungkin — bukan memperlakukan aki bekas sebagai sampah atau besi tua.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/id/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "Bisakah aki timbal-asam tertutup diregenerasi?",
+      "summary": "Kadang-kadang aki tertutup dapat pulih dari pengosongan atau sulfasi, tetapi tidak dapat dibuka, diberi air, atau diperlakukan seperti aki basah — dan kekeringan atau kerusakan material mengakhiri kasusnya.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/id/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "Aki mana yang dapat diregenerasi dan mana yang tidak?",
+      "summary": "Regenerasi hanya dapat mengatasi beberapa penyebab hilangnya kinerja; aki dengan material yang hancur membutuhkan daur ulang berizin, bukan siklus perawatan lain.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/id/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "Bagaimana cara membersihkan debu timbal dengan aman di rumah?",
+      "summary": "Pembersihan basah dan penyedot debu HEPA sejati melindungi anak; menyapu kering dan penyedot debu biasa dapat menyebarkan debu yang sedang Anda coba hilangkan.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/id/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "Berapa lama aki yang diregenerasi bertahan?",
+      "summary": "Tidak ada yang dapat secara jujur menjanjikan masa pakai universal untuk aki timbal-asam yang diregenerasi. Sisa masa pakai bergantung pada apa yang salah, material apa yang sudah hilang, bagaimana aki digunakan dan diisi setelahnya, dan apakah pemulihannya dibuktikan dengan pengujian, bukan dinyatakan oleh pemasaran.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/id/updates/how-much-does-battery-regeneration-cost/",
+      "title": "Berapa biaya regenerasi aki?",
+      "summary": "Tidak ada harga universal yang jujur untuk regenerasi aki. Biaya bergantung pada aki, kondisinya, pekerjaan yang benar-benar dibutuhkan, pengujian, transportasi, garansi, dan aturan setempat — itulah sebabnya penawaran yang transparan harus datang setelah pemeriksaan, bukan sebelumnya.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/id/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "Kapan anak harus diuji timbalnya?",
+      "summary": "Sebagian besar anak dengan timbal dalam darah mereka tidak menunjukkan gejala yang jelas, jadi menunggu anak tampak sakit adalah tes yang salah. Usia, tempat, dan kemungkinan paparan — bukan penampilan — harus mendorong percakapan tentang pengujian timbal dalam darah. Artikel ini adalah informasi umum, bukan nasihat medis untuk anak tertentu.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/id/updates/how-is-a-car-battery-recycled/",
+      "title": "Bagaimana aki mobil didaur ulang?",
+      "summary": "Aki mobil tidak dibongkar dengan tangan di halaman. Di pabrik formal, aki dikumpulkan utuh, dipecah di bawah kendali, dipisahkan menjadi aliran timbal, plastik, dan asam, dan setiap aliran diubah kembali menjadi produk — paling sering aki baru.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/id/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "Bisakah Anda mendesulfasi aki timbal-asam di rumah?",
+      "summary": "Kadang-kadang aki yang tampak habis hanya kurang terisi — tetapi garis antara pengisian rutin di rumah dan pekerjaan yang termasuk bengkel spesialis adalah garis keselamatan, bukan soal kepercayaan diri.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/id/updates/which-batteries-can-go-in-household-trash/",
+      "title": "Baterai mana yang boleh masuk sampah rumah tangga?",
+      "summary": "Di banyak komunitas, hanya baterai alkalin dan seng-karbon biasa yang boleh masuk sampah rumah tangga — dan bahkan kemudian, daur ulang lebih disukai di tempat yang ada. Baterai litium, sel kancing, baterai isi ulang, dan aki timbal-asam termasuk dalam sistem pengumpulan, bukan tempat sampah.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "Apa sumber paparan timbal yang paling umum bagi anak?",
+      "summary": "Tidak ada satu peringkat global, karena sumber dominan bergantung pada tempat anak tinggal. Cat dan debu memimpin di perumahan lama; daur ulang aki dan industri memimpin di dekat lokasi tersebut; air, tanah, dan produk konsumen penting di mana-mana. Artikel ini mengurutkan sumber menurut konteks, tanpa persentase yang dibuat-buat.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/id/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "Apa yang terjadi jika Anda membuang aki mobil ke tempat sampah?",
+      "summary": "Aki mobil dalam sampah rumah tangga tidak menghilang. Ia berjalan melalui sistem yang dibuat untuk sampah biasa, membawa timbal dan asam korosif ke tempat-tempat yang tidak pernah dirancang untuk menampungnya — dan ia meninggalkan lingkaran daur ulang yang siap menerimanya kembali.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/id/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "Apa tanda dan gejala keracunan timbal pada anak?",
+      "summary": "Jawaban yang jujur adalah biasanya tidak ada yang terlihat. Sebagian besar anak dengan timbal dalam darah mereka tampak dan berperilaku baik, itulah sebabnya tes darah — bukan daftar periksa gejala — adalah cara keracunan timbal ditemukan.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/id/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "Berapa lama aki timbal-asam bertahan?",
+      "summary": "Aki mobil biasanya bertahan tiga sampai lima tahun, tetapi rentang itu menyembunyikan lebih banyak daripada yang diungkapkannya. Panas, penggunaan, dan pengisian daya menentukan di mana aki berada — dan aki siaga mengikuti aturan yang sama sekali berbeda.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/id/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/id/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "Cara membaca lembar data keselamatan aki timbal-asam: 16 bagian yang penting",
+      "summary": "Sebelum aki dinilai untuk regenerasi, dikumpulkan, atau dikirim untuk daur ulang, seseorang harus membaca lembar data keselamatan aki timbal-asam untuk produk yang tepat itu. Dibaca dalam urutan yang benar, 16 bagiannya memberi tahu bengkel apa yang ada di dalam aki, apa yang dapat membahayakan orang, dan apa yang harus dilakukan pada menit-menit pertama setelah tumpahan, percikan, atau kebakaran.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}

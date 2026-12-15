@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — Actualités",
+  "home_page_url": "https://leadfreegeneration.org/fr/updates/",
+  "feed_url": "https://leadfreegeneration.org/fr/feed.json",
+  "description": "Garder le plomb hors du sang des enfants",
+  "language": "fr",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-lead-free-generation-organization/",
+      "title": "Qu'est-ce que Lead-Free Generation Organization ?",
+      "summary": "Une FAQ honnête sur la marque : un programme dirigé par son fondateur, hébergé au Vietnam, construit autour d'un slogan — Keeping Lead Out of Children's Blood — et des zéros publiés là où les résultats n'existent pas encore.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "Comment les batteries au plomb usagées sont-elles collectées au Vietnam ?",
+      "summary": "Par une chaîne qui commence au comptoir de l'atelier : l'ancienne batterie est reprise, regroupée par des collecteurs et ferrailleurs, puis, par la voie formelle, documentée jusqu'à des recycleurs agréés.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "Les batteries au plomb usagées peuvent-elles resservir au stockage d'énergie ?",
+      "summary": "Parfois — mais seulement après des tests, seulement pour un usage plus doux, et seulement avec une installation sûre et une filière de recyclage déjà convenue. Une batterie usagée n'est pas un stockage gratuit ; c'est un produit dangereux avec un peu de vie mesurée restante, ou aucune.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "Comment les acheteurs peuvent-ils savoir si le plomb recyclé a été produit en sécurité ?",
+      "summary": "Aucun certificat unique ne prouve que le plomb recyclé a été produit en sécurité. Les acheteurs ont besoin d'une chaîne de preuves : installations nommées, licences, traçabilité, audits dont les limites sont comprises, et enregistrements qui correspondent aux flux physiques.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/fr/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "Qui paie le recyclage des batteries dans le cadre de la REP ?",
+      "summary": "Avec la responsabilité élargie du producteur, le producteur ou l'importateur qui met une batterie sur le marché paie son système de fin de vie — même si le coût peut être visible dans le prix, une redevance ou un dépôt.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "Qu'est-ce qu'une économie circulaire pour les batteries et comment fonctionne-t-elle ?",
+      "summary": "Une économie circulaire garde une batterie, puis ses matériaux, en usage sûr aussi longtemps que possible — au lieu de traiter une batterie usagée comme une ordure ou comme de la ferraille pour quiconque la prendra.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "Une batterie au plomb scellée peut-elle être régénérée ?",
+      "summary": "Parfois, une batterie scellée peut se remettre d'une décharge ou d'une sulfatation, mais elle ne peut pas être ouverte, remplie d'eau ni traitée comme une batterie inondée — et l'assèchement ou la détérioration du matériau mettent fin au cas.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/fr/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "Quelles batteries peuvent être régénérées et lesquelles ne le peuvent pas ?",
+      "summary": "La régénération ne peut traiter que certaines causes de perte de performance ; une batterie dont le matériau est détruit nécessite un recyclage agréé, pas un autre cycle de traitement.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "Comment nettoyer la poussière de plomb en sécurité à la maison ?",
+      "summary": "Le nettoyage humide et un véritable aspirateur HEPA protègent les enfants ; le balayage à sec et un aspirateur ordinaire peuvent disperser la poussière même que vous essayez d'éliminer.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "Combien de temps dure une batterie régénérée ?",
+      "summary": "Personne ne peut honnêtement promettre une durée de vie universelle pour une batterie au plomb régénérée. La vie restante dépend de ce qui n'allait pas, du matériau déjà perdu, de la façon dont la batterie est utilisée et chargée ensuite, et du fait que sa récupération est prouvée par des tests plutôt qu'affirmée par le marketing.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-much-does-battery-regeneration-cost/",
+      "title": "Combien coûte la régénération d'une batterie ?",
+      "summary": "Il n'existe pas de prix universel honnête pour la régénération des batteries. Le coût dépend de la batterie, de son état, du travail réellement nécessaire, des tests, du transport, de la garantie et des règles locales — c'est pourquoi un devis transparent devrait venir après l'inspection, pas avant.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "Quand un enfant devrait-il être testé pour le plomb ?",
+      "summary": "La plupart des enfants ayant du plomb dans le sang ne présentent aucun symptôme évident, attendre qu'un enfant ait l'air malade est donc le mauvais test. L'âge, le lieu et une exposition possible — et non l'apparence — devraient motiver une conversation sur le dosage du plomb dans le sang. Cet article est une information générale, pas un avis médical pour un enfant en particulier.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-is-a-car-battery-recycled/",
+      "title": "Comment une batterie de voiture est-elle recyclée ?",
+      "summary": "Une batterie de voiture n'est pas démontée à la main dans une cour. Dans une usine formelle, elle est collectée entière, cassée sous contrôle, séparée en flux de plomb, de plastique et d'acide, et chaque flux est retransformé en produit — le plus souvent une batterie neuve.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "Peut-on désulfater une batterie au plomb à la maison ?",
+      "summary": "Parfois, une batterie qui semble finie est seulement sous-chargée — mais la limite entre la charge de routine à la maison et le travail qui relève d'un atelier spécialisé est une limite de sécurité, pas une question de confiance.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/fr/updates/which-batteries-can-go-in-household-trash/",
+      "title": "Quelles piles et batteries peuvent aller dans les ordures ménagères ?",
+      "summary": "Dans de nombreuses collectivités, seules les piles alcalines et zinc-carbone ordinaires peuvent aller dans les ordures ménagères — et même alors, le recyclage est préférable là où il existe. Les batteries au lithium, les piles boutons, les batteries rechargeables et les batteries au plomb relèvent d'un système de collecte, pas de la poubelle.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "Quelles sont les sources les plus courantes d'exposition des enfants au plomb ?",
+      "summary": "Il n'existe pas de classement mondial unique, car la source dominante dépend du lieu où vit l'enfant. La peinture et la poussière dominent dans les logements anciens ; le recyclage des batteries et l'industrie, près de ces sites ; l'eau, le sol et les produits de consommation comptent partout. Cet article classe les sources par contexte, sans pourcentages inventés.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "Que se passe-t-il si vous jetez une batterie de voiture à la poubelle ?",
+      "summary": "Une batterie de voiture dans les ordures ménagères ne disparaît pas. Elle traverse un système conçu pour les déchets ordinaires, emportant du plomb et de l'acide corrosif dans des lieux jamais conçus pour les contenir — et elle quitte une boucle de recyclage qui était prête à la reprendre.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "Quels sont les signes et symptômes de l'intoxication au plomb chez les enfants ?",
+      "summary": "La réponse honnête est qu'il n'y en a habituellement aucun de visible. La plupart des enfants ayant du plomb dans le sang ont l'air bien et se comportent bien, c'est pourquoi une analyse de sang — et non une liste de symptômes — permet de découvrir l'intoxication au plomb.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "Combien de temps dure une batterie au plomb ?",
+      "summary": "Une batterie de voiture dure habituellement de trois à cinq ans, mais cette fourchette cache plus qu'elle ne révèle. La chaleur, l'usage et la charge décident où se situe une batterie — et les batteries de secours suivent des règles entièrement différentes.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "Comment lire une fiche de données de sécurité d'une batterie au plomb : les 16 sections qui comptent",
+      "summary": "Avant qu'une batterie soit évaluée en vue d'une régénération, collectée ou envoyée au recyclage, quelqu'un devrait lire la fiche de données de sécurité de la batterie au plomb de ce produit précis. Lues dans le bon ordre, ses 16 sections indiquent à un atelier ce que contient la batterie, ce qui peut blesser les personnes et quoi faire dans les premières minutes après un déversement, une éclaboussure ou un incendie.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}

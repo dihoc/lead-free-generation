@@ -1,0 +1,337 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Lead-Free Generation Organization — Novedades",
+  "home_page_url": "https://leadfreegeneration.org/es/updates/",
+  "feed_url": "https://leadfreegeneration.org/es/feed.json",
+  "description": "Mantener el plomo fuera de la sangre de los niños",
+  "language": "es",
+  "icon": "https://leadfreegeneration.org/assets/icon-512.png",
+  "favicon": "https://leadfreegeneration.org/assets/favicon-32.png",
+  "authors": [
+    {
+      "name": "Lead-Free Generation Organization"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-lead-free-generation-organization/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-lead-free-generation-organization/",
+      "title": "¿Qué es Lead-Free Generation Organization?",
+      "summary": "Preguntas frecuentes honestas sobre la marca: un programa dirigido por su fundador, con sede en Vietnam, construido en torno a un lema — Keeping Lead Out of Children's Blood — y ceros publicados donde aún no hay resultados.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "url": "https://leadfreegeneration.org/es/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/",
+      "title": "¿Cómo se recogen en Vietnam las baterías de plomo-ácido usadas?",
+      "summary": "Mediante una cadena que empieza en el mostrador del taller: la batería vieja se entrega a cambio, la agregan recolectores y chatarreros y, por la vía formal, llega documentada a recicladores con licencia.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "url": "https://leadfreegeneration.org/es/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/",
+      "title": "¿Pueden reutilizarse las baterías de plomo-ácido usadas para almacenar energía?",
+      "summary": "A veces, pero solo tras pruebas, solo en un trabajo más suave y solo con una instalación segura y una ruta de reciclaje ya acordada.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "url": "https://leadfreegeneration.org/es/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/",
+      "title": "¿Cómo pueden saber los compradores si el plomo reciclado se produjo de forma segura?",
+      "summary": "Ningún certificado único lo demuestra. Los compradores necesitan una cadena de pruebas: instalaciones identificadas, licencias, trazabilidad y auditorías.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/who-pays-for-battery-recycling-under-epr/",
+      "url": "https://leadfreegeneration.org/es/updates/who-pays-for-battery-recycling-under-epr/",
+      "title": "¿Quién paga el reciclaje de baterías en el marco de la REP?",
+      "summary": "Con la responsabilidad ampliada del productor, el productor o importador que pone una batería en el mercado paga su sistema de fin de vida útil.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "url": "https://leadfreegeneration.org/es/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/",
+      "title": "¿Qué es una economía circular para las baterías y cómo funciona?",
+      "summary": "Una economía circular mantiene una batería, y luego sus materiales, en uso seguro el mayor tiempo posible, en lugar de tratarla como basura o chatarra.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/es/updates/can-a-sealed-lead-acid-battery-be-regenerated/",
+      "title": "¿Puede regenerarse una batería de plomo-ácido sellada?",
+      "summary": "A veces una batería sellada puede recuperarse de una descarga o de la sulfatación, pero no puede abrirse, rellenarse con agua ni tratarse como una batería inundada, y la desecación o el daño del material ponen fin al caso.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "url": "https://leadfreegeneration.org/es/updates/which-batteries-can-be-regenerated-and-which-cannot/",
+      "title": "¿Qué baterías pueden regenerarse y cuáles no?",
+      "summary": "La regeneración solo puede abordar algunas causas de la pérdida de rendimiento; una batería con material destruido necesita reciclaje con licencia, no otro ciclo de tratamiento.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "url": "https://leadfreegeneration.org/es/updates/how-do-you-clean-lead-dust-safely-at-home/",
+      "title": "¿Cómo limpiar el polvo de plomo de forma segura en casa?",
+      "summary": "La limpieza húmeda y una aspiradora HEPA auténtica protegen a los niños; barrer en seco y una aspiradora ordinaria pueden dispersar el mismo polvo que se intenta eliminar.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-long-does-a-regenerated-battery-last/",
+      "url": "https://leadfreegeneration.org/es/updates/how-long-does-a-regenerated-battery-last/",
+      "title": "¿Cuánto dura una batería regenerada?",
+      "summary": "Nadie puede prometer honestamente una vida útil universal para una batería de plomo-ácido regenerada. La vida restante depende de cuál era el problema, qué material ya se ha perdido, cómo se usa y se carga la batería después, y de si su recuperación se demuestra mediante pruebas en lugar de afirmarse en la publicidad.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-much-does-battery-regeneration-cost/",
+      "url": "https://leadfreegeneration.org/es/updates/how-much-does-battery-regeneration-cost/",
+      "title": "¿Cuánto cuesta la regeneración de baterías?",
+      "summary": "No existe un precio universal honesto para la regeneración de baterías. El coste depende de la batería, su estado, el trabajo realmente necesario, las pruebas, el transporte, la garantía y las normas locales, por lo que un presupuesto transparente debe venir después de la inspección, no antes.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/when-should-a-child-be-tested-for-lead/",
+      "url": "https://leadfreegeneration.org/es/updates/when-should-a-child-be-tested-for-lead/",
+      "title": "¿Cuándo debe hacerse a un niño una prueba de plomo?",
+      "summary": "La mayoría de los niños con plomo en la sangre no presentan síntomas evidentes, por lo que esperar a que un niño parezca enfermo es la prueba equivocada. La edad, el lugar y la posible exposición —no el aspecto— deben motivar una conversación sobre el análisis de plomo en sangre. Este artículo es información general, no consejo médico para un niño en particular.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-is-a-car-battery-recycled/",
+      "url": "https://leadfreegeneration.org/es/updates/how-is-a-car-battery-recycled/",
+      "title": "¿Cómo se recicla una batería de automóvil?",
+      "summary": "Una batería de automóvil no se desmonta a mano en un patio. En una planta formal se recoge entera, se rompe bajo control, se separa en flujos de plomo, plástico y ácido, y cada flujo se convierte de nuevo en un producto, con mayor frecuencia una batería nueva.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "url": "https://leadfreegeneration.org/es/updates/can-you-desulfate-a-lead-acid-battery-at-home/",
+      "title": "¿Se puede desulfatar una batería de plomo-ácido en casa?",
+      "summary": "A veces una batería que parece agotada solo está poco cargada, pero la línea entre la carga rutinaria en casa y el trabajo que corresponde a un taller especializado es una línea de seguridad, no una cuestión de confianza.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/which-batteries-can-go-in-household-trash/",
+      "url": "https://leadfreegeneration.org/es/updates/which-batteries-can-go-in-household-trash/",
+      "title": "¿Qué baterías pueden ir a la basura doméstica?",
+      "summary": "En muchas comunidades, solo las baterías alcalinas y de zinc-carbono ordinarias pueden ir a la basura doméstica, e incluso entonces se prefiere el reciclaje donde existe. Las baterías de litio, de botón, recargables y de plomo-ácido pertenecen a un sistema de recogida, no al cubo de basura.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/",
+      "title": "¿Cuáles son las fuentes más comunes de exposición de los niños al plomo?",
+      "summary": "No existe una única clasificación mundial, porque la fuente dominante depende de dónde vive el niño. La pintura y el polvo predominan en viviendas antiguas; el reciclaje de baterías y la industria, cerca de esos lugares; el agua, el suelo y los productos de consumo importan en todas partes. Este artículo ordena las fuentes por contexto, sin porcentajes inventados.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "url": "https://leadfreegeneration.org/es/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/",
+      "title": "¿Qué ocurre si se tira una batería de automóvil a la basura?",
+      "summary": "Una batería de automóvil en la basura doméstica no desaparece. Recorre un sistema creado para residuos ordinarios, llevando plomo y ácido corrosivo a lugares nunca diseñados para contenerlos, y abandona un circuito de reciclaje que estaba listo para recuperarla.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "url": "https://leadfreegeneration.org/es/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
+      "title": "¿Cuáles son los signos y síntomas de la intoxicación por plomo en niños?",
+      "summary": "La respuesta honesta es que normalmente no hay ninguno visible. La mayoría de los niños con plomo en la sangre se ven y actúan bien, por lo que un análisis de sangre —no una lista de síntomas— es la forma de detectar la intoxicación por plomo.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-long-does-a-lead-acid-battery-last/",
+      "url": "https://leadfreegeneration.org/es/updates/how-long-does-a-lead-acid-battery-last/",
+      "title": "¿Cuánto dura una batería de plomo-ácido?",
+      "summary": "Una batería de automóvil suele durar de tres a cinco años, pero ese intervalo oculta más de lo que revela. El calor, el uso y la carga deciden dónde queda una batería, y las baterías de reserva siguen reglas totalmente distintas.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/es/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "url": "https://leadfreegeneration.org/es/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/",
+      "title": "¿Cómo leer una ficha de datos de seguridad de una batería de plomo-ácido?: las 16 secciones que importan",
+      "summary": "Antes de evaluar una batería para su regeneración, recogerla o enviarla a reciclar, alguien debería leer la ficha de datos de seguridad de la batería de plomo-ácido de ese producto exacto. Leídas en el orden correcto, sus 16 secciones indican a un taller qué hay dentro de la batería, qué puede dañar a las personas y qué hacer en los primeros minutos tras un derrame, una salpicadura o un incendio.",
+      "date_published": "2026-12-15T00:00:00+00:00",
+      "date_modified": "2026-12-15T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    }
+  ]
+}
