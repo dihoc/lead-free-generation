@@ -1,4 +1,4 @@
-/* Lead-Free Generation — shared site script (10 Dec 2026).
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
    falls back to its plain POST action (which returns you to the page with a confirmation). */
 (function () {
@@ -11,13 +11,13 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Open menu");
+    menuBtn.setAttribute("aria-label", "مینیو کھولیں");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      menuBtn.setAttribute("aria-label", open ? "مینیو بند کریں" : "مینیو کھولیں");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -105,7 +105,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("Thank you — your message has been sent.");
+      showToast("شکریہ — آپ کا پیغام بھیج دیا گیا ہے۔");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
-      if (status) { status.textContent = "Sending your message…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "بھیجا جا رہا ہے…"; }
+      if (status) { status.textContent = "آپ کا پیغام بھیجا جا رہا ہے…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Still sending — the form service is responding slowly. Please wait a little longer.";
+        if (status && submitting) status.textContent = "ابھی بھی بھیجا جا رہا ہے — فارم سروس آہستہ جواب دے رہی ہے۔ براہ کرم تھوڑی دیر اور انتظار کریں۔";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,7 +146,7 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Thank you — your message has been sent.");
+          showToast("شکریہ — آپ کا پیغام بھیج دیا گیا ہے۔");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
@@ -164,7 +164,7 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "Thank you — your subscription request has been sent.";
+  var NEWSLETTER_THANKS = "شکریہ — آپ کی سبسکرپشن کی درخواست بھیج دی گئی ہے۔";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     var subbed = null;
@@ -194,10 +194,10 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "No results found. Try another word, or browse the sitemap.",
-    resultsFor: "results for",
-    resultFor: "result for",
-    resultsFew: "results for (few)",
+    noResults: "کوئی نتائج نہیں ملے۔ کوئی اور لفظ آزمائیں، یا سائٹ میپ دیکھیں۔",
+    resultsFor: "نتائج برائے",
+    resultFor: "نتیجہ برائے",
+    resultsFew: "نتائج برائے",
     pluralRule: "binary"
   };
   /* Plural rule for the results count. "binary" (default): 1 singular,

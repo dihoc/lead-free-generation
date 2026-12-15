@@ -1,4 +1,4 @@
-/* Lead-Free Generation — shared site script (10 Dec 2026).
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
    falls back to its plain POST action (which returns you to the page with a confirmation). */
 (function () {
@@ -11,13 +11,13 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "Ouvrir le menu");
+    menuBtn.setAttribute("aria-label", "Открыть меню");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+      menuBtn.setAttribute("aria-label", open ? "Закрыть меню" : "Открыть меню");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -105,7 +105,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("Merci — votre message a été envoyé.");
+      showToast("Спасибо — ваше сообщение отправлено.");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "Envoi en cours…"; }
-      if (status) { status.textContent = "Envoi de votre message…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "Отправка…"; }
+      if (status) { status.textContent = "Отправка вашего сообщения…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "Envoi toujours en cours — le service de formulaire répond lentement. Veuillez patienter encore un peu.";
+        if (status && submitting) status.textContent = "Отправка продолжается — служба форм отвечает медленно. Подождите ещё немного.";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,7 +146,7 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("Merci — votre message a été envoyé.");
+          showToast("Спасибо — ваше сообщение отправлено.");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
@@ -164,7 +164,7 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "Merci — votre demande d'inscription a été envoyée.";
+  var NEWSLETTER_THANKS = "Спасибо — ваша заявка на подписку отправлена.";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     var subbed = null;
@@ -194,13 +194,13 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "Aucun résultat trouvé. Essayez un autre mot, ou parcourez le plan du site.",
-    resultsFor: "résultats pour",
-    resultFor: "résultat pour",
-    resultsFew: "résultats pour",
-    pluralRule: "binary"
+    noResults: "Ничего не найдено. Попробуйте другое слово или посмотрите карту сайта.",
+    resultsFor: "результатов по запросу",
+    resultFor: "результат по запросу",
+    resultsFew: "результата по запросу",
+    pluralRule: "ru"
   };
-  /* Plural rule for the results count. "binary" (default): 1 singular,
+  /* Plural rule for the results count. "ru" (default): 1 singular,
      else plural. "ru": 1 singular, 2-4 few, 5+ plural. "ar": 1 singular,
      2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
      rule is "ru" or "ar", so its English literal is never displayed. */

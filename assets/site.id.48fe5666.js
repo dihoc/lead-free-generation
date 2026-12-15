@@ -1,4 +1,4 @@
-/* Lead-Free Generation — shared site script (10 Dec 2026).
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
    falls back to its plain POST action (which returns you to the page with a confirmation). */
 (function () {
@@ -11,13 +11,13 @@
     if (!mobileMenu || !menuBtn) return;
     mobileMenu.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.setAttribute("aria-label", "打开菜单");
+    menuBtn.setAttribute("aria-label", "Buka menu");
   }
   if (menuBtn && mobileMenu) {
     menuBtn.addEventListener("click", function () {
       var open = mobileMenu.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "关闭菜单" : "打开菜单");
+      menuBtn.setAttribute("aria-label", open ? "Tutup menu" : "Buka menu");
     });
     mobileMenu.querySelectorAll("a").forEach(function (a) {
       a.addEventListener("click", closeMenu);
@@ -105,7 +105,7 @@
     if (sent === "1") {
       var thanks = document.getElementById("form-sent");
       if (thanks) thanks.hidden = false;
-      showToast("谢谢——您的留言已发送。");
+      showToast("Terima kasih — pesan Anda telah terkirim.");
     }
     if (sendFailed === "failed") {
       var errBox0 = document.getElementById("form-error");
@@ -126,13 +126,13 @@
       if (errBox) errBox.hidden = true;
       if (thanksBox) thanksBox.hidden = true;
       var origLabel = btn ? btn.textContent : "";
-      if (btn) { btn.disabled = true; btn.textContent = "发送中…"; }
-      if (status) { status.textContent = "正在发送您的留言…"; status.hidden = false; }
+      if (btn) { btn.disabled = true; btn.textContent = "Mengirim…"; }
+      if (status) { status.textContent = "Mengirim pesan Anda…"; status.hidden = false; }
       /* After 60s with no answer, say so — but never abort: the
          submission may still complete server-side, and failing early
          risks a duplicate if the visitor resubmits. */
       slowTimer = setTimeout(function () {
-        if (status && submitting) status.textContent = "仍在发送——表单服务响应缓慢。请稍等片刻。";
+        if (status && submitting) status.textContent = "Masih mengirim — layanan formulir merespons dengan lambat. Mohon tunggu sebentar lagi.";
       }, 60000);
       fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
         .then(function (res) {
@@ -146,7 +146,7 @@
           if (thanksBox) thanksBox.hidden = false;
           form.reset();
           if (btn) { btn.disabled = false; btn.textContent = origLabel; }
-          showToast("谢谢——您的留言已发送。");
+          showToast("Terima kasih — pesan Anda telah terkirim.");
           if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
         })
         .catch(function () {
@@ -164,7 +164,7 @@
      ?subscribed=1 (not ?sent=1) so this never shows the contact form's
      thank-you box. With JS off the plain POST still works and the
      redirect lands on #newsletter. */
-  var NEWSLETTER_THANKS = "谢谢——您的订阅申请已发送。";
+  var NEWSLETTER_THANKS = "Terima kasih — permintaan langganan Anda telah dikirim.";
   var nlForm = document.getElementById("newsletter-form");
   if (nlForm) {
     var subbed = null;
@@ -194,10 +194,10 @@
      only: with JS off the search page explains that and links to the
      sitemap instead. */
   var SEARCH_STRINGS = {
-    noResults: "未找到结果。请换个词试试，或浏览网站地图。",
-    resultsFor: "条结果，关于",
-    resultFor: "条结果，关于",
-    resultsFew: "条结果，关于",
+    noResults: "Tidak ada hasil yang ditemukan. Coba kata lain, atau jelajahi peta situs.",
+    resultsFor: "hasil untuk",
+    resultFor: "hasil untuk",
+    resultsFew: "hasil untuk",
     pluralRule: "binary"
   };
   /* Plural rule for the results count. "binary" (default): 1 singular,

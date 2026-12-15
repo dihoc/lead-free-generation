@@ -1,4 +1,4 @@
-/* Lead-Free Generation — shared site script (10 Dec 2026).
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
    Works with JS off: content is visible by default and the contact form
    falls back to its plain POST action (which returns you to the page with a confirmation). */
 (function () {

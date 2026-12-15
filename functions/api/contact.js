@@ -1,4 +1,4 @@
-// Contact-form endpoint for Lead-Free Generation (Cloudflare Pages Function).
+// Contact-form endpoint for Lead-Free Generation Organization (Cloudflare Pages Function).
 //
 // Receives the form POST, validates it, and sends the message via Resend to
 // contact@leadfreegeneration.org (reply-to: the visitor's email).
@@ -18,7 +18,7 @@
 // the page can tell it apart from a contact message.
 
 const TO = "contact@leadfreegeneration.org";
-const FROM = "Lead-Free Generation <contact@leadfreegeneration.org>";
+const FROM = "Lead-Free Generation Organization <contact@leadfreegeneration.org>";
 const MAX_MESSAGE = 1500;
 
 function json(data, status) {
