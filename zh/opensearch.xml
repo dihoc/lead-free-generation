@@ -5,5 +5,5 @@
   <Url type="text/html" template="https://leadfreegeneration.org/zh/search/?q={searchTerms}"/>
   <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
   <InputEncoding>UTF-8</InputEncoding>
-  <Language>zh</Language>
+  <Language>zh-CN</Language>
 </OpenSearchDescription>
