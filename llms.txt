@@ -70,7 +70,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Data](https://leadfreegeneration.org/data/): the data hub we plan to build; no dataset published yet.
 - [Policies](https://leadfreegeneration.org/policy/): child safeguarding v0.1 published; four more policies not yet published.
 - [Donor pack](https://leadfreegeneration.org/get-involved/donor-pack/): five planned funds, all unfunded, all costs to be confirmed.
-- [Updates](https://leadfreegeneration.org/updates/): 139 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
+- [Updates](https://leadfreegeneration.org/updates/): 157 plain-language explainers on childhood lead poisoning, plus news when there is verified news to share.
 - [Sources](https://leadfreegeneration.org/sources/): every figure on the site, with its source, date and reference year.
 - [Privacy](https://leadfreegeneration.org/privacy/): the site has no server and stores nothing; how the contact form works.
 - [Terms of use](https://leadfreegeneration.org/terms/): how content may be shared; targets are targets, not results.
@@ -739,3 +739,21 @@ Every page on this site, in every language, plus every article:
 - https://leadfreegeneration.org/updates/electric-two-wheelers-lead-acid/
 - https://leadfreegeneration.org/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/
 - https://leadfreegeneration.org/updates/how-long-does-a-lead-acid-battery-last/
+- https://leadfreegeneration.org/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/
+- https://leadfreegeneration.org/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/
+- https://leadfreegeneration.org/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/
+- https://leadfreegeneration.org/updates/which-batteries-can-go-in-household-trash/
+- https://leadfreegeneration.org/updates/can-you-desulfate-a-lead-acid-battery-at-home/
+- https://leadfreegeneration.org/updates/how-is-a-car-battery-recycled/
+- https://leadfreegeneration.org/updates/when-should-a-child-be-tested-for-lead/
+- https://leadfreegeneration.org/updates/how-much-does-battery-regeneration-cost/
+- https://leadfreegeneration.org/updates/how-long-does-a-regenerated-battery-last/
+- https://leadfreegeneration.org/updates/how-do-you-clean-lead-dust-safely-at-home/
+- https://leadfreegeneration.org/updates/which-batteries-can-be-regenerated-and-which-cannot/
+- https://leadfreegeneration.org/updates/can-a-sealed-lead-acid-battery-be-regenerated/
+- https://leadfreegeneration.org/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/
+- https://leadfreegeneration.org/updates/who-pays-for-battery-recycling-under-epr/
+- https://leadfreegeneration.org/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/
+- https://leadfreegeneration.org/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/
+- https://leadfreegeneration.org/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/
+- https://leadfreegeneration.org/updates/what-is-lead-free-generation-organization/
