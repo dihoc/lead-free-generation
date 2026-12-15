@@ -169,8 +169,8 @@
  <h2>Register your funding intent</h2>
  <p>We cannot accept money yet. If you may fund a defined item once we can lawfully receive it, register your intent below — your email and the item and level of interest in your message. We will reply to discuss the purpose and reporting, and contact you again when we are legally able to receive funds. This is not a donation, creates no obligation, and no payment is taken or requested.</p>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">Write to us</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Write to us</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript is off — the form still sends directly and brings you back here with a confirmation, or write directly to contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Thank you — your message has been sent.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

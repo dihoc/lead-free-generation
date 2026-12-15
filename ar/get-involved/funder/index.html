@@ -169,8 +169,8 @@
  <h2>سجل نية التمويل</h2>
  <p>لا نستطيع قبول المال بعد. إذا كنت قد تمول بندًا محددًا عندما نستطيع قبوله قانونًا، فسجل نيتك أدناه — بريدك الإلكتروني والبند ومستوى الاهتمام في رسالتك. سنرد عليك لمناقشة الغرض والتقارير، وسنتصل بك مجددًا عندما نستطيع قبول الأموال قانونًا. هذا ليس تبرعًا، ولا ينشئ التزامًا، ولا يُحصّل أو يُطلب أي دفع.</p>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">راسلنا</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">راسلنا</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">جافاسكربت متوقفة — النموذج يرسل مباشرة ويعيدك إلى هنا مع تأكيد، أو راسلنا مباشرة على contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>شكرًا لك — تم إرسال رسالتك.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

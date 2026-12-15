@@ -145,8 +145,8 @@
  </ul>
  </div>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">ہم سے رابطہ کریں</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">ہم سے رابطہ کریں</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">جاوا اسکرپٹ بند ہے — فارم پھر بھی براہ راست بھیجتا ہے اور تصدیق کے ساتھ آپ کو یہیں واپس لاتا ہے، یا براہ راست contact@leadfreegeneration.org پر لکھیں۔</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>شکریہ — آپ کا پیغام بھیج دیا گیا ہے۔</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

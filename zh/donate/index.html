@@ -162,8 +162,8 @@
 <h2>登记您的资助意向</h2>
 <p>我们还不能接受资金。如果您可能在我们能够合法接收时资助某个确定项目，请在下方登记意向 — 您的电子邮箱，以及在留言中写明项目与意向程度。我们会回复您，商讨资助目的与报告方式，并在能够合法接收资金时再次联系您。这不是捐款，不产生任何义务，也不收取或要求任何付款。</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">写信给我们</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">写信给我们</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript 已关闭——表单仍可直接发送，并会带您回到此处显示确认信息，或直接写信至 contact@leadfreegeneration.org。</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>谢谢——您的留言已发送。</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

@@ -162,8 +162,8 @@
 <h2>Зарегистрируйте намерение финансирования</h2>
 <p>Мы пока не можем принимать деньги. Если вы сможете профинансировать определённый пункт, когда мы сможем законно его принять, зарегистрируйте намерение ниже: ваш адрес эл. почты, а в сообщении — пункт и уровень интереса. Мы ответим, чтобы обсудить назначение и отчётность, и свяжемся снова, когда сможем законно принимать средства. Это не пожертвование, не создаёт обязательств, и никакая оплата не взимается и не запрашивается.</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">Напишите нам</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Напишите нам</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript отключён — форма по-прежнему отправляется напрямую и возвращает вас сюда с подтверждением, или напишите напрямую на contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Спасибо — ваше сообщение отправлено.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

@@ -162,8 +162,8 @@
 <h2>Enregistrez votre intention de financement</h2>
 <p>Nous ne pouvons pas encore accepter d'argent. Si vous pouviez financer un poste défini lorsque nous pourrons le recevoir légalement, enregistrez votre intention ci-dessous : votre e-mail, le poste et le niveau d'intérêt dans votre message. Nous vous répondrons pour discuter de l'objet et des rapports, et nous vous recontacterons lorsque nous pourrons légalement recevoir des fonds. Ceci n'est pas un don, ne crée aucune obligation, et aucun paiement n'est prélevé ni demandé.</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">Écrivez-nous</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Écrivez-nous</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript est désactivé — le formulaire envoie quand même directement et vous ramène ici avec une confirmation, ou écrivez directement à contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Merci — votre message a été envoyé.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

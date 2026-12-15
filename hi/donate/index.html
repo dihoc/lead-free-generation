@@ -162,8 +162,8 @@
 <h2>अपना वित्तपोषण इरादा दर्ज करें</h2>
 <p>हम अभी धन स्वीकार नहीं कर सकते। यदि हम कानूनी रूप से प्राप्त कर सकने पर आप किसी निश्चित मद का वित्तपोषण कर सकते हैं, तो नीचे अपना इरादा दर्ज करें — आपका ईमेल और संदेश में मद व रुचि का स्तर। हम उद्देश्य और रिपोर्टिंग पर चर्चा के लिए उत्तर देंगे, और कानूनी रूप से धन प्राप्त कर सकने पर फिर संपर्क करेंगे। यह दान नहीं है, कोई दायित्व नहीं बनाता, और कोई भुगतान न लिया जाता है न माँगा जाता है।</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">हमें लिखें</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">हमें लिखें</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript बंद है — फ़ॉर्म फिर भी सीधे भेजा जाता है और पुष्टि के साथ आपको यहाँ वापस लाता है, या सीधे contact@leadfreegeneration.org पर लिखें।</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>धन्यवाद — आपका संदेश भेज दिया गया है।</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

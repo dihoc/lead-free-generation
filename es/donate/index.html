@@ -162,8 +162,8 @@
 <h2>Registre su intención de financiación</h2>
 <p>Aún no podemos aceptar dinero. Si pudiera financiar una partida definida cuando podamos recibirla legalmente, registre su intención abajo: su correo y la partida y nivel de interés en su mensaje. Le responderemos para hablar del propósito y la rendición de informes, y volveremos a contactarle cuando podamos recibir fondos legalmente. Esto no es una donación, no crea obligación y no se cobra ni se solicita ningún pago.</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">Escríbenos</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Escríbenos</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript está desactivado: el formulario se envía igualmente de forma directa y te devuelve aquí con una confirmación, o escribe directamente a contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Gracias: tu mensaje se ha enviado.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

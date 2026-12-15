@@ -169,8 +169,8 @@
  <h2>Catat niat pendanaan Anda</h2>
  <p>Kami belum dapat menerima uang. Jika Anda mungkin mendanai item tertentu setelah kami dapat menerimanya secara sah, catat niat Anda di bawah — email Anda serta item dan tingkat minat dalam pesan. Kami akan membalas untuk membahas tujuan dan pelaporan, dan menghubungi Anda lagi ketika kami sah menerima dana. Ini bukan donasi, tidak menimbulkan kewajiban, dan tidak ada pembayaran yang diambil atau diminta.</p>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">Tulis kepada kami</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Tulis kepada kami</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript dimatikan — formulir tetap terkirim langsung dan membawa Anda kembali ke sini dengan konfirmasi, atau tulis langsung ke contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Terima kasih — pesan Anda telah terkirim.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

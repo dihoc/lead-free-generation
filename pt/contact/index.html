@@ -154,8 +154,8 @@
  <p>Perguntas comuns: ver as <a href="/pt/faq/">Perguntas frequentes</a>.</p>
  </div>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">Escreva para nós</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">Escreva para nós</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">O JavaScript está desativado — o formulário continua enviando diretamente e vai trazê-lo de volta aqui com uma confirmação, ou escreva diretamente para contact@leadfreegeneration.org.</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>Obrigado — sua mensagem foi enviada.</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

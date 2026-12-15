@@ -154,8 +154,8 @@
  <p>सामान्य प्रश्न: <a href="/hi/faq/">FAQ</a> देखें।</p>
  </div>
  <div class="contact-card reveal">
-      <h3 class="u-display-135">हमें लिखें</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">हमें लिखें</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript बंद है — फ़ॉर्म फिर भी सीधे भेजा जाता है और पुष्टि के साथ आपको यहाँ वापस लाता है, या सीधे contact@leadfreegeneration.org पर लिखें।</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>धन्यवाद — आपका संदेश भेज दिया गया है।</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">

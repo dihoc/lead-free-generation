@@ -162,8 +162,8 @@
 <h2>আপনার অর্থায়ন অভিপ্রায় নথিভুক্ত করুন</h2>
 <p>আমরা এখনো অর্থ গ্রহণ করতে পারি না। আমরা আইনত গ্রহণ করতে পারলে আপনি যদি নির্দিষ্ট খাতে অর্থায়ন করতে পারেন, নিচে আপনার অভিপ্রায় নথিভুক্ত করুন — আপনার ইমেল এবং বার্তায় খাত ও আগ্রহের মাত্রা। আমরা উদ্দেশ্য ও প্রতিবেদন নিয়ে আলোচনার জন্য উত্তর দেব, এবং আইনত তহবিল গ্রহণ করতে পারলে আবার যোগাযোগ করব। এটি দান নয়, কোনো বাধ্যবাধকতা তৈরি করে না, এবং কোনো অর্থপ্রদান নেওয়া বা চাওয়া হয় না।</p>
 <div class="contact-card reveal">
-      <h3 class="u-display-135">আমাদের লিখুন</h3>
-      <form id="contact-form" action="/api/contact" method="POST">
+      <h3 class="u-display-135" id="contact-form-heading">আমাদের লিখুন</h3>
+      <form id="contact-form" aria-labelledby="contact-form-heading" action="/api/contact" method="POST">
         <noscript><p class="form-note">JavaScript বন্ধ আছে — ফর্মটি তবুও সরাসরি পাঠাবে এবং নিশ্চিতকরণসহ আপনাকে এখানে ফিরিয়ে আনবে, অথবা সরাসরি contact@leadfreegeneration.org-এ লিখুন।</p></noscript>
         <p class="form-sent" id="form-sent" role="status" tabindex="-1" hidden>ধন্যবাদ — আপনার বার্তা পাঠানো হয়েছে।</p>
         <input type="text" name="_honeypot" class="u-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
