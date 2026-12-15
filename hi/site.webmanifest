@@ -1,0 +1,90 @@
+{
+  "name": "Lead-Free Generation Organization",
+  "short_name": "Lead-Free",
+  "id": "/hi/",
+  "categories": [
+    "health",
+    "education"
+  ],
+  "description": "बच्चों के खून से सीसा दूर रखना",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "/hi/",
+  "scope": "/hi/",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "shortcuts": [
+    {
+      "name": "मुफ़्त टूलकिट",
+      "short_name": "मुफ़्त टूलकिट",
+      "url": "/hi/toolkit/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "अपडेट",
+      "short_name": "अपडेट",
+      "url": "/hi/updates/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "संपर्क",
+      "short_name": "संपर्क",
+      "url": "/hi/contact/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

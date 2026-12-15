@@ -1,0 +1,90 @@
+{
+  "name": "Lead-Free Generation Organization",
+  "short_name": "Lead-Free",
+  "id": "/bn/",
+  "categories": [
+    "health",
+    "education"
+  ],
+  "description": "শিশুদের রক্ত থেকে সিসা দূরে রাখা",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/bn/",
+  "scope": "/bn/",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "shortcuts": [
+    {
+      "name": "বিনামূল্যের টুলকিট",
+      "short_name": "বিনামূল্যের টুলকিট",
+      "url": "/bn/toolkit/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "আপডেট",
+      "short_name": "আপডেট",
+      "url": "/bn/updates/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "যোগাযোগ",
+      "short_name": "যোগাযোগ",
+      "url": "/bn/contact/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

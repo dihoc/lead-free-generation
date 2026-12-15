@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Lead-Free</ShortName>
+  <Description>Rechercher sur le site — Lead-Free Generation Organization — Garder le plomb hors du sang des enfants</Description>
+  <Url type="text/html" template="https://leadfreegeneration.org/fr/search/?q={searchTerms}"/>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Language>fr</Language>
+</OpenSearchDescription>

@@ -1,0 +1,90 @@
+{
+  "name": "Lead-Free Generation Organization",
+  "short_name": "Lead-Free",
+  "id": "/ur/",
+  "categories": [
+    "health",
+    "education"
+  ],
+  "description": "بچوں کے خون سے سیسہ دور رکھنا",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "/ur/",
+  "scope": "/ur/",
+  "display": "standalone",
+  "background_color": "#14532d",
+  "theme_color": "#14532d",
+  "shortcuts": [
+    {
+      "name": "مفت ٹول کٹ",
+      "short_name": "مفت ٹول کٹ",
+      "url": "/ur/toolkit/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "اپ ڈیٹس",
+      "short_name": "اپ ڈیٹس",
+      "url": "/ur/updates/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
+      "name": "رابطہ",
+      "short_name": "رابطہ",
+      "url": "/ur/contact/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

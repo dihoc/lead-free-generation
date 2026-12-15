@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Lead-Free</ShortName>
+  <Description>সাইট অনুসন্ধান করুন — Lead-Free Generation Organization — শিশুদের রক্ত থেকে সিসা দূরে রাখা</Description>
+  <Url type="text/html" template="https://leadfreegeneration.org/bn/search/?q={searchTerms}"/>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Language>bn</Language>
+</OpenSearchDescription>
