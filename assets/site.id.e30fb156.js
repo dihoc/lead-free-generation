@@ -1,0 +1,908 @@
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
+   Works with JS off: content is visible by default and the contact form
+   falls back to its plain POST action (which returns you to the page with a confirmation). */
+(function () {
+  "use strict";
+
+  /* ---------- mobile menu (two levels) ---------- */
+  var menuBtn = document.querySelector(".menu-btn"),
+      mobileMenu = document.getElementById("mobile-menu");
+  function closeMenu() {
+    if (!mobileMenu || !menuBtn) return;
+    mobileMenu.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Buka menu");
+    /* Reset open submenus too: reopening the menu used to
+       resurrect whichever submenu was expanded last time. */
+    mobileMenu.querySelectorAll(".mm-sub-btn").forEach(function (b) {
+      b.setAttribute("aria-expanded", "false");
+      var sub = document.getElementById(b.getAttribute("aria-controls"));
+      if (sub) sub.classList.remove("open");
+    });
+  }
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", function () {
+      if (mobileMenu.classList.contains("open")) { closeMenu(); return; }
+      mobileMenu.classList.add("open");
+      menuBtn.setAttribute("aria-expanded", "true");
+      menuBtn.setAttribute("aria-label", "Tutup menu");
+    });
+    mobileMenu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", closeMenu);
+    });
+    document.addEventListener("keydown", function (ev) {
+      /* Only when open: Escape anywhere else (search box, form
+         field, desktop) must not steal focus to the menu button. */
+      if (ev.key === "Escape" &&
+          mobileMenu.classList.contains("open")) {
+        closeMenu();
+        menuBtn.focus();
+      }
+    });
+    /* Rotating/resizing past the desktop breakpoint (1280px,
+       where the CSS hides the hamburger) used to leave the
+       open mobile panel rendered under the desktop header
+       with aria-expanded=true and no visible button to close
+       it. Close it there; focus inside the panel moves to
+       the desktop nav instead of being dropped. */
+    var desktopMq = window.matchMedia("(min-width: 1280px)");
+    var onDesktopMq = function (ev) {
+      if (!ev.matches || !mobileMenu.classList.contains("open")) return;
+      var hadFocus = mobileMenu.contains(document.activeElement);
+      closeMenu();
+      if (hadFocus) {
+        var nav = document.getElementById("site-nav");
+        if (nav) nav.focus();
+      }
+    };
+    if (desktopMq.addEventListener)
+      desktopMq.addEventListener("change", onDesktopMq);
+    else if (desktopMq.addListener)
+      desktopMq.addListener(onDesktopMq);
+  }
+  /* mobile submenu toggle */
+  document.querySelectorAll(".mm-sub-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var sub = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!sub) return;
+      var open = sub.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+  /* desktop submenu: CSS opens it on hover/focus-within as well
+     as the click .open class, so aria-expanded must track the
+     visual state, not just clicks. Closing while the pointer or
+     focus is still inside needs .sub-closed, otherwise
+     :hover/:focus-within reopens it at once (Escape included);
+     the suppression lifts once both have left the wrap. */
+  function subVisual(wrap) {
+    return wrap.classList.contains("open") ||
+      (!wrap.classList.contains("sub-closed") &&
+       (wrap._subHover || wrap._subFocus));
+  }
+  function syncSub(wrap) {
+    var b = wrap.querySelector(".sub-btn");
+    if (b) b.setAttribute("aria-expanded",
+                          subVisual(wrap) ? "true" : "false");
+  }
+  document.querySelectorAll(".has-sub").forEach(function (wrap) {
+    var btn = wrap.querySelector(".sub-btn");
+    if (!btn) return;
+    wrap.addEventListener("mouseenter", function () {
+      wrap._subHover = true; syncSub(wrap);
+    });
+    wrap.addEventListener("mouseleave", function () {
+      wrap._subHover = false;
+      if (!wrap._subFocus) wrap.classList.remove("sub-closed");
+      syncSub(wrap);
+    });
+    wrap.addEventListener("focusin", function () {
+      wrap._subFocus = true; syncSub(wrap);
+    });
+    wrap.addEventListener("focusout", function (ev) {
+      if (wrap.contains(ev.relatedTarget)) return;
+      wrap._subFocus = false;
+      if (!wrap._subHover) wrap.classList.remove("sub-closed");
+      syncSub(wrap);
+    });
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      if (subVisual(wrap)) {
+        wrap.classList.remove("open");
+        wrap.classList.add("sub-closed");
+      } else {
+        wrap.classList.remove("sub-closed");
+        wrap.classList.add("open");
+      }
+      syncSub(wrap);
+    });
+  });
+  document.addEventListener("click", function (ev) {
+    document.querySelectorAll(".has-sub.open").forEach(function (wrap) {
+      if (!wrap.contains(ev.target)) {
+        wrap.classList.remove("open");
+        syncSub(wrap);
+      }
+    });
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "Escape") return;
+    document.querySelectorAll(".has-sub").forEach(function (wrap) {
+      if (!subVisual(wrap)) return;
+      var b = wrap.querySelector(".sub-btn");
+      var inside = b && wrap.contains(document.activeElement);
+      wrap.classList.remove("open");
+      wrap.classList.add("sub-closed");
+      if (inside) b.focus();
+      syncSub(wrap);
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById("toast"), toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 5000);
+  }
+
+  /* ---------- contact form: preset + submit ---------- */
+  var AS_MAP = {
+    partner: "Country partner applicant",
+    "country-partner": "Country partner applicant",
+    funder: "Funder / sponsor",
+    knowledge: "Expert / researcher",
+    contributor: "Expert / researcher",
+    "knowledge-contributor": "Expert / researcher",
+    policy: "International organisation — policy / partnership",
+    media: "Media"
+  };
+  /* Apply each preset value once. This runs again on every
+     hashchange, and the contact page carries in-page anchors
+     (#main, #languages, #site-footer): without the guard, a
+     visitor who changed the category and then clicked an anchor
+     had it silently reset to the ?as= preset. A different
+     preset arriving in the hash still applies. */
+  var lastAsApplied = null;
+  function applyAsParam() {
+    var as = null;
+    try { as = new URLSearchParams(window.location.search).get("as"); } catch (e) {}
+    if (!as) {
+      var hash = window.location.hash || "", qi = hash.indexOf("?");
+      if (qi >= 0) {
+        try { as = new URLSearchParams(hash.slice(qi + 1)).get("as"); } catch (e) {}
+      }
+    }
+    if (!as || !AS_MAP[as] || as === lastAsApplied) return;
+    var sel = document.getElementById("c-cat");
+    if (sel) { sel.value = AS_MAP[as]; lastAsApplied = as; }
+  }
+  applyAsParam();
+  window.addEventListener("hashchange", applyAsParam);
+
+  var form = document.getElementById("contact-form");
+  if (form) {
+    /* Live character count for the 1,500-character message limit: the
+       note under the textarea states the limit, but maxlength truncates
+       a long paste silently; the counter shows (n / 1,500) as you type.
+       Plain text inside the aria-describedby note -- no live region, so
+       screen readers are not interrupted on every keystroke. */
+    var msgBox = document.getElementById("c-msg"),
+        msgCount = document.getElementById("c-msg-count");
+    if (msgBox && msgCount) {
+      var updateMsgCount = function () {
+        msgCount.textContent = "(" + msgBox.value.length + " / 1,500)";
+      };
+      msgBox.addEventListener("input", updateMsgCount);
+      form.addEventListener("reset", function () {
+        setTimeout(updateMsgCount, 0);
+      });
+      updateMsgCount();
+    }
+    /* thank-you / failure after the plain-POST redirect back here
+       (?sent=1 / ?send=failed from /api/contact) */
+    var sent = null, sendFailed = null, sentVia = null;
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      sent = qs.get("sent");
+      sendFailed = qs.get("send");
+      sentVia = qs.get("via");
+    } catch (e) {}
+    if (sent === "1") {
+      var thanks = document.getElementById("form-sent");
+      if (thanks) { thanks.hidden = false; thanks.focus(); }
+      showToast("Terima kasih — pesan Anda telah terkirim.");
+    }
+    /* A newsletter failure is tagged via=newsletter and belongs
+       to the footer form below, even on this page: without the
+       tag it showed this form's error box and told the visitor
+       their message had failed when their signup had. */
+    if (sendFailed === "failed" && sentVia !== "newsletter") {
+      var errBox0 = document.getElementById("form-error");
+      if (errBox0) { errBox0.hidden = false; errBox0.setAttribute("tabindex", "-1"); errBox0.focus(); }
+    }
+    /* Submit via fetch when JS is available: immediate feedback while the
+       form service answers. No-JS browsers still use the plain
+       POST redirect above, so the form keeps working with JS off. */
+    var btn = document.getElementById("form-submit-btn"),
+        status = document.getElementById("form-status"),
+        errBox = document.getElementById("form-error"),
+        thanksBox = document.getElementById("form-sent"),
+        submitting = false, slowTimer = null;
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (submitting) return;
+      submitting = true;
+      if (errBox) errBox.hidden = true;
+      if (thanksBox) thanksBox.hidden = true;
+      var origLabel = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Mengirim…"; }
+      if (status) { status.textContent = "Mengirim pesan Anda…"; status.hidden = false; }
+      /* After 60s with no answer, say so — but never abort: the
+         submission may still complete server-side, and failing early
+         risks a duplicate if the visitor resubmits. */
+      slowTimer = setTimeout(function () {
+        if (status && submitting) status.textContent = "Masih mengirim — layanan formulir merespons dengan lambat. Mohon tunggu sebentar lagi.";
+      }, 60000);
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Form HTTP " + res.status);
+          return res;
+        })
+        .then(function () {
+          clearTimeout(slowTimer);
+          submitting = false;
+          if (status) status.hidden = true;
+          if (thanksBox) thanksBox.hidden = false;
+          /* reset() also returns the two selects to their
+             page defaults (category to the first option,
+             preferred language to the page language), so a
+             second message after a successful send was
+             silently re-categorised -- a Media enquiry
+             became a country-partner application. Keep the
+             visitor's own choices across the reset. */
+          var catSel = document.getElementById("c-cat"),
+              langSel = document.getElementById("c-lang"),
+              keepCat = catSel ? catSel.value : null,
+              keepLang = langSel ? langSel.value : null;
+          form.reset();
+          if (catSel && keepCat) catSel.value = keepCat;
+          if (langSel && keepLang) langSel.value = keepLang;
+          if (btn) { btn.disabled = false; btn.textContent = origLabel; }
+          showToast("Terima kasih — pesan Anda telah terkirim.");
+          /* Move focus to the confirmation (tabindex=-1, role=status),
+             mirroring the error path: scroll alone left keyboard and
+             screen-reader users on the re-enabled Send button with no
+             sign the reset form had actually been sent. */
+          if (thanksBox) thanksBox.focus();
+        })
+        .catch(function () {
+          clearTimeout(slowTimer);
+          submitting = false;
+          if (status) status.hidden = true;
+          if (errBox) { errBox.hidden = false; errBox.setAttribute("tabindex", "-1"); errBox.focus(); }
+          if (btn) { btn.disabled = false; btn.textContent = origLabel; }
+        });
+    });
+  }
+
+  /* ---------- newsletter form (footer) ---------- */
+  /* Posts to /api/contact with intent=newsletter; the function replies
+     ?subscribed=1 (not ?sent=1) so this never shows the contact form's
+     thank-you box. With JS off the plain POST still works and the
+     redirect lands on #newsletter. */
+  var NEWSLETTER_THANKS = "Terima kasih — permintaan langganan Anda telah dikirim.";
+  var NEWSLETTER_ERROR = "Pengiriman gagal. Silakan coba lagi, atau tulis langsung kepada kami di contact@leadfreegeneration.org.";
+  var nlForm = document.getElementById("newsletter-form");
+  if (nlForm) {
+    /* One note element carries both outcomes; the text is set
+       every time, so an error never leaves thanks wording (or
+       the reverse) behind for the next attempt. */
+    function showNewsletterNote(text) {
+      var note = document.getElementById("newsletter-sent");
+      if (!note) return;
+      note.textContent = text;
+      note.hidden = false;
+      note.setAttribute("tabindex", "-1");
+      note.focus();
+    }
+    var subbed = null, nlFailed = null, nlVia = null;
+    try {
+      var nlQs = new URLSearchParams(window.location.search);
+      subbed = nlQs.get("subscribed");
+      nlFailed = nlQs.get("send");
+      nlVia = nlQs.get("via");
+    } catch (e) {}
+    if (subbed === "1") {
+      showNewsletterNote(NEWSLETTER_THANKS);
+      showToast(NEWSLETTER_THANKS);
+    }
+    /* A failed no-JS signup redirects back here with
+       ?send=failed&via=newsletter. Only the contact page read
+       send=failed (for its own error box), so on every other
+       page the failure was silent and the address lost, and on
+       the contact page itself the signup failure was blamed on
+       the message form. Show it by the newsletter form; an
+       untagged send=failed without a contact form (an older
+       landing) still shows here, and the contact form's own
+       failure keeps its error box, not both. */
+    if (nlFailed === "failed" &&
+        (nlVia === "newsletter" ||
+         !document.getElementById("contact-form"))) {
+      showNewsletterNote(NEWSLETTER_ERROR);
+    }
+    var nlSubmitting = false;
+    nlForm.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      /* Guard like the contact form: a double click must not send
+         two subscription requests. */
+      if (nlSubmitting) return;
+      nlSubmitting = true;
+      var nlNote = document.getElementById("newsletter-sent");
+      if (nlNote) nlNote.hidden = true;
+      var nlBtn = nlForm.querySelector('button[type="submit"]');
+      var nlLabel = nlBtn ? nlBtn.textContent : "";
+      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "Mengirim…"; }
+      fetch(nlForm.action, { method: "POST", body: new FormData(nlForm), headers: { "Accept": "application/json" } })
+        .then(function (res) { if (!res.ok) throw new Error("Form HTTP " + res.status); return res; })
+        .then(function () {
+          nlSubmitting = false;
+          if (nlBtn) { nlBtn.disabled = false; nlBtn.textContent = nlLabel; }
+          nlForm.reset();
+          showNewsletterNote(NEWSLETTER_THANKS);
+          showToast(NEWSLETTER_THANKS);
+        })
+        .catch(function () {
+          /* No plain-submit fallback: re-POSTing can duplicate
+             a signup the server did process, and a second
+             failure landed on the silent ?send=failed. Say so
+             here and let the visitor retry. */
+          nlSubmitting = false;
+          if (nlBtn) { nlBtn.disabled = false; nlBtn.textContent = nlLabel; }
+          showNewsletterNote(NEWSLETTER_ERROR);
+        });
+    });
+  }
+
+  /* ---------- site search (/search/?q=) ---------- */
+  /* The index URL comes from window.LFG_SEARCH_INDEX, set by the page
+     template (assets/search-index.<lang>.json). Search is client-side
+     only: with JS off the search page explains that and links to the
+     sitemap instead. */
+  var SEARCH_STRINGS = {
+    noResults: "Tidak ada hasil yang ditemukan. Coba kata lain, atau jelajahi peta situs.",
+    loadError: "Pencarian tidak dapat dimuat. Silakan coba lagi, atau jelajahi peta situs.",
+    resultsFor: "hasil untuk",
+    resultFor: "hasil untuk",
+    resultsFew: "hasil untuk",
+    pluralRule: "binary"
+  };
+  /* Plural rule for the results count. "binary" (default): 1 singular,
+     else plural. "ru": by last digit -- 21/31/101 singular,
+     22-24/32-34 few, 11-14 and the rest many. "ar": 1 singular,
+     2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
+     rule is "ru" or "ar", so its English literal is never displayed. */
+  function pluralResults(n) {
+    var r = SEARCH_STRINGS.pluralRule;
+    if (r === "ru") {
+      var d = n % 10, h = n % 100;
+      if (d === 1 && h !== 11) return SEARCH_STRINGS.resultFor;
+      if (d >= 2 && d <= 4 && (h < 12 || h > 14))
+        return SEARCH_STRINGS.resultsFew;
+      return SEARCH_STRINGS.resultsFor;
+    }
+    if (r === "ar") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n === 2 ? SEARCH_STRINGS.resultsFew
+      : (n >= 3 && n <= 10 ? SEARCH_STRINGS.resultsFor : SEARCH_STRINGS.resultFor));
+    return n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor;
+  }
+  var searchResults = document.getElementById("search-results"),
+      searchStatus = document.getElementById("search-status"),
+      searchInput = document.getElementById("search-page-q");
+  /* Fold diacritics so a query typed without them still matches
+     accented text (vi "nguon chi" -> "nguồn chì", es "ninos" ->
+     "niños"): Latin combining marks, Vietnamese đ, and Arabic
+     harakat only; Devanagari/Bengali marks are left alone.
+     Units fold too: the micro sign and Greek mu become "u" and
+     subscript/superscript digits become plain digits, because
+     visitors without those keys type "ug/dL" and "CO2" -- on the
+     live English index that matched 0 pages, against 81 for
+     "µg/dL" and 18 for "CO₂". Every mapping is one character to
+     one character, so the snippet/highlight index maps hold. */
+  function foldSearch(s) {
+    /* Script variants fold too, because visitors type on their
+       own keyboard, not the site's: French oe/ae ligatures
+       ("oeuvre" matched 0 pages, the ligature form 6), Arabic
+       alef/teh-marbuta/alef-maksura and hamza carriers typed
+       plain (plain-alef "children" 0, hamza form 65), Urdu
+       yeh/kaf/heh typed with the Arabic letters (0 against
+       40/113/112), tatweel, Arabic/Urdu/Hindi/Bengali digits
+       typed native (digit five 0 against 137+ pages with
+       western 5), and fullwidth Latin/digits from a Chinese
+       IME (0 against 15/247). Urdu bari yeh is left distinct:
+       it is a different word ending, not a keyboard variant.
+       Ligature expansion is safe: the snippet/highlight index
+       maps already record one entry per folded character. */
+    return (s || "").toLowerCase().replace(/đ/g, "d")
+      /* Typographic punctuation folds to the keyboard form
+         (search-typo-punct): phone keyboards autocorrect
+         "children's" to the curly apostrophe and pasted text
+         carries en/em dashes, but the index uses straight
+         marks -- on the live English index the curly form
+         matched 0 pages against 87, "lead\u2013acid" 0 against
+         109, French "l\u2019enfant" 0 against 5. One character
+         to one character, so the index maps hold. */
+      .replace(/[\u2018\u2019\u201a\u201b\u02bc\u0060\u00b4]/g, "'")
+      .replace(/[\u201c\u201d\u201e\u00ab\u00bb]/g, '"')
+      .replace(/[\u2010-\u2015\u2212\u00ad]/g, "-")
+      /* Internal punctuation is not a word boundary the
+         visitor must reproduce (search-internal-punct):
+         typing without the apostrophe matched nothing --
+         "childrens" 0 pages against 87 for "children's" on
+         the live English index, "dont" 0 against 30, French
+         "nest" missed the 60 pages writing "n'est" -- and a
+         hyphenated query missed the spaced spelling:
+         "blood-lead" 11 against 97 for "blood lead",
+         "lead-acid" 109 against 120 pages carrying both
+         words, "who/ihme" 54 against every page carrying
+         both names. The apostrophe drops out entirely and
+         hyphen/slash fold to a space, on the query and the
+         index alike, so the two spellings are one search;
+         the phrase bonus still ranks the exact compound
+         first. The snippet/highlight index maps record one
+         entry per folded character, so a dropped apostrophe
+         (like the tatweel below) keeps the marks aligned. */
+      .replace(/'/g, "")
+      .replace(/[-/]/g, " ")
+      /* Decimal/thousands separators fold to the dot
+         (search-decimal-sep): vi/fr/es/pt/id/ru write
+         decimals with a comma, but the index mixes both
+         forms, so on the live indexes "40,4" matched
+         7 vi / 10 fr pages and "40.4" 5 / 5, against
+         11 / 14 for the union; "1.000.000" matched 4 vi
+         pages against 15 for the union. The Arabic
+         decimal/thousands marks and the fullwidth comma
+         fold the same way. One character to one
+         character, so the index maps hold, and a
+         sentence comma folding to a dot changes no word
+         match: edge punctuation is stripped either way. */
+      .replace(/[,\u060c\uff0c\u066b\u066c]/g, ".")
+      .replace(/\u0153/g, "oe").replace(/\u00e6/g, "ae")
+      .replace(/[\u0622\u0623\u0625\u0671]/g, "\u0627")
+      .replace(/\u0629/g, "\u0647")
+      .replace(/[\u0649\u06cc]/g, "\u064a")
+      .replace(/\u06a9/g, "\u0643")
+      .replace(/[\u06c1\u06be]/g, "\u0647")
+      .replace(/\u0624/g, "\u0648")
+      .replace(/\u0626/g, "\u064a")
+      .replace(/\u0640/g, "")
+      .replace(/[\u0660-\u0669\u06f0-\u06f9\u0966-\u096f\u09e6-\u09ef]/g,
+        function (c) {
+          return String("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669\u06f0\u06f1\u06f2\u06f3\u06f4\u06f5\u06f6\u06f7\u06f8\u06f9\u0966\u0967\u0968\u0969\u096a\u096b\u096c\u096d\u096e\u096f\u09e6\u09e7\u09e8\u09e9\u09ea\u09eb\u09ec\u09ed\u09ee\u09ef".indexOf(c) % 10);
+        })
+      .replace(/[\uff10-\uff19\uff41-\uff5a]/g, function (c) {
+        return String.fromCharCode(c.charCodeAt(0) - 0xfee0);
+      })
+      .replace(/[\u00b5\u03bc]/g, "u")
+      .replace(/[\u2080-\u2089]/g, function (c) {
+        return String(c.charCodeAt(0) - 0x2080);
+      })
+      .replace(/[\u2070\u00b9\u00b2\u00b3\u2074-\u2079]/g,
+        function (c) {
+          return "0123456789"["\u2070\u00b9\u00b2\u00b3\u2074\u2075\u2076\u2077\u2078\u2079".indexOf(c)];
+        })
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f\u064b-\u0652]/g, "");
+  }
+  /* Edge punctuation is not part of the word: '"lead paint"',
+     "(lead)", "lead!" and "children." used to match nothing (or
+     only pages carrying that exact mark), because the token kept
+     its quotes/brackets/sentence mark. Strip marks from the
+     edges of each folded word -- internal hyphen, apostrophe and
+     slash stay, so "lead-acid", "children's" and "µg/dL" are
+     unchanged. A punctuation-only query yields no words. */
+  function searchWords(q) {
+    var edge = /^[.,;:!?()\[\]{}<>"'\u2018\u2019\u201c\u201d\u00ab\u00bb\-\u2013\u2014\/\\|@#$%^&*_+=~`\u2022\u00b7\u2026\u061f\u060c\u061b\u3002\u3001\uff0c\uff01\uff1f\uff1a\uff1b\u300c\u300d\u300e\u300f\uff08\uff09\u3010\u3011]+|[.,;:!?()\[\]{}<>"'\u2018\u2019\u201c\u201d\u00ab\u00bb\-\u2013\u2014\/\\|@#$%^&*_+=~`\u2022\u00b7\u2026\u061f\u060c\u061b\u3002\u3001\uff0c\uff01\uff1f\uff1a\uff1b\u300c\u300d\u300e\u300f\uff08\uff09\u3010\u3011]+$/g;
+    return foldSearch(q).split(/\s+/).map(function (w) {
+      return w.replace(edge, "");
+    }).filter(Boolean);
+  }
+  function searchSnippet(entry, q) {
+    var hay = (entry.lede || "") + " " + (entry.text || "");
+    /* Fold with an index map: stripping combining marks shortens
+       the string, so a folded index is not an original index. */
+    var folded = "", posMap = [];
+    for (var k = 0; k < hay.length; k++) {
+      var f = foldSearch(hay[k]);
+      for (var j = 0; j < f.length; j++) { folded += f[j]; posMap.push(k); }
+    }
+    /* Multi-word queries rarely occur as an exact phrase ("blood
+       lead children" matches 123 pages, the phrase itself none),
+       so fall back to the longest word -- the most specific one --
+       instead of giving up and showing the lede. */
+    var needles = [searchWords(q).join(" ")].concat(
+      searchWords(q)
+        .sort(function (a, b) { return b.length - a.length; }))
+      .filter(Boolean);
+    var fi = -1;
+    for (var nI = 0; nI < needles.length && fi < 0; nI++) {
+      fi = folded.indexOf(needles[nI]);
+    }
+    var i = fi < 0 ? -1 : posMap[fi];
+    if (i < 0) return entry.lede || "";
+    var start = Math.max(0, i - 60);
+    return (start > 0 ? "… " : "") + hay.slice(start, start + 200) +
+           (start + 200 < hay.length ? " …" : "");
+  }
+  /* Highlight the matched words in a result title/snippet:
+     plain-text results gave no sign why a page matched, worst
+     for multi-word queries where the snippet shows only one
+     word. Built from text nodes + <mark>, never innerHTML, so
+     index text cannot inject markup. Folded with an index map
+     like the snippet, so a query typed without diacritics marks
+     the accented original. Overlapping matches merge; capped
+     so a one-letter query cannot shred the snippet. */
+  function appendHighlighted(el, text, q) {
+    text = text || "";
+    var words = searchWords(q);
+    if (!words.length) { el.textContent = text; return; }
+    var folded = "", posMap = [];
+    for (var k = 0; k < text.length; k++) {
+      var f = foldSearch(text[k]);
+      for (var j = 0; j < f.length; j++) { folded += f[j]; posMap.push(k); }
+    }
+    var spans = [];
+    words.forEach(function (w) {
+      var at = 0, fi;
+      while ((fi = folded.indexOf(w, at)) >= 0 && spans.length < 40) {
+        spans.push([fi, fi + w.length]); at = fi + w.length;
+      }
+    });
+    if (!spans.length) { el.textContent = text; return; }
+    spans.sort(function (a, b) { return a[0] - b[0] || b[1] - a[1]; });
+    var merged = [spans[0]];
+    spans.slice(1).forEach(function (s) {
+      var last = merged[merged.length - 1];
+      if (s[0] <= last[1]) last[1] = Math.max(last[1], s[1]);
+      else merged.push(s);
+    });
+    var cursor = 0;
+    merged.forEach(function (s) {
+      var start = posMap[s[0]], end = posMap[s[1] - 1] + 1;
+      /* Trailing combining marks folded away belong to the
+         marked letter (decomposed accents, Arabic harakat). */
+      while (end < text.length &&
+             /[\u0300-\u036f\u064b-\u0652]/.test(text[end])) end++;
+      if (start > cursor)
+        el.appendChild(document.createTextNode(text.slice(cursor, start)));
+      var m = document.createElement("mark");
+      m.textContent = text.slice(start, end);
+      el.appendChild(m);
+      cursor = end;
+    });
+    if (cursor < text.length)
+      el.appendChild(document.createTextNode(text.slice(cursor)));
+  }
+  var searchIndexPromise = null, searchSeq = 0,
+      searchDefaultStatus = searchStatus ? searchStatus.textContent : "";
+  function runSearch(q, fromInput) {
+    if (!searchResults || !window.LFG_SEARCH_INDEX) return;
+    if (searchInput && !fromInput) searchInput.value = q;
+    var seq = ++searchSeq;
+    if (!q || !searchWords(q).length) {
+      searchResults.innerHTML = "";
+      searchResults.removeAttribute("aria-busy");
+      if (searchStatus) searchStatus.textContent = searchDefaultStatus;
+      return;
+    }
+    searchResults.setAttribute("aria-busy", "true");
+    if (!searchIndexPromise) {
+      searchIndexPromise = fetch(window.LFG_SEARCH_INDEX)
+        .then(function (res) {
+          if (!res.ok) throw new Error("Search index HTTP " + res.status);
+          return res.json();
+        });
+    }
+    searchIndexPromise.then(function (entries) {
+      if (seq !== searchSeq) return;
+      searchResults.removeAttribute("aria-busy");
+      var words = searchWords(q);
+      var phrase = words.join(" ");
+      /* Rank, do not just list in index order: "lead paint" used
+         to open with listing/sitemap pages that merely mention
+         both words, ahead of the Lead in paint explainer. Title
+         matches outweigh lede, lede outweighs body; the exact
+         phrase adds a bonus at each level. Ties keep index order. */
+      var hits = [];
+      entries.forEach(function (e, idx) {
+        var t = foldSearch(e.title || ""),
+            l = foldSearch(e.lede || ""),
+            x = foldSearch(e.text || "");
+        var hay = t + " " + l + " " + x;
+        if (!words.every(function (w) { return hay.indexOf(w) >= 0; })) return;
+        var score = 0;
+        words.forEach(function (w) {
+          if (t.indexOf(w) >= 0) score += 10;
+          if (l.indexOf(w) >= 0) score += 3;
+          if (x.indexOf(w) >= 0) score += 1;
+        });
+        if (words.length > 1) {
+          if (t.indexOf(phrase) >= 0) score += 20;
+          if (l.indexOf(phrase) >= 0) score += 8;
+          if (x.indexOf(phrase) >= 0) score += 4;
+        }
+        hits.push({ e: e, score: score, idx: idx });
+      });
+      hits.sort(function (a, b) {
+        return b.score - a.score || a.idx - b.idx;
+      });
+      hits = hits.map(function (h) { return h.e; });
+      var n = hits.length;
+      if (searchStatus) {
+        searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
+          : n + " " + pluralResults(n) +
+            " \u201c" + q + "\u201d.";
+      }
+      searchResults.innerHTML = "";
+      if (!n) return;
+      var ul = document.createElement("ul");
+      ul.className = "search-list";
+      hits.forEach(function (e) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = e.url; appendHighlighted(a, e.title, q);
+        var p = document.createElement("p");
+        p.className = "search-snippet";
+        appendHighlighted(p, searchSnippet(e, q), q);
+        li.appendChild(a); li.appendChild(p); ul.appendChild(li);
+      });
+      searchResults.appendChild(ul);
+    }).catch(function () {
+      searchIndexPromise = null;
+      if (seq !== searchSeq) return;
+      searchResults.removeAttribute("aria-busy");
+      /* A failed load is not an empty result set: saying
+         "no results, try another word" sends the visitor
+         chasing the query when the index never arrived. */
+      if (searchStatus) searchStatus.textContent = SEARCH_STRINGS.loadError;
+    });
+  }
+  if (searchResults) {
+    var q0 = "";
+    try { q0 = new URLSearchParams(window.location.search).get("q") || ""; } catch (e) {}
+    runSearch(q0.trim());
+    if (searchInput) {
+      var searchTimer = null;
+      /* The query on screen belongs in the URL, like the updates
+         filter (?topic=&month=): typing used to leave the URL
+         untouched, so the results could not be shared, a reload
+         lost the query, and clearing the box left the old ?q=
+         behind for a reload to resurrect. replaceState on the
+         same 250ms debounce as the search itself, so typing adds
+         no history entries; other params (e.g. ?subscribed=1)
+         and the hash are preserved, clearing removes ?q=. */
+      function writeSearchUrl(q) {
+        try {
+          var qs = new URLSearchParams(window.location.search);
+          if (q) qs.set("q", q); else qs.delete("q");
+          var s = qs.toString();
+          window.history.replaceState(null, "",
+            window.location.pathname + (s ? "?" + s : "") +
+            window.location.hash);
+        } catch (e) {}
+      }
+      searchInput.addEventListener("input", function () {
+        if (searchTimer) clearTimeout(searchTimer);
+        searchTimer = setTimeout(function () {
+          var q = searchInput.value.trim();
+          writeSearchUrl(q);
+          runSearch(q, true);
+        }, 250);
+      });
+      /* Enter used to reload the whole page (focus lost, scroll
+         reset) although live typing already had the results.
+         Run in place; replaceState keeps the shareable ?q= URL.
+         The header search forms still navigate here as before. */
+      var searchForm = document.querySelector(".search-page-form");
+      if (searchForm) {
+        searchForm.addEventListener("submit", function (ev) {
+          ev.preventDefault();
+          if (searchTimer) clearTimeout(searchTimer);
+          var q = searchInput.value.trim();
+          writeSearchUrl(q);
+          runSearch(q, true);
+        });
+      }
+    }
+  }
+
+  /* ---------- updates library filters (/updates/) ---------- */
+  /* Buttons carry data-filter-topic (all/invitations/solving/other);
+     the month <select> and every <li> carry data-month. Filtering is
+     client-side; with JS off the full list simply shows. */
+  var filters = document.getElementById("updates-filters");
+  if (filters) {
+    var updatesList = document.getElementById("updates-list");
+    var monthSel = document.getElementById("updates-month");
+    var status = document.getElementById("updates-status");
+    var topic = "all", month = "all";
+    function applyFilters() {
+      if (!updatesList) return;
+      var shown = 0, total = 0;
+      updatesList.querySelectorAll("li[data-topic]").forEach(function (li) {
+        total += 1;
+        var okTopic = topic === "all" || li.getAttribute("data-topic") === topic;
+        var okMonth = month === "all" || li.getAttribute("data-month") === month;
+        li.hidden = !(okTopic && okMonth);
+        if (!li.hidden) shown += 1;
+      });
+      if (status) {
+        var tpl = status.getAttribute("data-template") || "{n} / {total}";
+        status.textContent = tpl.replace("{n}", shown)
+                                .replace("{total}", total);
+      }
+    }
+    function syncTopicButtons() {
+      filters.querySelectorAll("[data-filter-topic]").forEach(function (b) {
+        var on = b.getAttribute("data-filter-topic") === topic;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    /* Filter state belongs in the URL, like search (?q=) and the
+       contact preset (?as=): without it a shared link to the
+       partnership-invitations view lands on the full list and a
+       reload loses the filter. replaceState, so filtering does
+       not pile up history entries; other params and the hash
+       (e.g. ?subscribed=1, #newsletter) are preserved. */
+    function writeFilterUrl() {
+      try {
+        var qs = new URLSearchParams(window.location.search);
+        if (topic === "all") qs.delete("topic"); else qs.set("topic", topic);
+        if (month === "all") qs.delete("month"); else qs.set("month", month);
+        var q = qs.toString();
+        window.history.replaceState(null, "",
+          window.location.pathname + (q ? "?" + q : "") +
+          window.location.hash);
+      } catch (e) {}
+    }
+    /* Restore from the URL, validated against the controls that
+       actually exist: an unknown topic/month falls back to all
+       instead of filtering the list to nothing. */
+    try {
+      var initQs = new URLSearchParams(window.location.search);
+      var wantTopic = initQs.get("topic"), wantMonth = initQs.get("month");
+      if (wantTopic) {
+        filters.querySelectorAll("[data-filter-topic]").forEach(function (b) {
+          if (b.getAttribute("data-filter-topic") === wantTopic) topic = wantTopic;
+        });
+      }
+      if (wantMonth && monthSel) {
+        for (var oi = 0; oi < monthSel.options.length; oi++) {
+          if (monthSel.options[oi].value === wantMonth) {
+            month = wantMonth; monthSel.value = wantMonth;
+          }
+        }
+      }
+    } catch (e) {}
+    filters.querySelectorAll("[data-filter-topic]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        topic = btn.getAttribute("data-filter-topic");
+        syncTopicButtons();
+        applyFilters();
+        writeFilterUrl();
+      });
+    });
+    if (monthSel) monthSel.addEventListener("change", function () {
+      month = monthSel.value; applyFilters(); writeFilterUrl();
+    });
+    syncTopicButtons();
+    applyFilters();
+  }
+
+  /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */
+  function revealAll() {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+  }
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.05, rootMargin: "0px 0px 500px 0px" });
+    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    window.addEventListener("load", function () { setTimeout(revealAll, 1000); });
+    setTimeout(revealAll, 3500);
+  } else {
+    revealAll();
+  }
+  /* Closed <details> print as bare summaries: the FAQ,
+     donate and funder answers (17 per language) never
+     reached paper unless the visitor opened each one
+     first. Open them for print, then restore exactly the
+     ones opened here -- ones the visitor had open stay
+     open. The guard keeps a second beforeprint (print
+     preview re-entry) from overwriting the restore list
+     with the now-all-open state. */
+  var printOpenedDetails = null;
+  window.addEventListener("beforeprint", function () {
+    revealAll();
+    if (printOpenedDetails) return;
+    printOpenedDetails = [];
+    document.querySelectorAll("details:not([open])")
+      .forEach(function (d) { d.open = true; printOpenedDetails.push(d); });
+  });
+  window.addEventListener("afterprint", function () {
+    if (!printOpenedDetails) return;
+    printOpenedDetails.forEach(function (d) { d.open = false; });
+    printOpenedDetails = null;
+  });
+
+  /* ---------- language switch keeps page state ---------- */
+  /* The switch links are static bare paths, so switching
+     language dropped the state the page had put in its own
+     URL: a search query (?q=), the updates filter
+     (?topic=&month=), the contact preset (?as=) and any
+     deep-link hash (FAQ details ids are the same in all
+     12 languages). Carry those four params plus the hash;
+     result-state params (?sent=, ?subscribed=, ?send=)
+     stay behind, or the other language would show a
+     thanks/error for a form submitted in this one. Sync
+     on load and again at hover/focus/click time, because
+     typing and filtering rewrite the URL after load. */
+  var langLinks = document.querySelectorAll("a[hreflang]");
+  if (langLinks.length) {
+    var langBase = [];
+    langLinks.forEach(function (a) {
+      langBase.push(a.getAttribute("href"));
+    });
+    var syncLangLinks = function () {
+      var keep = new URLSearchParams();
+      try {
+        var cur = new URLSearchParams(window.location.search);
+        ["q", "topic", "month", "as"].forEach(function (k) {
+          var v = cur.get(k);
+          if (v) keep.set(k, v);
+        });
+      } catch (e) {}
+      var qs = keep.toString();
+      var suffix = (qs ? "?" + qs : "") +
+                   (window.location.hash || "");
+      langLinks.forEach(function (a, i) {
+        if (langBase[i]) a.setAttribute("href", langBase[i] + suffix);
+      });
+    };
+    syncLangLinks();
+    ["click", "auxclick", "focusin", "mouseover"].forEach(
+      function (ev) {
+        document.addEventListener(ev, function (e) {
+          if (e.target && e.target.closest &&
+              e.target.closest("a[hreflang]")) syncLangLinks();
+        }, true);
+      });
+    window.addEventListener("hashchange", syncLangLinks);
+  }
+
+  /* ---------- details deep links ---------- */
+  /* FAQ answers are <details id="..."> and are linked directly
+     (e.g. /faq/#can-my-child-be-tested-now). The id is on the
+     details element itself, so fragment navigation alone lands
+     on a closed summary with the answer hidden. Open the target
+     on load and whenever the hash changes. */
+  function openHashDetails() {
+    var id = (window.location.hash || "").slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(decodeURIComponent(id)); }
+    catch (e) { el = document.getElementById(id); }
+    if (!el) return;
+    var d = el.tagName === "DETAILS" ? el
+      : (el.closest ? el.closest("details") : null);
+    if (d && !d.open) {
+      d.open = true;
+      if (el !== d && el.scrollIntoView) el.scrollIntoView();
+    }
+  }
+  openHashDetails();
+  window.addEventListener("hashchange", openHashDetails);
+})();
