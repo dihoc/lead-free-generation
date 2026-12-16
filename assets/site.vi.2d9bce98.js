@@ -1,0 +1,419 @@
+/* Lead-Free Generation Organization — shared site script (10 Dec 2026).
+   Works with JS off: content is visible by default and the contact form
+   falls back to its plain POST action (which returns you to the page with a confirmation). */
+(function () {
+  "use strict";
+
+  /* ---------- mobile menu (two levels) ---------- */
+  var menuBtn = document.querySelector(".menu-btn"),
+      mobileMenu = document.getElementById("mobile-menu");
+  function closeMenu() {
+    if (!mobileMenu || !menuBtn) return;
+    mobileMenu.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.setAttribute("aria-label", "Mở menu");
+  }
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", function () {
+      var open = mobileMenu.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      menuBtn.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
+    });
+    mobileMenu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", closeMenu);
+    });
+    document.addEventListener("keydown", function (ev) {
+      /* Only when open: Escape anywhere else (search box, form
+         field, desktop) must not steal focus to the menu button. */
+      if (ev.key === "Escape" &&
+          mobileMenu.classList.contains("open")) {
+        closeMenu();
+        menuBtn.focus();
+      }
+    });
+  }
+  /* mobile submenu toggle */
+  document.querySelectorAll(".mm-sub-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var sub = document.getElementById(btn.getAttribute("aria-controls"));
+      if (!sub) return;
+      var open = sub.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+  /* desktop submenu: CSS opens it on hover/focus-within as well
+     as the click .open class, so aria-expanded must track the
+     visual state, not just clicks. Closing while the pointer or
+     focus is still inside needs .sub-closed, otherwise
+     :hover/:focus-within reopens it at once (Escape included);
+     the suppression lifts once both have left the wrap. */
+  function subVisual(wrap) {
+    return wrap.classList.contains("open") ||
+      (!wrap.classList.contains("sub-closed") &&
+       (wrap._subHover || wrap._subFocus));
+  }
+  function syncSub(wrap) {
+    var b = wrap.querySelector(".sub-btn");
+    if (b) b.setAttribute("aria-expanded",
+                          subVisual(wrap) ? "true" : "false");
+  }
+  document.querySelectorAll(".has-sub").forEach(function (wrap) {
+    var btn = wrap.querySelector(".sub-btn");
+    if (!btn) return;
+    wrap.addEventListener("mouseenter", function () {
+      wrap._subHover = true; syncSub(wrap);
+    });
+    wrap.addEventListener("mouseleave", function () {
+      wrap._subHover = false;
+      if (!wrap._subFocus) wrap.classList.remove("sub-closed");
+      syncSub(wrap);
+    });
+    wrap.addEventListener("focusin", function () {
+      wrap._subFocus = true; syncSub(wrap);
+    });
+    wrap.addEventListener("focusout", function (ev) {
+      if (wrap.contains(ev.relatedTarget)) return;
+      wrap._subFocus = false;
+      if (!wrap._subHover) wrap.classList.remove("sub-closed");
+      syncSub(wrap);
+    });
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      if (subVisual(wrap)) {
+        wrap.classList.remove("open");
+        wrap.classList.add("sub-closed");
+      } else {
+        wrap.classList.remove("sub-closed");
+        wrap.classList.add("open");
+      }
+      syncSub(wrap);
+    });
+  });
+  document.addEventListener("click", function (ev) {
+    document.querySelectorAll(".has-sub.open").forEach(function (wrap) {
+      if (!wrap.contains(ev.target)) {
+        wrap.classList.remove("open");
+        syncSub(wrap);
+      }
+    });
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key !== "Escape") return;
+    document.querySelectorAll(".has-sub").forEach(function (wrap) {
+      if (!subVisual(wrap)) return;
+      var b = wrap.querySelector(".sub-btn");
+      var inside = b && wrap.contains(document.activeElement);
+      wrap.classList.remove("open");
+      wrap.classList.add("sub-closed");
+      if (inside) b.focus();
+      syncSub(wrap);
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById("toast"), toastTimer = null;
+  function showToast(msg) {
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("show"); }, 5000);
+  }
+
+  /* ---------- contact form: preset + submit ---------- */
+  var AS_MAP = {
+    partner: "Country partner applicant",
+    "country-partner": "Country partner applicant",
+    funder: "Funder / sponsor",
+    knowledge: "Expert / researcher",
+    contributor: "Expert / researcher",
+    "knowledge-contributor": "Expert / researcher",
+    policy: "International organisation — policy / partnership",
+    media: "Media"
+  };
+  function applyAsParam() {
+    var as = null;
+    try { as = new URLSearchParams(window.location.search).get("as"); } catch (e) {}
+    if (!as) {
+      var hash = window.location.hash || "", qi = hash.indexOf("?");
+      if (qi >= 0) {
+        try { as = new URLSearchParams(hash.slice(qi + 1)).get("as"); } catch (e) {}
+      }
+    }
+    if (!as || !AS_MAP[as]) return;
+    var sel = document.getElementById("c-cat");
+    if (sel) sel.value = AS_MAP[as];
+  }
+  applyAsParam();
+  window.addEventListener("hashchange", applyAsParam);
+
+  var form = document.getElementById("contact-form");
+  if (form) {
+    /* thank-you / failure after the plain-POST redirect back here
+       (?sent=1 / ?send=failed from /api/contact) */
+    var sent = null, sendFailed = null;
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      sent = qs.get("sent");
+      sendFailed = qs.get("send");
+    } catch (e) {}
+    if (sent === "1") {
+      var thanks = document.getElementById("form-sent");
+      if (thanks) thanks.hidden = false;
+      showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+    }
+    if (sendFailed === "failed") {
+      var errBox0 = document.getElementById("form-error");
+      if (errBox0) { errBox0.hidden = false; errBox0.setAttribute("tabindex", "-1"); errBox0.focus(); }
+    }
+    /* Submit via fetch when JS is available: immediate feedback while the
+       form service answers. No-JS browsers still use the plain
+       POST redirect above, so the form keeps working with JS off. */
+    var btn = document.getElementById("form-submit-btn"),
+        status = document.getElementById("form-status"),
+        errBox = document.getElementById("form-error"),
+        thanksBox = document.getElementById("form-sent"),
+        submitting = false, slowTimer = null;
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      if (submitting) return;
+      submitting = true;
+      if (errBox) errBox.hidden = true;
+      if (thanksBox) thanksBox.hidden = true;
+      var origLabel = btn ? btn.textContent : "";
+      if (btn) { btn.disabled = true; btn.textContent = "Đang gửi…"; }
+      if (status) { status.textContent = "Đang gửi tin nhắn của bạn…"; status.hidden = false; }
+      /* After 60s with no answer, say so — but never abort: the
+         submission may still complete server-side, and failing early
+         risks a duplicate if the visitor resubmits. */
+      slowTimer = setTimeout(function () {
+        if (status && submitting) status.textContent = "Vẫn đang gửi — dịch vụ biểu mẫu phản hồi chậm. Vui lòng chờ thêm một chút.";
+      }, 60000);
+      fetch(form.action, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Form HTTP " + res.status);
+          return res;
+        })
+        .then(function () {
+          clearTimeout(slowTimer);
+          submitting = false;
+          if (status) status.hidden = true;
+          if (thanksBox) thanksBox.hidden = false;
+          form.reset();
+          if (btn) { btn.disabled = false; btn.textContent = origLabel; }
+          showToast("Cảm ơn bạn — tin nhắn của bạn đã được gửi.");
+          if (thanksBox && thanksBox.scrollIntoView) { try { thanksBox.scrollIntoView({ block: "nearest" }); } catch (e) {} }
+        })
+        .catch(function () {
+          clearTimeout(slowTimer);
+          submitting = false;
+          if (status) status.hidden = true;
+          if (errBox) { errBox.hidden = false; errBox.setAttribute("tabindex", "-1"); errBox.focus(); }
+          if (btn) { btn.disabled = false; btn.textContent = origLabel; }
+        });
+    });
+  }
+
+  /* ---------- newsletter form (footer) ---------- */
+  /* Posts to /api/contact with intent=newsletter; the function replies
+     ?subscribed=1 (not ?sent=1) so this never shows the contact form's
+     thank-you box. With JS off the plain POST still works and the
+     redirect lands on #newsletter. */
+  var NEWSLETTER_THANKS = "Cảm ơn — yêu cầu đăng ký của bạn đã được gửi.";
+  var nlForm = document.getElementById("newsletter-form");
+  if (nlForm) {
+    var subbed = null;
+    try { subbed = new URLSearchParams(window.location.search).get("subscribed"); } catch (e) {}
+    if (subbed === "1") {
+      var nlThanks = document.getElementById("newsletter-sent");
+      if (nlThanks) nlThanks.hidden = false;
+      showToast(NEWSLETTER_THANKS);
+    }
+    var nlSubmitting = false;
+    nlForm.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      /* Guard like the contact form: a double click must not send
+         two subscription requests. */
+      if (nlSubmitting) return;
+      nlSubmitting = true;
+      var nlBtn = nlForm.querySelector('button[type="submit"]');
+      var nlLabel = nlBtn ? nlBtn.textContent : "";
+      if (nlBtn) { nlBtn.disabled = true; nlBtn.textContent = "Đang gửi…"; }
+      fetch(nlForm.action, { method: "POST", body: new FormData(nlForm), headers: { "Accept": "application/json" } })
+        .then(function (res) { if (!res.ok) throw new Error("Form HTTP " + res.status); return res; })
+        .then(function () {
+          nlSubmitting = false;
+          if (nlBtn) { nlBtn.disabled = false; nlBtn.textContent = nlLabel; }
+          var t2 = document.getElementById("newsletter-sent");
+          if (t2) t2.hidden = false;
+          nlForm.reset();
+          showToast(NEWSLETTER_THANKS);
+        })
+        .catch(function () { nlForm.submit(); });
+    });
+  }
+
+  /* ---------- site search (/search/?q=) ---------- */
+  /* The index URL comes from window.LFG_SEARCH_INDEX, set by the page
+     template (assets/search-index.<lang>.json). Search is client-side
+     only: with JS off the search page explains that and links to the
+     sitemap instead. */
+  var SEARCH_STRINGS = {
+    noResults: "Không tìm thấy kết quả. Thử một từ khác, hoặc xem sơ đồ trang.",
+    resultsFor: "kết quả cho",
+    resultFor: "kết quả cho",
+    resultsFew: "kết quả cho",
+    pluralRule: "binary"
+  };
+  /* Plural rule for the results count. "binary" (default): 1 singular,
+     else plural. "ru": 1 singular, 2-4 few, 5+ plural. "ar": 1 singular,
+     2 dual, 3-10 plural, 11+ singular. resultsFew is only read when the
+     rule is "ru" or "ar", so its English literal is never displayed. */
+  function pluralResults(n) {
+    var r = SEARCH_STRINGS.pluralRule;
+    if (r === "ru") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n >= 2 && n <= 4 ? SEARCH_STRINGS.resultsFew : SEARCH_STRINGS.resultsFor);
+    if (r === "ar") return n === 1 ? SEARCH_STRINGS.resultFor
+      : (n === 2 ? SEARCH_STRINGS.resultsFew
+      : (n >= 3 && n <= 10 ? SEARCH_STRINGS.resultsFor : SEARCH_STRINGS.resultFor));
+    return n === 1 ? SEARCH_STRINGS.resultFor : SEARCH_STRINGS.resultsFor;
+  }
+  var searchResults = document.getElementById("search-results"),
+      searchStatus = document.getElementById("search-status"),
+      searchInput = document.getElementById("search-page-q");
+  /* Fold diacritics so a query typed without them still matches
+     accented text (vi "nguon chi" -> "nguồn chì", es "ninos" ->
+     "niños"): Latin combining marks, Vietnamese đ, and Arabic
+     harakat only; Devanagari/Bengali marks are left alone. */
+  function foldSearch(s) {
+    return (s || "").toLowerCase().replace(/đ/g, "d")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f\u064b-\u0652]/g, "");
+  }
+  function searchSnippet(entry, q) {
+    var hay = (entry.lede || "") + " " + (entry.text || "");
+    var i = foldSearch(hay).indexOf(foldSearch(q));
+    if (i < 0) return entry.lede || "";
+    var start = Math.max(0, i - 60);
+    return (start > 0 ? "… " : "") + hay.slice(start, start + 200) +
+           (start + 200 < hay.length ? " …" : "");
+  }
+  function runSearch(q) {
+    if (!searchResults || !window.LFG_SEARCH_INDEX) return;
+    if (searchInput) searchInput.value = q;
+    if (!q) return;
+    fetch(window.LFG_SEARCH_INDEX).then(function (res) { return res.json(); }).then(function (entries) {
+      var words = foldSearch(q).split(/\s+/).filter(Boolean);
+      var hits = entries.filter(function (e) {
+        var hay = foldSearch((e.title || "") + " " + (e.lede || "") + " " + (e.text || ""));
+        return words.every(function (w) { return hay.indexOf(w) >= 0; });
+      });
+      var n = hits.length;
+      if (searchStatus) {
+        searchStatus.textContent = n === 0 ? SEARCH_STRINGS.noResults
+          : n + " " + pluralResults(n) +
+            " \u201c" + q + "\u201d.";
+      }
+      searchResults.innerHTML = "";
+      if (!n) return;
+      var ul = document.createElement("ul");
+      ul.className = "search-list";
+      hits.forEach(function (e) {
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = e.url; a.textContent = e.title;
+        var p = document.createElement("p");
+        p.className = "search-snippet"; p.textContent = searchSnippet(e, q);
+        li.appendChild(a); li.appendChild(p); ul.appendChild(li);
+      });
+      searchResults.appendChild(ul);
+    }).catch(function () {
+      if (searchStatus) searchStatus.textContent = SEARCH_STRINGS.noResults;
+    });
+  }
+  if (searchResults) {
+    var q0 = "";
+    try { q0 = new URLSearchParams(window.location.search).get("q") || ""; } catch (e) {}
+    runSearch(q0.trim());
+  }
+
+  /* ---------- updates library filters (/updates/) ---------- */
+  /* Buttons carry data-filter-topic (all/invitations/solving/other);
+     the month <select> and every <li> carry data-month. Filtering is
+     client-side; with JS off the full list simply shows. */
+  var filters = document.getElementById("updates-filters");
+  if (filters) {
+    var updatesList = document.getElementById("updates-list");
+    var monthSel = document.getElementById("updates-month");
+    var status = document.getElementById("updates-status");
+    var topic = "all", month = "all";
+    function applyFilters() {
+      if (!updatesList) return;
+      var shown = 0, total = 0;
+      updatesList.querySelectorAll("li[data-topic]").forEach(function (li) {
+        total += 1;
+        var okTopic = topic === "all" || li.getAttribute("data-topic") === topic;
+        var okMonth = month === "all" || li.getAttribute("data-month") === month;
+        li.hidden = !(okTopic && okMonth);
+        if (!li.hidden) shown += 1;
+      });
+      if (status) {
+        var tpl = status.getAttribute("data-template") || "{n} / {total}";
+        status.textContent = tpl.replace("{n}", shown)
+                                .replace("{total}", total);
+      }
+    }
+    filters.querySelectorAll("[data-filter-topic]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        topic = btn.getAttribute("data-filter-topic");
+        filters.querySelectorAll("[data-filter-topic]").forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        applyFilters();
+      });
+    });
+    if (monthSel) monthSel.addEventListener("change", function () { month = monthSel.value; applyFilters(); });
+    applyFilters();
+  }
+
+  /* ---------- reveal on scroll (visible by default; JS only animates) ---------- */
+  function revealAll() {
+    document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+  }
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.05, rootMargin: "0px 0px 500px 0px" });
+    document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+    window.addEventListener("load", function () { setTimeout(revealAll, 1000); });
+    setTimeout(revealAll, 3500);
+  } else {
+    revealAll();
+  }
+  window.addEventListener("beforeprint", revealAll);
+
+  /* ---------- details deep links ---------- */
+  /* FAQ answers are <details id="..."> and are linked directly
+     (e.g. /faq/#can-my-child-be-tested-now). The id is on the
+     details element itself, so fragment navigation alone lands
+     on a closed summary with the answer hidden. Open the target
+     on load and whenever the hash changes. */
+  function openHashDetails() {
+    var id = (window.location.hash || "").slice(1);
+    if (!id) return;
+    var el = null;
+    try { el = document.getElementById(decodeURIComponent(id)); }
+    catch (e) { el = document.getElementById(id); }
+    if (!el) return;
+    var d = el.tagName === "DETAILS" ? el
+      : (el.closest ? el.closest("details") : null);
+    if (d && !d.open) {
+      d.open = true;
+      if (el !== d && el.scrollIntoView) el.scrollIntoView();
+    }
+  }
+  openHashDetails();
+  window.addEventListener("hashchange", openHashDetails);
+})();
