@@ -196,6 +196,63 @@
  document.getElementById('lfg-cert-make').addEventListener('click',function(){var n=document.getElementById('lfg-cert-name').value.trim();var t=document.getElementById('lfg-cert-track').value;var box=document.getElementById('lfg-cert');if(score()<5){box.style.display='block';box.textContent='Please pass the quiz first (5 of 6), then make your certificate.';return;}if(!n){box.style.display='block';box.textContent='Please type your name first.';return;}var _n=new Date();var d=_n.getFullYear()+'-'+String(_n.getMonth()+1).padStart(2,'0')+'-'+String(_n.getDate()).padStart(2,'0');box.style.display='block';box.innerHTML='<h3>Lead-Free Generation Organization — internal completion certificate</h3><p>This records that <b></b> completed <span></span> and passed the course quiz on '+d+'.</p><p><b>This is an internal completion record only. It is not a professional licence, not a university certificate, and does not qualify the holder to test, diagnose or treat any child.</b></p><p>Lead-Free Generation Organization (RIDES) · leadfreegeneration.org · contact@leadfreegeneration.org</p>';box.querySelector('b').textContent=n;box.querySelector('span').textContent=t;});function staleCert(){var b=document.getElementById('lfg-cert');b.textContent='';b.style.display='none';}document.getElementById('lfg-quiz').addEventListener('change',function(){document.getElementById('lfg-quiz-result').textContent='';staleCert();});document.getElementById('lfg-cert-name').addEventListener('input',staleCert);document.getElementById('lfg-cert-track').addEventListener('change',staleCert);document.getElementById('lfg-quiz').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('lfg-quiz-check').click();});document.getElementById('lfg-cert-name').addEventListener('keydown',function(ev){if(ev.key==='Enter'&&!ev.isComposing){ev.preventDefault();document.getElementById('lfg-cert-make').click();}});})();
  </script>
  
+ <!-- education-programme-standard-2026-12-17 -->
+<h2>Standard education programme — one structure for every learner</h2>
+<p>This is the standard structure used across our courses, school pack, province toolkit and university/community materials, so every learner meets the same terms, the same safety rules and the same honest limits. Lead-Free Generation Organization is a programme hosted by the RIDES HCMC Branch (certificate A-1684) and is not yet independently registered. Phase 1 does not test children, verified results are still 0, and no funding is promised to any school, province or partner.</p>
+<h3>Learning outcomes</h3>
+<p>By the end, a learner can: (1) name the common lead sources around home and school; (2) explain hand-to-mouth and dust routes into a child's body; (3) run the safe home/school routine — hand-washing, shoes at the door, wet cleaning, keeping batteries, paint and chemicals away from children; (4) say what never to do — never let a child touch a battery or acid, never dry-sand or burn possibly leaded paint, never collect soil or dust samples with children; (5) refer a possibly exposed child to a qualified medical facility instead of testing or treating; and (6) report a session honestly, with numbers the partner actually counted.</p>
+<h3>Who it is for, by age and level</h3>
+<ul>
+<li><b>Early childhood (about 3–5):</b> adults lead; songs, pictures and hand-washing practice only. No source-hunting, no samples, no frightening detail.</li>
+<li><b>Primary (about 6–11):</b> where lead hides, hand-to-mouth route, what I can do, class observation poster. Observation only, teacher present.</li>
+<li><b>Lower secondary (about 12–15):</b> sources and routes in depth, reading a figure with its source and year, mapping possible sources from published information — never sampling, never naming a household or workshop.</li>
+<li><b>Upper secondary (about 16–18):</b> policy, informal recycling and safer livelihoods, media literacy, a supervised community-communication project.</li>
+<li><b>University:</b> bounded projects from published data, translation review, material design — under the university's own ethics process and our safeguarding gate.</li>
+<li><b>Community / parents / officers:</b> the home routine, recognising sources, safe battery hand-over to a licensed collector, and referral.</li>
+</ul>
+<h3>Modules and lesson plan</h3>
+<ol>
+<li><b>Module 1 — Where lead is</b> (30–45 min): old paint, dust and soil, used batteries, some spices, cosmetics and traditional medicines, work dust carried home.</li>
+<li><b>Module 2 — How it reaches children</b> (30–45 min): hand-to-mouth, breathing dust, why young children are at highest risk.</li>
+<li><b>Module 3 — The safe routine</b> (30–45 min): hand-washing before eating, shoes at the door, wet-wiping instead of dry sweeping, safe storage, work clothes stay out of living areas.</li>
+<li><b>Module 4 — Batteries and paint, safely</b> (30–45 min): a cracked or leaking battery stays upright, away from children, and goes to a licensed collector; peeling paint is reported to an adult, never sanded or burned by learners.</li>
+<li><b>Module 5 — When to seek care and refer</b> (20–30 min): possible exposure goes to a qualified medical facility; teachers and champions never test, diagnose or treat.</li>
+<li><b>Module 6 — Our project and honest reporting</b> (45–60 min): poster, letter home, or observation map; count sessions and learners, record what confused people, send only anonymous aggregated feedback.</li>
+</ol>
+<p><b>Teacher preparation for every session:</b> read the module first, check the safeguarding gate below, prepare pictures/props (never a real battery or acid), plan the discussion questions — What did you notice? What can we do at home? Who do we tell? — and end by re-checking the learning outcomes aloud.</p>
+<h3>Safe practical activities</h3>
+<ul>
+<li>Hand-washing practice with soap before a snack; a shoe-at-the-door routine chart for the classroom or home.</li>
+<li>Wet-wipe demonstration by an adult on a windowsill; children observe and describe, they do not clean unknown dust.</li>
+<li>Picture sorting: safe / tell an adult / never touch (battery, acid, peeling paint, scrap pile).</li>
+<li>Poster and letter-home writing; a school observation walk that only looks — no sampling, no entering workshops, no photos of children's faces by default.</li>
+</ul>
+<h3>Assessment and certificate</h3>
+<p>Use the same six quiz questions before the first module and after the last (pre/post), so a teacher can see what changed; passing is 5 of 6. The quiz runs in the browser on the <a href="/learn/">open courses page</a> in English and Vietnamese, and nothing is sent or stored — never collect children's names, photos or health information. The printable certificate records completion of learning only; it is not a professional licence, not a university certificate, and does not qualify anyone to test, diagnose or treat a child.</p>
+<h3>Downloadable education toolkit (printable, CC BY 4.0)</h3>
+<ul>
+<li><a href="/assets/toolkit/education-toolkit-en.txt" download>Standard education toolkit EN (.txt)</a> · <a href="/assets/toolkit/education-toolkit-vi.txt" download>Bộ công cụ giáo dục chuẩn VI (.txt)</a> — teacher checklist, parent checklist, poster messages, lesson-plan template, session-report template and safety guide in one printable file.</li>
+<li>Existing packs stay valid and use the same structure: <a href="/toolkit/schools/">Lead-Free Schools</a>, <a href="/toolkit/">free toolkit packs</a>, <a href="/where-we-work/province-toolkit/">province toolkit</a>.</li>
+</ul>
+<h3>Safeguarding gate — no exceptions</h3>
+<p>No activity with children unless all of these exist first: written school agreement, written parental consent, the school's own teacher present throughout, no adult alone one-to-one with a child, and a named reporting channel. Until a safeguarding lead, deputy and separate channel are appointed, we do not work directly with children ourselves; schools run materials with their own teachers. See <a href="/safeguarding/">Safeguarding</a>.</p>
+<h3>Implementation and quality</h3>
+<ol>
+<li><b>School:</b> leadership reads the safeguarding gate, teachers self-run the modules, parents get the leaflet, the school reports sessions held and learners counted.</li>
+<li><b>Province:</b> self-score with the province sheet, name a local counterpart and safeguarding focal point, agree indicators before any training.</li>
+<li><b>University/community:</b> written agreement for formal cooperation, bounded project, ethics process, honest-status paragraph kept in every letter.</li>
+</ol>
+<p><b>Quality criteria and measurement:</b> sessions actually held, learners actually counted by the partner, pre/post quiz change, checklists distributed, corrections received and fixed. We publish only numbers a partner reported and we can show; targets are labelled targets, and 0 is reported as 0.</p>
+<h3>Sources and education FAQ</h3>
+<p>WHO (October 2026) — up to 815 million children aged 19 and under worldwide have blood lead ≥ 5 µg/dL — roughly 1 in 3; 5 µg/dL is a reference level, not a safety threshold (WHO/IHME modelled estimate, October 2026). Background: <a href="https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health" target="_blank" rel="noopener">WHO lead poisoning fact sheet</a>, UNICEF and Pure Earth publications, and Ericson et al. (2018) on Đông Mai — always print source and year.</p>
+<ul>
+<li><b>Does the programme test children at school?</b> No. Phase 1 is education, source recognition and referral only.</li>
+<li><b>Can children collect samples for a project?</b> No — observation and published information only.</li>
+<li><b>Is the certificate a qualification?</b> No — it records completion of learning only.</li>
+<li><b>What does it cost?</b> The materials are free under CC BY 4.0; we promise no funding.</li>
+<li><b>Who do we contact?</b> <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</li>
+</ul>
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
  <!-- external-fix-2026-12-11 -->
  <h2>What this material cannot do — and where to go instead</h2>
  <p>This material does not test children, does not identify contamination at a specific place, does not clean up a contaminated site, and does not replace medical advice or action by local authorities. A child can be exposed to lead without clear symptoms, so having no symptoms does not rule out exposure. If you suspect exposure, contact your local health facility or your provincial/city Centre for Disease Control (CDC) and your commune/ward authorities; in Viet Nam, the child-protection hotline 111 can also help when a child may be at risk. This programme does not examine or treat children in phase 1.</p>

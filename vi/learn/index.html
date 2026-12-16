@@ -191,6 +191,63 @@
  document.getElementById('lfg-cert-make').addEventListener('click',function(){var n=document.getElementById('lfg-cert-name').value.trim();var t=document.getElementById('lfg-cert-track').value;var box=document.getElementById('lfg-cert');if(score()<5){box.style.display='block';box.textContent='Hãy đạt bài kiểm tra trước (5/6), rồi tạo chứng nhận.';return;}if(!n){box.style.display='block';box.textContent='Hãy nhập họ tên trước.';return;}var _n=new Date();var d=_n.getFullYear()+'-'+String(_n.getMonth()+1).padStart(2,'0')+'-'+String(_n.getDate()).padStart(2,'0');box.style.display='block';box.innerHTML='<h3>Lead-Free Generation Organization — chứng nhận hoàn thành nội bộ</h3><p>Ghi nhận <b></b> đã hoàn thành <span></span> và đạt bài kiểm tra khóa học ngày '+d+'.</p><p><b>Đây chỉ là ghi nhận hoàn thành nội bộ. Không phải chứng chỉ hành nghề, không phải chứng chỉ đại học, và không cho phép người giữ xét nghiệm, chẩn đoán hay điều trị bất kỳ trẻ nào.</b></p><p>Lead-Free Generation Organization (RIDES) · leadfreegeneration.org · contact@leadfreegeneration.org</p>';box.querySelector('b').textContent=n;box.querySelector('span').textContent=t;});function staleCert(){var b=document.getElementById('lfg-cert');b.textContent='';b.style.display='none';}document.getElementById('lfg-quiz').addEventListener('change',function(){document.getElementById('lfg-quiz-result').textContent='';staleCert();});document.getElementById('lfg-cert-name').addEventListener('input',staleCert);document.getElementById('lfg-cert-track').addEventListener('change',staleCert);document.getElementById('lfg-quiz').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('lfg-quiz-check').click();});document.getElementById('lfg-cert-name').addEventListener('keydown',function(ev){if(ev.key==='Enter'&&!ev.isComposing){ev.preventDefault();document.getElementById('lfg-cert-make').click();}});})();
  </script>
  
+ <!-- education-programme-standard-2026-12-17 -->
+<h2>Chương trình giáo dục chuẩn — một cấu trúc cho mọi người học</h2>
+<p>Đây là cấu trúc chuẩn dùng chung cho khóa học, gói trường học, bộ công cụ cấp tỉnh và tài liệu đại học/cộng đồng của chúng tôi, để mọi người học gặp cùng thuật ngữ, cùng quy tắc an toàn và cùng giới hạn trung thực. Lead-Free Generation Organization là chương trình do Chi nhánh RIDES tại TP. Hồ Chí Minh chủ trì (chứng nhận A-1684), chưa đăng ký độc lập. Giai đoạn 1 không xét nghiệm trẻ em, kết quả đã kiểm chứng vẫn là 0, và không hứa tài trợ cho trường, tỉnh hay đối tác nào.</p>
+<h3>Mục tiêu học tập</h3>
+<p>Học xong, người học có thể: (1) kể các nguồn chì thường gặp quanh nhà và trường; (2) giải thích đường tay-miệng và bụi vào cơ thể trẻ; (3) thực hiện thói quen an toàn tại nhà/trường — rửa tay, giày ở cửa, lau ướt, giữ ắc quy, sơn và hóa chất xa trẻ; (4) nói rõ điều tuyệt đối không làm — không cho trẻ chạm ắc quy hay acid, không chà khô hay đốt sơn có thể chứa chì, không cho trẻ lấy mẫu đất hay bụi; (5) chuyển trẻ có thể phơi nhiễm tới cơ sở y tế đủ chuyên môn thay vì tự xét nghiệm hay điều trị; và (6) báo cáo buổi học trung thực bằng số đối tác thực tế đã đếm.</p>
+<h3>Đối tượng theo độ tuổi và cấp học</h3>
+<ul>
+<li><b>Mầm non (khoảng 3–5 tuổi):</b> người lớn dẫn dắt; chỉ hát, tranh và luyện rửa tay. Không tìm nguồn, không lấy mẫu, không chi tiết gây sợ.</li>
+<li><b>Tiểu học (khoảng 6–11 tuổi):</b> chì ẩn ở đâu, đường tay-miệng, em làm được gì, áp phích quan sát của lớp. Chỉ quan sát, giáo viên có mặt.</li>
+<li><b>THCS (khoảng 12–15 tuổi):</b> nguồn và đường phơi nhiễm sâu hơn, đọc số liệu kèm nguồn và năm, lập bản đồ nguồn có thể có từ thông tin đã công bố — tuyệt đối không lấy mẫu, không nêu tên hộ gia đình hay xưởng.</li>
+<li><b>THPT (khoảng 16–18 tuổi):</b> chính sách, tái chế phi chính thức và sinh kế an toàn hơn, hiểu biết truyền thông, dự án truyền thông cộng đồng có giám sát.</li>
+<li><b>Đại học:</b> dự án giới hạn từ dữ liệu đã công bố, rà soát dịch thuật, thiết kế tài liệu — theo quy trình đạo đức của trường và cổng bảo vệ trẻ em của chúng tôi.</li>
+<li><b>Cộng đồng / phụ huynh / cán bộ:</b> thói quen tại nhà, nhận diện nguồn, bàn giao ắc quy an toàn cho đơn vị thu gom có phép, và chuyển tuyến.</li>
+</ul>
+<h3>Module và kế hoạch bài dạy</h3>
+<ol>
+<li><b>Module 1 — Chì ở đâu</b> (30–45 phút): sơn cũ, bụi và đất, ắc quy đã qua sử dụng, một số gia vị, mỹ phẩm và thuốc truyền thống, bụi lao động mang về nhà.</li>
+<li><b>Module 2 — Chì đến với trẻ bằng cách nào</b> (30–45 phút): tay-miệng, hít bụi, vì sao trẻ nhỏ nguy cơ cao nhất.</li>
+<li><b>Module 3 — Thói quen an toàn</b> (30–45 phút): rửa tay trước khi ăn, giày ở cửa, lau ướt thay vì quét khô, cất giữ an toàn, quần áo lao động không vào khu sinh hoạt.</li>
+<li><b>Module 4 — Ắc quy và sơn, an toàn</b> (30–45 phút): ắc quy nứt hay rò giữ thẳng đứng, xa trẻ, bàn giao đơn vị thu gom có phép; sơn bong tróc báo người lớn, người học tuyệt đối không chà hay đốt.</li>
+<li><b>Module 5 — Khi nào cần đi khám và chuyển tuyến</b> (20–30 phút): có thể phơi nhiễm thì đến cơ sở y tế đủ chuyên môn; giáo viên và tình nguyện viên tuyệt đối không xét nghiệm, chẩn đoán hay điều trị.</li>
+<li><b>Module 6 — Dự án của chúng em và báo cáo trung thực</b> (45–60 phút): áp phích, thư gửi phụ huynh, hoặc bản đồ quan sát; đếm số buổi và người học, ghi điều còn chưa rõ, chỉ gửi phản hồi ẩn danh tổng hợp.</li>
+</ol>
+<p><b>Giáo viên chuẩn bị cho mỗi buổi:</b> đọc module trước, kiểm cổng bảo vệ trẻ em bên dưới, chuẩn bị tranh/đạo cụ (tuyệt đối không ắc quy hay acid thật), soạn câu hỏi thảo luận — Em nhận thấy gì? Ở nhà mình làm được gì? Mình báo cho ai? — và kết thúc bằng kiểm lại mục tiêu học tập thành tiếng.</p>
+<h3>Hoạt động thực hành an toàn</h3>
+<ul>
+<li>Luyện rửa tay bằng xà phòng trước bữa ăn nhẹ; bảng thói quen giày-ở-cửa cho lớp hoặc nhà.</li>
+<li>Người lớn trình diễn lau ướt bậu cửa sổ; trẻ quan sát và mô tả, không tự lau bụi chưa rõ.</li>
+<li>Phân loại tranh: an toàn / báo người lớn / tuyệt đối không chạm (ắc quy, acid, sơn bong tróc, bãi phế liệu).</li>
+<li>Viết áp phích và thư gửi phụ huynh; đi quan sát quanh trường chỉ để nhìn — không lấy mẫu, không vào xưởng, mặc định không chụp mặt trẻ.</li>
+</ul>
+<h3>Đánh giá và chứng nhận</h3>
+<p>Dùng cùng sáu câu kiểm tra trước module đầu và sau module cuối (trước/sau) để giáo viên thấy thay đổi; đạt là 5/6. Bài kiểm tra chạy trong trình duyệt tại <a href="/vi/learn/">trang khóa học mở</a> bằng tiếng Anh và tiếng Việt, không gửi hay lưu gì — tuyệt đối không thu tên, ảnh hay thông tin sức khỏe của trẻ. Chứng nhận in được chỉ ghi nhận hoàn thành việc học; không phải chứng chỉ hành nghề, không phải chứng chỉ đại học, không cho phép ai xét nghiệm, chẩn đoán hay điều trị trẻ em.</p>
+<h3>Bộ công cụ giáo dục tải/in được (CC BY 4.0)</h3>
+<ul>
+<li><a href="/assets/toolkit/education-toolkit-en.txt" download>Standard education toolkit EN (.txt)</a> · <a href="/assets/toolkit/education-toolkit-vi.txt" download>Bộ công cụ giáo dục chuẩn VI (.txt)</a> — checklist giáo viên, checklist phụ huynh, thông điệp áp phích, mẫu kế hoạch buổi học, mẫu báo cáo buổi học và hướng dẫn an toàn trong một file in được.</li>
+<li>Các gói hiện có vẫn hiệu lực và cùng cấu trúc: <a href="/vi/toolkit/schools/">Trường học không chì</a>, <a href="/vi/toolkit/">gói bộ công cụ miễn phí</a>, <a href="/vi/where-we-work/province-toolkit/">bộ công cụ cấp tỉnh</a>.</li>
+</ul>
+<h3>Cổng bảo vệ trẻ em — không ngoại lệ</h3>
+<p>Không hoạt động nào với trẻ em nếu thiếu bất kỳ mục nào: thỏa thuận văn bản với trường, đồng ý văn bản của phụ huynh, giáo viên của trường có mặt suốt buổi, không người lớn nào ở riêng một-một với trẻ, và kênh báo cáo có tên rõ. Khi chưa có trưởng ban bảo vệ trẻ em, phó ban và kênh riêng, chúng tôi không trực tiếp làm việc với trẻ; trường tự triển khai tài liệu bằng giáo viên của trường. Xem <a href="/vi/safeguarding/">Bảo vệ trẻ em</a>.</p>
+<h3>Triển khai và chất lượng</h3>
+<ol>
+<li><b>Trường:</b> ban giám hiệu đọc cổng bảo vệ trẻ em, giáo viên tự triển khai module, phụ huynh nhận tờ rơi, trường báo số buổi và người học đã đếm.</li>
+<li><b>Tỉnh:</b> tự chấm bằng phiếu cấp tỉnh, nêu đầu mối địa phương và đầu mối bảo vệ trẻ em, thống nhất chỉ số trước mọi đào tạo.</li>
+<li><b>Đại học/cộng đồng:</b> thỏa thuận văn bản cho hợp tác chính thức, dự án giới hạn, quy trình đạo đức, giữ đoạn trạng thái trung thực trong mọi thư.</li>
+</ol>
+<p><b>Tiêu chí chất lượng và cách đo:</b> số buổi thực tế đã tổ chức, số người học đối tác thực tế đã đếm, thay đổi kiểm tra trước/sau, checklist đã phát, sửa chữa đã nhận và đã sửa. Chúng tôi chỉ công bố số đối tác đã báo và kiểm chứng được; mục tiêu ghi rõ là mục tiêu, và 0 báo là 0.</p>
+<h3>Nguồn và hỏi đáp giáo dục</h3>
+<p>WHO (tháng 10/2026) — tới 815 triệu trẻ em từ 19 tuổi trở xuống trên toàn thế giới có chì trong máu ≥ 5 µg/dL — khoảng 1 trong 3; 5 µg/dL là mức tham chiếu, không phải ngưỡng an toàn (ước tính mô hình WHO/IHME, tháng 10/2026). Bối cảnh: <a href="https://www.who.int/news-room/fact-sheets/detail/lead-poisoning-and-health" target="_blank" rel="noopener">tờ thông tin ngộ độc chì của WHO</a>, ấn phẩm UNICEF và Pure Earth, và Ericson và cộng sự (2018) về Đông Mai — luôn in nguồn và năm.</p>
+<ul>
+<li><b>Chương trình có xét nghiệm trẻ tại trường không?</b> Không. Giai đoạn 1 chỉ giáo dục, nhận diện nguồn và chuyển tuyến.</li>
+<li><b>Trẻ có lấy mẫu cho dự án được không?</b> Không — chỉ quan sát và thông tin đã công bố.</li>
+<li><b>Chứng nhận có phải bằng cấp không?</b> Không — chỉ ghi nhận hoàn thành việc học.</li>
+<li><b>Chi phí thế nào?</b> Tài liệu miễn phí theo CC BY 4.0; chúng tôi không hứa tài trợ.</li>
+<li><b>Liên hệ ai?</b> <a href="mailto:contact@leadfreegeneration.org">contact@leadfreegeneration.org</a>.</li>
+</ul>
+<p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
  <!-- external-fix-2026-12-11 -->
  <h2>Tài liệu này không làm được gì — và nên đi đâu thay vào đó</h2>
  <p>Tài liệu này không xét nghiệm trẻ em, không xác định ô nhiễm tại một nơi cụ thể, không xử lý điểm ô nhiễm, và không thay thế tư vấn y tế hay hành động của chính quyền địa phương. Trẻ có thể đã phơi nhiễm chì mà không có triệu chứng rõ, nên không có triệu chứng không có nghĩa là không phơi nhiễm. Nếu nghi ngờ phơi nhiễm, hãy liên hệ cơ sở y tế địa phương hoặc Trung tâm Kiểm soát bệnh tật (CDC) tỉnh, thành phố và chính quyền xã, phường nơi bạn ở; tại Việt Nam, tổng đài bảo vệ trẻ em 111 cũng có thể hỗ trợ khi trẻ có nguy cơ. Chương trình này không khám hay điều trị cho trẻ em ở giai đoạn 1.</p>
