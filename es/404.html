@@ -98,7 +98,12 @@
  <p class="lead">Esta página no existe o se ha trasladado.</p>
  <p><a class="btn green" href="/es/">Volver a la página principal</a></p>
  <p><a href="/es/sitemap/">Consulta el mapa del sitio</a>: todas las páginas de este sitio, en un solo lugar. O <a href="/es/contact/">escríbenos</a> si buscabas algo concreto.</p>
- <p class="last-updated"><time datetime="2026-12-16">Última actualización: 16 de diciembre de 2026.</time></p>
+  <form class="search-page-form" action="/es/search/" method="get">
+ <label class="visually-hidden" for="not-found-q">Buscar en el sitio</label>
+ <input id="not-found-q" type="search" name="q" enterkeyhint="search" autocapitalize="off" spellcheck="false" placeholder="Buscar páginas y artículos…" autocomplete="off" />
+ <button class="btn green" type="submit">Buscar</button>
+ </form>
+<p class="last-updated"><time datetime="2026-12-16">Última actualización: 16 de diciembre de 2026.</time></p>
  </div>
 </div>
 
