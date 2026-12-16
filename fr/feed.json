@@ -14,6 +14,326 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/fr/updates/are-lead-acid-batteries-hazardous-waste/",
+      "url": "https://leadfreegeneration.org/fr/updates/are-lead-acid-batteries-hazardous-waste/",
+      "title": "Les batteries au plomb sont-elles des déchets dangereux ?",
+      "summary": "Aux États-Unis, une batterie au plomb usée est dangereuse par caractère et ne doit jamais aller dans les ordures ménagères — mais si elle va à la récupération, les règles fédérales lui donnent des routes simplifiées au lieu d'une manipulation complète de déchets dangereux. La destination décide le livre de règles.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-chocolate/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-chocolate/",
+      "title": "Y a-t-il du plomb dans le chocolat ?",
+      "summary": "Oui, le chocolat — en particulier le chocolat noir et le cacao — contient communément du plomb à l'état de traces ramassé après la récolte. Les quantités sont habituellement petites, mais pour les enfants, le total quotidien de toute la nourriture compte, de sorte que la portion et la fréquence sont les contrôles pratiques.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-lead-pass-into-breast-milk/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-lead-pass-into-breast-milk/",
+      "title": "Le plomb peut-il passer dans le lait maternel ?",
+      "summary": "Oui. Le plomb dans le sang d'une mère peut passer dans le lait maternel, y compris le plomb libéré de ses os pendant la grossesse et l'allaitement. Cela ne signifie habituellement pas arrêter l'allaitement — les niveaux de plomb dans le sang, surveillés avec un clinicien, décident le conseil.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "url": "https://leadfreegeneration.org/fr/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "title": "Lequel est meilleur pour le stockage solaire : plomb-acide ou lithium ?",
+      "summary": "Pour un système solaire qui cycle chaque jour, le lithium — habituellement le phosphate de fer lithié — est normalement la meilleure batterie de stockage. Le plomb-acide peut encore avoir du sens pour un secours à faible cycle ou le coût initial le plus bas, mais seulement si ses limites sont tarifées honnêtement.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "title": "Pouvez-vous mettre de l'eau du robinet dans une batterie au plomb ?",
+      "summary": "Non. Pour une batterie au plomb inondée qui a besoin d'être complétée, utilisez seulement de l'eau distillée ou déionisée. L'eau du robinet est rendue sûre à boire, pas assez pure pour les plaques de batterie — et les batteries scellées ne devraient pas être ouvertes ni arrosées du tout.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "title": "Combien de temps une batterie au plomb peut-elle rester inutilisée ?",
+      "summary": "Des semaines, pas des saisons — à moins qu'elle soit gardée chargée. Une batterie au plomb perd sa charge en restant immobile, plus vite dans la chaleur et plus vite encore dans un véhicule garé, et le temps passé partiellement déchargée est ce qui transforme une batterie à plat en une définitivement endommagée.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-do-car-batteries-die-in-cold-weather/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-do-car-batteries-die-in-cold-weather/",
+      "title": "Pourquoi les batteries de voiture meurent-elles par temps froid ?",
+      "summary": "Le temps froid attaque le démarrage des deux côtés : la batterie peut livrer moins de puissance, et le moteur en a besoin de plus. Une batterie qui était déjà faible, vieille ou partiellement chargée passe souvent l'automne et échoue au premier gel dur.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "title": "Que se passe-t-il si vous surchargez une batterie au plomb ?",
+      "summary": "La surcharge transforme l'énergie de charge que la batterie ne peut pas stocker en gaz, chaleur et corrosion. Le niveau d'eau baisse, les plaques positives se corrodent, le boîtier peut gonfler — et dans une batterie scellée, les dommages ne peuvent pas être complétés ni défaits.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "url": "https://leadfreegeneration.org/fr/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "title": "Pourquoi une batterie au plomb sent-elle les œufs pourris ?",
+      "summary": "Une batterie au plomb saine ne devrait pas sentir. Une odeur d'œuf pourri signifie que quelque chose ne va pas — le plus souvent une surcharge, une surchauffe ou une batterie défaillante — et la réponse sûre est d'arrêter, de ventiler, de garder les étincelles loin et de faire tester la batterie et le système de charge.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "title": "Que devriez-vous faire si une batterie de voiture fuit ?",
+      "summary": "Une batterie de voiture qui fuit n'est pas un travail de nettoyage. Arrêtez de l'utiliser, gardez l'acide hors de la peau et hors des drains, contenez-la droite, et remettez-la à un détaillant ou à une collecte de déchets ménagers dangereux qui a accepté de la prendre.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "title": "Que devriez-vous faire si de l'acide de batterie arrive sur votre peau ?",
+      "summary": "Commencez à rincer avec beaucoup d'eau fraîche ou tiède tout de suite, retirez soigneusement les vêtements contaminés, ne mettez rien d'autre sur la peau, et obtenez une aide médicale immédiatement. Les brûlures d'acide de batterie sont des brûlures chimiques, et les minutes comptent.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "title": "Qu'est-ce qu'une consigne de batterie, et comment la récupérez-vous ?",
+      "summary": "C'est un dépôt remboursable, pas une partie du prix de la nouvelle batterie. Vous le payez lorsque vous achetez une batterie au plomb sans remettre une ancienne, et vous le récupérez lorsqu'une batterie usagée — le « core » — est retournée comme les conditions du vendeur l'exigent.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "title": "La peinture au plomb est-elle dangereuse si elle ne s'écaille pas ?",
+      "summary": "Habituellement non, pendant qu'elle reste intacte et non perturbée. Le danger est rarement la couche de peinture saine sur le mur — c'est la poussière et les éclats qui se forment lorsque cette peinture se détériore, frotte, est mâchée, ou est perturbée par une rénovation.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/are-home-lead-test-kits-accurate/",
+      "url": "https://leadfreegeneration.org/fr/updates/are-home-lead-test-kits-accurate/",
+      "title": "Les kits de test du plomb à domicile sont-ils exacts ?",
+      "summary": "Assez exacts pour certaines questions, pas pour d'autres. Un kit reconnu utilisé correctement peut vous dire que la peinture au plomb réglementée n'est probablement pas là ; aucun kit à domicile ne vous donne un nombre de laboratoire, et un résultat positif est une raison de tester correctement, pas un verdict.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/does-a-water-filter-remove-lead/",
+      "url": "https://leadfreegeneration.org/fr/updates/does-a-water-filter-remove-lead/",
+      "title": "Un filtre à eau retire-t-il le plomb ?",
+      "summary": "Certains le font, et certains améliorent seulement le goût. La différence n'est pas la forme de la carafe ou le prix sur l'étagère — c'est si ce modèle exact est certifié pour réduire le plomb, et si vous continuez à l'utiliser de la façon que la certification suppose.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "title": "Comment savez-vous si une batterie au plomb est mauvaise ?",
+      "summary": "Un démarrage lent, des clics, des lumières faibles, des démarrages répétés par câbles, un boîtier gonflé ou qui fuit et une odeur d'œuf pourri sont les avertissements classiques. Aucun d'eux seul ne prouve que la batterie est finie, parce qu'une batterie déchargée, de mauvaises connexions et un système de charge défectueux peuvent imiter une panne ; un test approprié après la charge tranche la question.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/fr/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "title": "Combien de temps faut-il pour charger une batterie au plomb ?",
+      "summary": "Une charge complète prend typiquement 12 à 16 heures avec un chargeur standard. Une charge multi-étapes plus rapide peut ramener cela à environ 8 à 10 heures, mais sans la charge de finition complète dont une batterie au plomb a besoin pour rester en bonne santé.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "title": "Quelle tension une batterie au plomb de 12 V complètement chargée devrait-elle afficher ?",
+      "summary": "Une batterie au plomb de 12 volts complètement chargée et au repos affiche habituellement environ 12,65 à 12,73 volts sans charge attachée, selon son type et son fabricant. Une lecture prise juste après la charge, ou avec le véhicule tirant encore du courant, ne répond pas à la question.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/fr/updates/is-there-lead-in-baby-food/",
+      "title": "Y a-t-il du plomb dans la nourriture pour bébés ?",
+      "summary": "Oui, le plomb peut être présent dans la nourriture pour bébés à des niveaux de traces, parce qu'il se trouve dans le sol, l'eau et l'air et entre dans les ingrédients à mesure que les plantes et les animaux grandissent. C'est une raison pour la réglementation et la variété alimentaire, pas pour jeter la nourriture ou restreindre l'alimentation d'un bébé.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/fr/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "url": "https://leadfreegeneration.org/fr/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "title": "Quels sont les signes et symptômes de l'intoxication au plomb chez les adultes ?",
+      "summary": "Chez les adultes, l'intoxication au plomb ne présente souvent aucun symptôme clair, et lorsque des symptômes apparaissent, ils ressemblent habituellement à une fatigue ordinaire, à des troubles de l'estomac ou à des douleurs articulaires. Un dosage du plomb dans le sang, et non une liste de symptômes, est la façon de confirmer l'exposition.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/fr/updates/what-is-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/fr/updates/what-is-lead-free-generation-organization/",
       "title": "Qu'est-ce que Lead-Free Generation Organization ?",

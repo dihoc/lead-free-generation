@@ -14,6 +14,326 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/ar/updates/are-lead-acid-batteries-hazardous-waste/",
+      "url": "https://leadfreegeneration.org/ar/updates/are-lead-acid-batteries-hazardous-waste/",
+      "title": "هل بطاريات رصاص حمضية نفايات خطرة؟",
+      "summary": "في الولايات المتحدة، بطارية رصاص حمضية مستهلكة خطرة بطبيعتها ويجب ألا تذهب أبدًا في قمامة منزلية — لكن إذا ذاهبة لاستصلاح، قواعد اتحادية تعطيها مسارات مبسطة بدلًا من تعامل نفايات خطرة كامل. وجهة تقرر كتاب قواعد.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/is-there-lead-in-chocolate/",
+      "url": "https://leadfreegeneration.org/ar/updates/is-there-lead-in-chocolate/",
+      "title": "هل يوجد رصاص في شوكولاتة؟",
+      "summary": "نعم، شوكولاتة — ولا سيما شوكولاتة داكنة وكاكاو — عادة تحتوي رصاصًا ضئيلًا التقطته بعد حصاد. كميات عادة صغيرة، لكن لأطفال مجموع يومي من كل طعام يهم، لذا حصة وتكرار سيطرتان عمليتان.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/can-lead-pass-into-breast-milk/",
+      "url": "https://leadfreegeneration.org/ar/updates/can-lead-pass-into-breast-milk/",
+      "title": "هل يستطيع رصاص مرورًا إلى حليب ثدي؟",
+      "summary": "نعم. رصاص في دم أم يستطيع مرورًا إلى حليب ثدي، شاملًا رصاصًا مطلقًا من عظامها أثناء حمل وإرضاع. ذلك عادة لا يعني إيقاف رضاعة طبيعية — مستويات رصاص دم، مراقبة مع طبيب، تقرر مشورة.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "url": "https://leadfreegeneration.org/ar/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "title": "أيهما أفضل لتخزين شمسي: رصاص حمضي أم ليثيوم؟",
+      "summary": "لنظام شمسي يدور كل يوم، ليثيوم — عادة فوسفات حديد ليثيوم — عادة بطارية تخزين أفضل. رصاص حمضي يستطيع لا يزال معنى لاحتياطي منخفض دورة أو أدنى تكلفة مقدمة، لكن فقط إذا حُسبت حدوده بصدق.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/ar/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "title": "هل تستطيع وضع ماء صنبور في بطارية رصاص حمضية؟",
+      "summary": "لا. لبطارية رصاص حمضية مغمورة تحتاج إكمالًا، استخدم ماء مقطرًا أو منزوع أيونات فقط. ماء صنبور مصنوع آمنًا لشرب، لا نقيًا بما يكفي لألواح بطارية — وبطاريات مغلقة لا ينبغي فتحها أو سقيها على الإطلاق.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "title": "كم تستطيع بطارية رصاص حمضية الجلوس دون استخدام؟",
+      "summary": "أسابيع، لا مواسم — ما لم تُبق مشحونة. بطارية رصاص حمضية تفقد شحنة جالسة ساكنة، أسرع في حرارة وأسرع بعد في مركبة متوقفة، ووقت يُقضى مفرغة جزئيًا هو ما يحول بطارية فارغة إلى تالفة دائمًا.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/why-do-car-batteries-die-in-cold-weather/",
+      "url": "https://leadfreegeneration.org/ar/updates/why-do-car-batteries-die-in-cold-weather/",
+      "title": "لماذا تموت بطاريات سيارات في طقس بارد؟",
+      "summary": "طقس بارد يهاجم بدء تشغيل من جانبين: بطارية تستطيع تسليم طاقة أقل، ومحرك يحتاج أكثر. بطارية كانت أصلًا ضعيفة أو قديمة أو مشحونة جزئيًا غالبًا تجتاز خريفًا وتفشل في أول تجمد قاس.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "title": "ماذا يحدث إذا شحنت بطارية رصاص حمضية زائدًا؟",
+      "summary": "الشحن الزائد يحول طاقة شحن لا تستطيع البطارية تخزينها إلى غاز وحرارة وتآكل. مستوى الماء ينخفض، والألواح الموجبة تتآكل، والعلبة قد تنتفخ — وفي بطارية مغلقة الضرر لا يمكن إكماله أو عكسه.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "url": "https://leadfreegeneration.org/ar/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "title": "لماذا تفوح من بطارية رصاص حمضية رائحة بيض فاسد؟",
+      "summary": "بطارية رصاص حمضية سليمة لا ينبغي أن تفوح منها رائحة. رائحة بيض فاسد تعني أن شيئًا خاطئ — غالبًا شحن زائد أو فرط حرارة أو بطارية فاشلة — واستجابة آمنة هي توقف وتهوية وإبقاء شرر بعيدًا واختبار بطارية ونظام شحن.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "title": "ماذا ينبغي أن تفعل إذا كانت بطارية سيارة تتسرب؟",
+      "summary": "بطارية سيارة متسربة ليست عمل تنظيف. توقف عن استخدامها، وأبق الحمض بعيدًا عن الجلد وخارج المصارف، واحتوها منتصبة، وسلمها إلى بائع تجزئة أو جمع نفايات خطرة منزلية وافق على أخذها.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "title": "ماذا ينبغي أن تفعل إذا وصل حمض بطارية إلى جلدك؟",
+      "summary": "ابدأ الشطف بكثير من ماء بارد أو فاتر فورًا، وأزل ملابس ملوثة بحذر، ولا تضع شيئًا آخر على جلد، واحصل على مساعدة طبية فورًا. حروق حمض بطارية حروق كيميائية، ودقائق تهم.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "title": "ما رسم قلب بطارية، وكيف تستعيده؟",
+      "summary": "إنه وديعة قابلة للاسترداد، لا جزء من سعر بطارية جديدة. تدفعه عندما تشتري بطارية رصاص حمضية دون تسليم قديمة، وتستعيده عندما تُعاد بطارية مستعملة — \"القلب\" — كما تتطلب شروط بائع.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "url": "https://leadfreegeneration.org/ar/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "title": "هل دهان الرصاص خطر إذا لم يكن متقشرًا؟",
+      "summary": "عادة لا، بينما يبقى سليمًا وغير مزعج. الخطر نادرًا ما يكون طبقة الدهان السليمة على الجدار — إنه الغبار والرقائق التي تتشكل عندما يتدهور ذلك الدهان أو يحتك أو يُمضغ أو يزعجه التجديد.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/are-home-lead-test-kits-accurate/",
+      "url": "https://leadfreegeneration.org/ar/updates/are-home-lead-test-kits-accurate/",
+      "title": "هل مجموعات اختبار الرصاص المنزلية دقيقة؟",
+      "summary": "دقيقة بما يكفي لبعض الأسئلة، لا لغيرها. مجموعة معترف بها تُستخدم بصورة صحيحة يمكن أن تخبرك أن دهان رصاص منظمًا على الأرجح ليس موجودًا؛ لا مجموعة منزلية تعطيك رقم مختبر، ونتيجة إيجابية سبب للاختبار بصورة صحيحة، لا حكم.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/does-a-water-filter-remove-lead/",
+      "url": "https://leadfreegeneration.org/ar/updates/does-a-water-filter-remove-lead/",
+      "title": "هل يزيل مرشح ماء الرصاص؟",
+      "summary": "بعضها يفعل، وبعضها يحسن الطعم فقط. الفرق ليس شكل الإبريق أو السعر على الرف — إنه ما إذا كان ذلك الطراز بالضبط معتمدًا لتقليل الرصاص، وما إذا كنت تواصل استخدامه بالطريقة التي تفترضها الشهادة.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "title": "كيف تعرف ما إذا كانت بطارية رصاص حمضية تالفة؟",
+      "summary": "التدوير البطيء، والنقر، والأضواء الخافتة، وبدء التشغيل بمساعدة خارجية متكررًا، وعلبة منتفخة أو متسربة، ورائحة بيض فاسد هي التحذيرات الكلاسيكية. لا يثبت أي منها وحده أن البطارية انتهت، لأن بطارية مفرغة ووصلات رديئة ونظام شحن معيب يمكن أن تحاكي الفشل؛ اختبار صحيح بعد الشحن يحسم الأمر.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/ar/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "title": "كم يستغرق شحن بطارية رصاص حمضية؟",
+      "summary": "يستغرق الشحن الكامل عادة 12 إلى 16 ساعة بشاحن قياسي. الشحن الأسرع متعدد المراحل يمكن أن يخفض ذلك إلى نحو 8 إلى 10 ساعات، لكن دون شحنة الإكمال الكاملة التي تحتاجها بطارية رصاص حمضية للبقاء سليمة.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "title": "ما الجهد الذي ينبغي أن تقرأه بطارية رصاص حمضية 12V مشحونة بالكامل؟",
+      "summary": "بطارية رصاص حمضية 12 فولت مشحونة بالكامل ومستريحة تقرأ عادة نحو 12.65 إلى 12.73 فولت دون حمل متصل، بحسب نوعها وصانعها. قراءة تؤخذ مباشرة بعد الشحن، أو بينما لا تزال المركبة تسحب الطاقة، لا تجيب عن السؤال.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/is-there-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/ar/updates/is-there-lead-in-baby-food/",
+      "title": "هل يوجد رصاص في طعام الأطفال الرضع؟",
+      "summary": "نعم، يمكن أن يوجد الرصاص في طعام الأطفال الرضع بمستويات ضئيلة جدًا، لأنه يوجد في التربة والماء والهواء ويدخل المكونات أثناء نمو النباتات والحيوانات. ذلك سبب للتنظيم وتنوع النظام الغذائي، لا لرمي الطعام أو تضييق غذاء الرضيع.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/ar/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "url": "https://leadfreegeneration.org/ar/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "title": "ما علامات التسمم بالرصاص وأعراضه لدى البالغين؟",
+      "summary": "لدى البالغين، غالبًا لا يسبب التسمم بالرصاص أي أعراض واضحة على الإطلاق، وعندما تظهر الأعراض فإنها عادة تشبه التعب العادي أو اضطراب المعدة أو آلام المفاصل. اختبار الرصاص في الدم، لا قائمة أعراض، هو وسيلة تأكيد التعرض.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/ar/updates/what-is-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/ar/updates/what-is-lead-free-generation-organization/",
       "title": "ما هي Lead-Free Generation Organization؟",

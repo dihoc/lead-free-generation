@@ -14,6 +14,326 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/pt/updates/are-lead-acid-batteries-hazardous-waste/",
+      "url": "https://leadfreegeneration.org/pt/updates/are-lead-acid-batteries-hazardous-waste/",
+      "title": "Baterias de chumbo-ácido são resíduos perigosos?",
+      "summary": "Nos Estados Unidos, uma bateria de chumbo-ácido gasta é perigosa em caráter e nunca deve ir para lixo doméstico — mas se for para recuperação, regras federais dão-lhe vias simplificadas em vez de manuseamento completo de resíduos perigosos. O destino decide o livro de regras.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-chocolate/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-chocolate/",
+      "title": "Há chumbo no chocolate?",
+      "summary": "Sim, chocolate — especialmente chocolate preto e cacau — comummente contém chumbo vestigial recolhido após colheita. As quantidades são geralmente pequenas, mas para crianças o total diário de todos os alimentos importa, pelo que porção e frequência são os controlos práticos.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-lead-pass-into-breast-milk/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-lead-pass-into-breast-milk/",
+      "title": "O chumbo pode passar para o leite materno?",
+      "summary": "Sim. Chumbo no sangue de uma mãe pode passar para o leite materno, incluindo chumbo libertado dos seus ossos durante gravidez e lactação. Isso geralmente não significa parar a amamentação — níveis de chumbo no sangue, monitorizados com um clínico, decidem o conselho.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "url": "https://leadfreegeneration.org/pt/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "title": "Qual é melhor para armazenamento solar: chumbo-ácido ou lítio?",
+      "summary": "Para um sistema solar que cicla todos os dias, lítio — geralmente fosfato de ferro e lítio — é normalmente a melhor bateria de armazenamento. Chumbo-ácido ainda pode fazer sentido para reserva de baixo ciclo ou custo inicial mais baixo, mas apenas se os seus limites forem precificados honestamente.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "title": "Pode colocar água da torneira numa bateria de chumbo-ácido?",
+      "summary": "Não. Para uma bateria de chumbo-ácido inundada que precisa de completar, use apenas água destilada ou desionizada. Água da torneira é tornada segura para beber, não pura o suficiente para placas de bateria — e baterias seladas não devem ser abertas nem regadas de todo.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "title": "Quanto tempo pode uma bateria de chumbo-ácido ficar sem uso?",
+      "summary": "Semanas, não estações — a menos que seja mantida carregada. Uma bateria de chumbo-ácido perde carga parada, mais depressa no calor e ainda mais depressa num veículo estacionado, e tempo passado parcialmente descarregada é o que transforma uma bateria descarregada numa permanentemente danificada.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-do-car-batteries-die-in-cold-weather/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-do-car-batteries-die-in-cold-weather/",
+      "title": "Por que baterias de automóvel morrem em tempo frio?",
+      "summary": "Tempo frio ataca o arranque de ambos os lados: a bateria pode fornecer menos potência, e o motor precisa de mais. Uma bateria que já estava fraca, velha ou parcialmente carregada muitas vezes passa o outono e falha na primeira geada dura.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "title": "O que acontece se sobrecarregar uma bateria de chumbo-ácido?",
+      "summary": "A sobrecarga transforma energia de carregamento que a bateria não pode armazenar em gás, calor e corrosão. O nível de água cai, as placas positivas corroem, a caixa pode inchar — e numa bateria selada os danos não podem ser completados nem desfeitos.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "url": "https://leadfreegeneration.org/pt/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "title": "Por que uma bateria de chumbo-ácido cheira a ovos podres?",
+      "summary": "Uma bateria de chumbo-ácido saudável não deve cheirar. Um odor a ovos podres significa que algo está errado — mais frequentemente sobrecarga, sobreaquecimento ou bateria a falhar — e a resposta segura é parar, ventilar, manter faíscas longe e mandar testar bateria e sistema de carregamento.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "title": "O que deve fazer se uma bateria de automóvel estiver com fuga?",
+      "summary": "Uma bateria de automóvel com fuga não é um trabalho de limpeza. Pare de a usar, mantenha ácido fora da pele e dos drenos, contenha-a na vertical, e entregue-a a um retalhista ou recolha de resíduos perigosos domésticos que concordou em recebê-la.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "title": "O que deve fazer se ácido de bateria entrar em contacto com a sua pele?",
+      "summary": "Comece a enxaguar com muita água fria ou morna imediatamente, remova roupa contaminada cuidadosamente, não coloque nada mais na pele, e obtenha ajuda médica imediatamente. Queimaduras de ácido de bateria são queimaduras químicas, e os minutos importam.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "title": "O que é uma taxa de núcleo de bateria, e como a recuperar?",
+      "summary": "É um depósito reembolsável, não parte do preço da bateria nova. Paga-o quando compra uma bateria de chumbo-ácido sem entregar uma antiga, e recupera-o quando uma bateria usada — o \"núcleo\" — é devolvida conforme os termos do vendedor exigem.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "title": "A tinta de chumbo é perigosa se não estiver a descascar?",
+      "summary": "Geralmente não, enquanto permanecer intacta e não perturbada. O perigo raramente é a camada sã de tinta na parede — é o pó e as lascas que se formam quando essa tinta se deteriora, roça, é mastigada, ou é perturbada por renovação.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/are-home-lead-test-kits-accurate/",
+      "url": "https://leadfreegeneration.org/pt/updates/are-home-lead-test-kits-accurate/",
+      "title": "Os kits caseiros de teste de chumbo são exatos?",
+      "summary": "Exatos o suficiente para algumas perguntas, não para outras. Um kit reconhecido usado corretamente pode dizer-lhe que provavelmente não há tinta de chumbo regulamentada; nenhum kit caseiro lhe dá um número laboratorial, e um resultado positivo é razão para testar devidamente, não um veredicto.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/does-a-water-filter-remove-lead/",
+      "url": "https://leadfreegeneration.org/pt/updates/does-a-water-filter-remove-lead/",
+      "title": "Um filtro de água remove chumbo?",
+      "summary": "Alguns removem, e alguns apenas melhoram o sabor. A diferença não é a forma do jarro nem o preço na prateleira — é se aquele modelo exato está certificado para reduzir chumbo, e se continua a usá-lo da forma que a certificação assume.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "title": "Como saber se uma bateria de chumbo-ácido está má?",
+      "summary": "Arranque lento, cliques, luzes fracas, arranques assistidos repetidos, uma caixa inchada ou com fuga e um cheiro a ovos podres são os avisos clássicos. Nenhum deles sozinho prova que a bateria acabou, porque uma bateria descarregada, ligações más e um sistema de carregamento defeituoso podem imitar a falha; um teste adequado após o carregamento resolve a questão.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/pt/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "title": "Quanto tempo demora a carregar uma bateria de chumbo-ácido?",
+      "summary": "Uma carga completa demora tipicamente 12 a 16 horas com um carregador padrão. O carregamento multifásico mais rápido pode reduzir isso para cerca de 8 a 10 horas, mas sem a carga de acabamento completa de que uma bateria de chumbo-ácido precisa para se manter saudável.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "title": "Que tensão deve apresentar uma bateria de chumbo-ácido de 12 V totalmente carregada?",
+      "summary": "Uma bateria de chumbo-ácido de 12 volts totalmente carregada e em repouso lê normalmente cerca de 12,65 a 12,73 volts sem carga ligada, dependendo do seu tipo e fabricante. Uma leitura feita logo após o carregamento, ou com o veículo ainda a consumir energia, não responde à pergunta.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/pt/updates/is-there-lead-in-baby-food/",
+      "title": "Há chumbo na comida para bebé?",
+      "summary": "Sim, o chumbo pode estar presente na comida para bebé em níveis vestigiais, porque ocorre no solo, na água e no ar e entra nos ingredientes à medida que plantas e animais crescem. Isso é razão para regulamentação e variedade alimentar, não para deitar comida fora ou restringir a dieta de um bebé.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/pt/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "url": "https://leadfreegeneration.org/pt/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "title": "Quais são os sinais e sintomas de intoxicação por chumbo em adultos?",
+      "summary": "Em adultos, a intoxicação por chumbo muitas vezes não apresenta sintomas claros e, quando os sintomas aparecem, geralmente parecem cansaço comum, problemas de estômago ou dores nas articulações. Um teste de chumbo no sangue, e não uma lista de sintomas, é a forma de confirmar a exposição.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/pt/updates/what-is-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/pt/updates/what-is-lead-free-generation-organization/",
       "title": "O que é a Lead-Free Generation Organization?",

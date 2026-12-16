@@ -14,6 +14,326 @@
   ],
   "items": [
     {
+      "id": "https://leadfreegeneration.org/updates/are-lead-acid-batteries-hazardous-waste/",
+      "url": "https://leadfreegeneration.org/updates/are-lead-acid-batteries-hazardous-waste/",
+      "title": "Are lead-acid batteries hazardous waste?",
+      "summary": "In the United States, a spent lead-acid battery is hazardous in character and must never go in household trash — but if it is going for reclamation, federal rules give it streamlined routes instead of full hazardous-waste handling. The destination decides the rulebook.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-chocolate/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-chocolate/",
+      "title": "Is there lead in chocolate?",
+      "summary": "Yes, chocolate — especially dark chocolate and cocoa — commonly contains trace lead picked up after harvest. The amounts are usually small, but for children the daily total from all food matters, so portion and frequency are the practical controls.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-lead-pass-into-breast-milk/",
+      "url": "https://leadfreegeneration.org/updates/can-lead-pass-into-breast-milk/",
+      "title": "Can lead pass into breast milk?",
+      "summary": "Yes. Lead in a mother's blood can pass into breast milk, including lead released from her bones during pregnancy and lactation. That does not usually mean stopping breastfeeding — blood lead levels, monitored with a clinician, decide the advice.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "url": "https://leadfreegeneration.org/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/",
+      "title": "Which is better for solar storage: lead-acid or lithium?",
+      "summary": "For a solar system that cycles every day, lithium — usually lithium iron phosphate — is normally the better storage battery. Lead-acid can still make sense for low-cycle backup or the lowest upfront cost, but only if its limits are priced honestly.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/can-you-put-tap-water-in-a-lead-acid-battery/",
+      "title": "Can you put tap water in a lead-acid battery?",
+      "summary": "No. For a flooded lead-acid battery that needs topping up, use distilled or deionised water only. Tap water is made safe to drink, not pure enough for battery plates — and sealed batteries should not be opened or watered at all.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "url": "https://leadfreegeneration.org/updates/how-long-can-a-lead-acid-battery-sit-unused/",
+      "title": "How long can a lead-acid battery sit unused?",
+      "summary": "Weeks, not seasons — unless it is kept charged. A lead-acid battery loses charge sitting still, faster in heat and faster still in a parked vehicle, and time spent partly discharged is what turns a flat battery into a permanently damaged one.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-do-car-batteries-die-in-cold-weather/",
+      "url": "https://leadfreegeneration.org/updates/why-do-car-batteries-die-in-cold-weather/",
+      "title": "Why do car batteries die in cold weather?",
+      "summary": "Cold weather attacks starting from both sides: the battery can deliver less power, and the engine needs more. A battery that was already weak, old or partly charged often passes autumn and fails on the first hard freeze.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/what-happens-if-you-overcharge-a-lead-acid-battery/",
+      "title": "What happens if you overcharge a lead-acid battery?",
+      "summary": "Overcharging turns charging energy the battery cannot store into gas, heat and corrosion. The water level falls, the positive plates corrode, the case may swell — and in a sealed battery the damage cannot be topped up or undone.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "url": "https://leadfreegeneration.org/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/",
+      "title": "Why does a lead-acid battery smell like rotten eggs?",
+      "summary": "A healthy lead-acid battery should not smell. A rotten-egg odour means something is wrong — most often overcharging, overheating or a failing battery — and the safe response is to stop, ventilate, keep sparks away and have the battery and charging system tested.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "url": "https://leadfreegeneration.org/updates/what-should-you-do-if-a-car-battery-is-leaking/",
+      "title": "What should you do if a car battery is leaking?",
+      "summary": "A leaking car battery is not a cleaning job. Stop using it, keep acid off skin and out of drains, contain it upright, and hand it to a retailer or household hazardous waste collection that has agreed to take it.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "url": "https://leadfreegeneration.org/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/",
+      "title": "What should you do if battery acid gets on your skin?",
+      "summary": "Start rinsing with lots of cool or lukewarm water straight away, remove contaminated clothing carefully, put nothing else on the skin, and get medical help immediately. Battery acid burns are chemical burns, and minutes matter.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "url": "https://leadfreegeneration.org/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/",
+      "title": "What is a battery core charge, and how do you get it back?",
+      "summary": "It is a refundable deposit, not part of the price of the new battery. You pay it when you buy a lead-acid battery without handing in an old one, and you get it back when a used battery — the \"core\" — is returned as the seller's terms require.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "url": "https://leadfreegeneration.org/updates/is-lead-paint-dangerous-if-it-is-not-peeling/",
+      "title": "Is lead paint dangerous if it is not peeling?",
+      "summary": "Usually not, while it stays intact and undisturbed. The danger is rarely the sound coat of paint on the wall — it is the dust and chips that form when that paint deteriorates, rubs, is chewed, or is disturbed by renovation.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/are-home-lead-test-kits-accurate/",
+      "url": "https://leadfreegeneration.org/updates/are-home-lead-test-kits-accurate/",
+      "title": "Are home lead test kits accurate?",
+      "summary": "Accurate enough for some questions, not for others. A recognised kit used correctly can tell you regulated lead paint is probably not there; no home kit gives you a laboratory number, and a positive result is a reason to test properly, not a verdict.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/does-a-water-filter-remove-lead/",
+      "url": "https://leadfreegeneration.org/updates/does-a-water-filter-remove-lead/",
+      "title": "Does a water filter remove lead?",
+      "summary": "Some do, and some only improve taste. The difference is not the shape of the jug or the price on the shelf — it is whether that exact model is certified to reduce lead, and whether you keep using it the way the certification assumes.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "url": "https://leadfreegeneration.org/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/",
+      "title": "How do you know if a lead-acid battery is bad?",
+      "summary": "Slow cranking, clicking, dim lights, repeated jump-starts, a swollen or leaking case and a rotten-egg smell are the classic warnings. None of them alone proves the battery is finished, because a discharged battery, bad connections and a faulty charging system can imitate failure; a proper test after charging settles it.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/",
+      "title": "How long does it take to charge a lead-acid battery?",
+      "summary": "A full charge typically takes 12 to 16 hours with a standard charger. Faster multi-stage charging can bring that down to about 8 to 10 hours, but without the full topping charge that a lead-acid battery needs to stay healthy.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "url": "https://leadfreegeneration.org/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/",
+      "title": "What voltage should a fully charged 12V lead-acid battery read?",
+      "summary": "A fully charged, rested 12-volt lead-acid battery usually reads about 12.65 to 12.73 volts with no load attached, depending on its type and maker. A reading taken straight after charging, or with the vehicle still drawing power, does not answer the question.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/is-there-lead-in-baby-food/",
+      "url": "https://leadfreegeneration.org/updates/is-there-lead-in-baby-food/",
+      "title": "Is there lead in baby food?",
+      "summary": "Yes, lead can be present in baby food at trace levels, because it occurs in soil, water and air and enters ingredients as plants and animals grow. That is a reason for regulation and dietary variety, not for throwing food away or narrowing a baby's diet.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "url": "https://leadfreegeneration.org/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/",
+      "title": "What are the signs and symptoms of lead poisoning in adults?",
+      "summary": "In adults, lead poisoning often has no clear symptoms at all, and when symptoms do appear they usually look like ordinary tiredness, stomach trouble or aching joints. A blood lead test, not a symptom list, is how exposure is confirmed.",
+      "date_published": "2026-12-16T00:00:00+00:00",
+      "date_modified": "2026-12-16T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/updates/what-is-lead-free-generation-organization/",
       "url": "https://leadfreegeneration.org/updates/what-is-lead-free-generation-organization/",
       "title": "What is Lead-Free Generation Organization?",
