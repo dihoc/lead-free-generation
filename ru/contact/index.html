@@ -171,11 +171,11 @@
           <option value="Other — please specify">Другой — уточните</option>
         </select>
         <div class="form-grid">
-          <div><label for="c-name">Имя и организация</label><input id="c-name" name="Name &amp; organisation" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" required></div>
-          <div><label for="c-email">Ваш адрес электронной почты</label><input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required></div>
+          <div><label for="c-name">Имя и организация</label><input id="c-name" name="Name &amp; organisation" type="text" autocomplete="name" autocapitalize="words" spellcheck="false" enterkeyhint="next" required></div>
+          <div><label for="c-email">Ваш адрес электронной почты</label><input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required></div>
         </div>
         <label for="c-country">Страна</label>
-        <input id="c-country" name="Country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required>
+        <input id="c-country" name="Country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" enterkeyhint="next" required>
         <label for="c-msg">Сообщение</label>
         <textarea id="c-msg" name="Message" autocomplete="off" required maxlength="1500" autocapitalize="sentences" spellcheck="true" aria-describedby="c-msg-note"></textarea>
         <p class="form-note" id="c-msg-note">Сообщение — до ~1,500 символов; для более длинных предложений напишите нам напрямую.</p>
