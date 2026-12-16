@@ -123,12 +123,12 @@
  <div class="reveal">
  <p class="lead">Two hundred and seven plain-language explainers about childhood lead poisoning — what it is, where it comes from, and what can be done about it. They are evergreen: we keep them current rather than dating them as news.</p>
  <div class="updates-filters" id="updates-filters">
- <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true">All</button>
- <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false">Partnership invitations</button>
- <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false">Solving the crisis</button>
- <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false">Explainers &amp; other angles</button>
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">All</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">Partnership invitations</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">Solving the crisis</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">Explainers &amp; other angles</button>
  <label for="updates-month">Month</label>
- <select id="updates-month" autocomplete="off">
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
  <option value="all">All months</option>
  <option value="2026-12">December 2026</option>
  </select>

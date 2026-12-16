@@ -124,12 +124,12 @@
  <div class="reveal">
  <p class="lead">Hai trăm linh bảy bài giải thích bằng lời dễ hiểu về tình trạng nhiễm độc chì ở trẻ em — đó là gì, chì đến từ đâu, và có thể làm gì. Các bài này không gắn với thời sự: chúng tôi giữ chúng luôn cập nhật thay vì ghi ngày như tin tức.</p>
  <div class="updates-filters" id="updates-filters">
- <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true">Tất cả</button>
- <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false">Lời mời hợp tác</button>
- <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false">Giải quyết cuộc khủng hoảng</button>
- <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false">Bài giải thích &amp; các góc nhìn khác</button>
+ <button class="filter-btn active" type="button" data-filter-topic="all" aria-pressed="true" aria-controls="updates-list">Tất cả</button>
+ <button class="filter-btn" type="button" data-filter-topic="invitations" aria-pressed="false" aria-controls="updates-list">Lời mời hợp tác</button>
+ <button class="filter-btn" type="button" data-filter-topic="solving" aria-pressed="false" aria-controls="updates-list">Giải quyết cuộc khủng hoảng</button>
+ <button class="filter-btn" type="button" data-filter-topic="other" aria-pressed="false" aria-controls="updates-list">Bài giải thích &amp; các góc nhìn khác</button>
  <label for="updates-month">Tháng</label>
- <select id="updates-month" autocomplete="off">
+ <select id="updates-month" autocomplete="off" aria-controls="updates-list">
  <option value="all">Tất cả các tháng</option>
  <option value="2026-12">Tháng 12 năm 2026</option>
  </select>
