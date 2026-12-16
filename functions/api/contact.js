@@ -46,12 +46,23 @@ function redirectBack(request, ok, newsletter) {
   } catch (e) {
     url = new URL("https://leadfreegeneration.org/contact/");
   }
+  // Clear any outcome parameters an earlier landing left in the
+  // referring URL, so a resubmission cannot land showing both the
+  // old failure and the new success (or the reverse).
+  url.searchParams.delete("sent");
+  url.searchParams.delete("subscribed");
+  url.searchParams.delete("send");
+  url.searchParams.delete("via");
   if (newsletter) {
     url.searchParams.set(ok ? "subscribed" : "send", ok ? "1" : "failed");
-    url.hash = ok ? "newsletter" : "";
+    // Tag the failure so the page blames the signup, not the
+    // contact form, when both forms share the page. Older JS
+    // ignores the extra parameter, so no page regresses.
+    if (!ok) url.searchParams.set("via", "newsletter");
+    url.hash = "newsletter";
   } else {
     url.searchParams.set(ok ? "sent" : "send", ok ? "1" : "failed");
-    url.hash = "";
+    url.hash = ok ? "" : "contact-form";
   }
   return Response.redirect(url.toString(), 303);
 }
@@ -81,12 +92,12 @@ export async function onRequestPost(context) {
     return typeof v === "string" ? v.trim() : "";
   };
 
+  const isNewsletter = get("intent") === "newsletter";
+
   // Honeypot (spam trap): must stay empty. Pretend success so bots learn nothing.
   if (get("_honeypot")) {
-    return wantsJson(request) ? json({ ok: true }, 200) : redirectBack(request, true);
+    return wantsJson(request) ? json({ ok: true }, 200) : redirectBack(request, true, isNewsletter);
   }
-
-  const isNewsletter = get("intent") === "newsletter";
   const category = get("I am writing as");
   const language = get("Preferred language");
   const name = get("Name & organisation");
