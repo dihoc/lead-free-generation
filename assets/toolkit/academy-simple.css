@@ -1,0 +1,53 @@
+/* academy-simple 17/12/2026: one clear path, mobile first, RTL-safe
+   (logical properties only). Founder: layout was too complicated. */
+.lfg-hero{border:2px solid #14532d;border-radius:18px;padding:1.1rem;margin:1rem 0 1.2rem;background:rgba(20,83,45,.07)}
+.lfg-hero p{font-size:1.12rem;line-height:1.5;margin:.1rem 0 .9rem;font-weight:600}
+.lfg-hero-search{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .9rem}
+.lfg-hero-search input[type=search]{flex:1 1 220px;min-height:48px;padding:.7rem .9rem;border:1.5px solid #14532d;border-radius:999px;font-size:1rem}
+.lfg-hero-search button,.lfg-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.7rem 1.3rem;border:0;border-radius:999px;background:#14532d;color:#fff!important;font-weight:700;font-size:1rem;text-decoration:none;cursor:pointer}
+.lfg-btn-secondary{background:transparent;color:#14532d!important;border:2px solid #14532d}
+.lfg-hero-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.lfg-steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;list-style:none;margin:0 0 .9rem;padding:0}
+.lfg-steps3 li{border:1px solid rgba(20,83,45,.4);border-radius:12px;padding:.6rem;text-align:center;font-weight:700;background:rgba(255,255,255,.55)}
+.lfg-steps3 b{display:block;font-size:1.25rem;color:#14532d}
+.academy-subnav{align-items:flex-start}
+.academy-subnav .lfg-more{position:relative}
+.academy-subnav .lfg-more summary{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1.5px solid var(--line,#ccc);border-radius:999px;cursor:pointer;font-weight:650;list-style:none}
+.academy-subnav .lfg-more summary::-webkit-details-marker{display:none}
+.academy-subnav .lfg-more ul{position:absolute;inset-inline-start:0;top:calc(100% + 6px);z-index:30;list-style:none;margin:0;padding:.5rem;display:flex;flex-direction:column;gap:.35rem;background:var(--card,#fff);border:1.5px solid var(--line,#ccc);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);min-width:220px}
+#lfg-academy-filter{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.7rem;align-items:end;border:1.5px solid rgba(20,83,45,.35);border-radius:16px;padding:1rem;margin:1rem 0}
+#lfg-academy-filter p{margin:0}
+#lfg-academy-filter label{font-weight:650;display:block}
+#lfg-academy-filter input,#lfg-academy-filter select{width:100%;min-height:46px;margin-top:.3rem;padding:.55rem .7rem;border:1.5px solid #9db8a6;border-radius:10px;font-size:1rem;background:inherit;color:inherit}
+#lfg-academy-filter .lfg-filter-more{grid-column:1/-1}
+#lfg-academy-filter .lfg-filter-more summary{cursor:pointer;font-weight:650;padding:.4rem 0}
+#lfg-academy-filter .lfg-filter-more label{display:inline-block;margin-inline-end:1rem;min-width:170px}
+#lfg-academy-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;list-style:none;padding:0;margin:1rem 0}
+#lfg-academy-cards>li{border:1.5px solid rgba(20,83,45,.35);border-radius:16px;padding:1rem;display:flex;flex-direction:column;gap:.45rem;margin:0}
+#lfg-academy-cards>li[hidden]{display:none}
+#lfg-academy-cards h3{margin:0;font-size:1.08rem;line-height:1.35}
+#lfg-academy-cards p{margin:0;line-height:1.45}
+.lfg-card-cta{margin-top:auto!important;padding-top:.5rem}
+.lfg-card-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;width:100%;padding:.65rem 1rem;border-radius:999px;background:#14532d;color:#fff!important;font-weight:700;text-decoration:none}
+#lfg-academy-cards [data-save-programme]{background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:.3rem 0;font-size:.92rem}
+.lfg-collapse{border:1.5px solid rgba(20,83,45,.3);border-radius:14px;padding:.2rem 1rem;margin:.8rem 0}
+.lfg-collapse>summary{cursor:pointer;font-weight:750;font-size:1.08rem;padding:.8rem 0;min-height:44px}
+.lfg-collapse>summary h2{display:inline;font-size:1.08rem;margin:0}
+.lfg-next{border:2px solid #b8860b;border-radius:16px;padding:1rem 1.1rem;margin:1rem 0;background:rgba(184,134,11,.08)}
+.lfg-next h2{margin:.1rem 0 .5rem;font-size:1.2rem}
+.lfg-next p{margin:.3rem 0 .8rem}
+.lfg-dash-faculty{border:1.5px solid rgba(20,83,45,.3);border-radius:14px;padding:.2rem 1rem;margin:.7rem 0}
+.lfg-dash-faculty>summary{cursor:pointer;font-weight:700;padding:.8rem 0;min-height:44px}
+.lfg-dash-faculty>summary h3{display:inline;font-size:1.02rem;margin:0}
+.lfg-hide-lead{display:none}
+@media(max-width:640px){
+ .lfg-steps3{grid-template-columns:1fr}
+ .lfg-steps3 li{text-align:start}
+ .lfg-hero-search button,.lfg-hero-actions .lfg-btn{flex:1 1 100%}
+ #lfg-academy-cards{grid-template-columns:1fr}
+ .academy-subnav .lfg-more ul{position:static;box-shadow:none;margin-top:.4rem}
+}
+@media(prefers-color-scheme:dark){
+ .lfg-steps3 li{background:rgba(0,0,0,.25)}
+ .lfg-btn-secondary{color:#9fd8ae!important;border-color:#9fd8ae}
+}
