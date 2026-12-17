@@ -126,10 +126,10 @@
 <p><i>Интерфейс этой страницы — на вашем языке, формы работают. Полное содержание факультетов и маршрутов переведено на ваш язык; вопросы экзамена пока на английском и вьетнамском, сертификат выдаётся на английском. Подробное объяснение ниже — на английском.</i></p>
 <p class="lead">Every article and page on this site, downloadable toolkits in 12 languages, and the primary sources behind the programmes.</p>
 <div id="lfg-library" data-lang="ru" data-loading="Загрузка индекса библиотеки…" data-empty="Нет результатов. Попробуйте другое слово." data-error="Не удалось загрузить индекс библиотеки. Попробуйте ещё раз.">
-<form id="lfg-library-form">
-<p><label>Поиск<br><input type="search" id="lfg-library-q" autocomplete="off"></label></p>
-<p><label>Тип<br><select id="lfg-library-type"><option value="">Все</option><option value="article">Статьи</option><option value="page">Страницы и программы</option></select></label>
-<label>Тема<br><select id="lfg-library-topic"><option value="">Все</option><option value="lead paint">Свинцовая краска</option><option value="battery">Аккумуляторы</option><option value="children">Дети и здоровье</option><option value="recycling">Переработка</option><option value="school">Школы</option><option value="water">Вода</option><option value="spice">Специи и продукты</option><option value="policy">Политика</option></select></label></p>
+<form id="lfg-library-form" method="get">
+<p><label>Поиск<br><input type="search" id="lfg-library-q" name="q" autocomplete="off"></label></p>
+<p><label>Тип<br><select id="lfg-library-type" name="type"><option value="">Все</option><option value="article">Статьи</option><option value="page">Страницы и программы</option></select></label>
+<label>Тема<br><select id="lfg-library-topic" name="topic"><option value="">Все</option><option value="lead paint">Свинцовая краска</option><option value="battery">Аккумуляторы</option><option value="children">Дети и здоровье</option><option value="recycling">Переработка</option><option value="school">Школы</option><option value="water">Вода</option><option value="spice">Специи и продукты</option><option value="policy">Политика</option></select></label></p>
 </form>
 <p id="lfg-library-status" aria-live="polite"></p>
 <ul id="lfg-library-results"></ul>
@@ -158,7 +158,7 @@
 
 <p>Lead-Free Generation Academy is the training programme of Lead-Free Generation Organization, hosted by RIDES HCMC Branch, certificate A-1684. The organisation is not yet independently registered. Hosting does not mean RIDES accredits or endorses Academy certificates. The Academy is not a university, and its certificates are not university degrees or professional licences. Everything is free. Certification is for adults (18+) only; no child data is collected. See the <a href="/ru/academy/regulations/">Положение об Academy</a> and our <a href="/ru/safeguarding/">child safeguarding policy</a>.</p>
 <p>Prof Duong Van Sinh — Founder, Lead-Free Generation organization</p>
-<script src="/assets/toolkit/academy-library.js?v=20261217p2" defer></script>
+<script src="/assets/toolkit/academy-library.js?v=20261217p3" defer></script>
 </div>
 </div>
 <div class="wrap end-cta"><div class="cta-band reveal"><div>

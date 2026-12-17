@@ -254,8 +254,19 @@
   }
 
   var examForm = document.getElementById("lfg-exam-form");
-  if (examForm) examForm.addEventListener("submit", function (ev) { ev.preventDefault(); });
-  var facParam = new URLSearchParams(location.search).get("faculty");
+  /* form-state-2026-12-18: faculty/qlang only; never the name */
+  var examParams = new URLSearchParams(location.search);
+  if (examForm) examForm.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var next = new URLSearchParams(location.search);
+    var fac = document.getElementById("lfg-exam-faculty");
+    var qlang = document.getElementById("lfg-exam-qlang");
+    if (fac && fac.value) next.set("faculty", fac.value); else next.delete("faculty");
+    if (qlang && qlang.value) next.set("qlang", qlang.value); else next.delete("qlang");
+    var qs = next.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  });
+  var facParam = examParams.get("faculty");
   var facEl = document.getElementById("lfg-exam-faculty");
   if (facEl && facParam) {
     if (FACULTY_NAMES[facParam.toUpperCase()]) {
@@ -265,6 +276,11 @@
         ? "Mã khoa trong liên kết không hợp lệ; hãy chọn khoa trước khi thi."
         : "The faculty code in this link is not valid; please choose your faculty before sitting.") + "</p>";
     }
+  }
+  var qlangParam = examParams.get("qlang");
+  var qlangEl = document.getElementById("lfg-exam-qlang");
+  if (qlangEl && (qlangParam === "en" || qlangParam === "vi")) {
+    qlangEl.value = qlangParam;
   }
   var mockBtn = document.getElementById("lfg-start-mock");
   var offBtn = document.getElementById("lfg-start-official");

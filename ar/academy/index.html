@@ -132,13 +132,13 @@
 <form action="/academy/catalog/" method="get"><p><label>بحث<br><input type="search" name="q" autocomplete="off"></label> <button type="submit">بحث</button></p></form>
 <p>برنامج التدريب التابع لـ Lead-Free Generation Organization، ويستضيفه فرع RIDES في مدينة هو تشي منه. تساعد إحدى عشرة كلية الأسر والمعلمين والمسؤولين والمؤسسات والباحثين وقادة المجتمع على منع تسمم الأطفال بالرصاص. تعلّم عبر الإنترنت، وتدرّب في مدرستك أو مكان عملك أو مجتمعك، واحصل على شهادة قابلة للتحقق بنتائج تعلم منشورة وتقييم حقيقي ورقم شهادة وسجل تحقق عام. أسئلة الامتحان حاليًا بالإنجليزية والفيتنامية؛ وتصدر الشهادات بالإنجليزية.</p>
 <h2 id="find">ابحث عن برنامج</h2>
-<form id="lfg-academy-filter" data-more-filters="المزيد من المرشحات">
-<p><label>بحث<br><input type="search" id="lfg-academy-q" autocomplete="off"></label></p>
-<p><label>الكلية<br><select id="lfg-academy-faculty"><option value="">الكل</option><option value="chd">CHD</option><option value="edu">EDU</option><option value="bat">BAT</option><option value="wst">WST</option><option value="gis">GIS</option><option value="res">RES</option><option value="npo">NPO</option><option value="esg">ESG</option><option value="car">CAR</option><option value="env">ENV</option><option value="ene">ENE</option></select></label>
-<label>لمن<br><select id="lfg-academy-audience"><option value="">الكل</option><option value="teachers">Teachers & schools</option><option value="parents">Parents & families</option><option value="officials">Officials</option><option value="enterprises">Enterprises & workers</option><option value="researchers">Researchers & students</option><option value="community">Community & NGOs</option></select></label>
-<label>المستوى<br><select id="lfg-academy-level"><option value="">الكل</option><option value="foundation">Foundation</option><option value="practitioner">Practitioner / Educator</option><option value="lead">Coordinator / Lead</option><option value="trainer">Trainer / Assessor</option></select></label>
-<label class="lfg-filter-extra">اللغة<br><select id="lfg-academy-language"><option value="">الكل</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="interface">Interface / EN-VI content</option></select></label>
-<label class="lfg-filter-extra">المدة<br><select id="lfg-academy-duration"><option value="">الكل</option><option value="short">&le;6 h</option><option value="medium">7–16 h</option><option value="long">17+ h</option></select></label></p>
+<form id="lfg-academy-filter" method="get" data-more-filters="المزيد من المرشحات">
+<p><label>بحث<br><input type="search" id="lfg-academy-q" name="q" autocomplete="off"></label></p>
+<p><label>الكلية<br><select id="lfg-academy-faculty" name="faculty"><option value="">الكل</option><option value="chd">CHD</option><option value="edu">EDU</option><option value="bat">BAT</option><option value="wst">WST</option><option value="gis">GIS</option><option value="res">RES</option><option value="npo">NPO</option><option value="esg">ESG</option><option value="car">CAR</option><option value="env">ENV</option><option value="ene">ENE</option></select></label>
+<label>لمن<br><select id="lfg-academy-audience" name="audience"><option value="">الكل</option><option value="teachers">Teachers & schools</option><option value="parents">Parents & families</option><option value="officials">Officials</option><option value="enterprises">Enterprises & workers</option><option value="researchers">Researchers & students</option><option value="community">Community & NGOs</option></select></label>
+<label>المستوى<br><select id="lfg-academy-level" name="level"><option value="">الكل</option><option value="foundation">Foundation</option><option value="practitioner">Practitioner / Educator</option><option value="lead">Coordinator / Lead</option><option value="trainer">Trainer / Assessor</option></select></label>
+<label class="lfg-filter-extra">اللغة<br><select id="lfg-academy-language" name="language"><option value="">الكل</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="interface">Interface / EN-VI content</option></select></label>
+<label class="lfg-filter-extra">المدة<br><select id="lfg-academy-duration" name="duration"><option value="">الكل</option><option value="short">&le;6 h</option><option value="medium">7–16 h</option><option value="long">17+ h</option></select></label></p>
 <p><button type="button" id="lfg-academy-reset">إعادة تعيين عوامل التصفية</button></p>
 </form>
 <p id="lfg-academy-count" data-lfg-orig="17 برنامجًا" aria-live="polite">17 معروضة — المجموع 17: 11 كلية + 6 مسارات</p>
@@ -158,7 +158,7 @@
 <li data-academy-card data-faculty="chd edu npo" data-audience="community" data-level="foundation practitioner lead" data-language="en vi interface" data-duration="medium" data-search="community ambassador pathway lộ trình đại sứ cộng đồng chd edu npo"><h3><a href="/ar/academy/pathways/community-ambassadors/">مسار سفراء المجتمع</a></h3><p>Become a trusted local educator: family health, community sessions and measured behaviour change. 7–11 hours over 6–8 weeks.</p><p>CHD + EDU + NPO · 7–11 h</p><p class="lfg-card-cta"><a href="/ar/academy/pathways/community-ambassadors/">عرض البرنامج</a></p></li>
 </ul>
 <p id="lfg-academy-none" hidden>No programme matches. / Không có chương trình khớp bộ lọc.</p>
-<script src="/assets/toolkit/academy.js?v=20261217p3" defer></script>
+<script src="/assets/toolkit/academy.js?v=20261217p5" defer></script>
 <h2 class="lfg-secondary">برامج مميزة</h2>
 <ul>
 <li><b><a href="/ar/academy/edu/">EDU — Community Education &amp; Lead-Safe Schools</a></b> و<b><a href="/ar/academy/chd/">CHD — Child Health &amp; Lead Poisoning Prevention</a></b>: الخط الأمامي للمعلمين وموظفي الصحة المدرسية والآباء. ابدأ بـ<a href="/ar/academy/pathways/lead-safe-schools/">Lead-Safe School Pathway</a> أو <a href="/ar/academy/pathways/parents-families/">Lead-Free Family Pathway</a>.</li>

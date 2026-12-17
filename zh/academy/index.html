@@ -132,13 +132,13 @@
 <form action="/academy/catalog/" method="get"><p><label>搜索<br><input type="search" name="q" autocomplete="off"></label> <button type="submit">搜索</button></p></form>
 <p>Lead-Free Generation Organization 的培训项目，由 RIDES 胡志明市分会主办。十一个学院帮助家庭、教师、官员、企业、研究人员和社区领袖预防儿童铅中毒。在线学习，在您的学校、工作场所或社区实践，并获得可核验的证书，具有已发布的学习成果、真实评估、证书编号和公开核验记录。考试题目目前为英文和越南文；证书以英文颁发。</p>
 <h2 id="find">查找课程</h2>
-<form id="lfg-academy-filter" data-more-filters="更多筛选">
-<p><label>搜索<br><input type="search" id="lfg-academy-q" autocomplete="off"></label></p>
-<p><label>学院<br><select id="lfg-academy-faculty"><option value="">全部</option><option value="chd">CHD</option><option value="edu">EDU</option><option value="bat">BAT</option><option value="wst">WST</option><option value="gis">GIS</option><option value="res">RES</option><option value="npo">NPO</option><option value="esg">ESG</option><option value="car">CAR</option><option value="env">ENV</option><option value="ene">ENE</option></select></label>
-<label>适合人群<br><select id="lfg-academy-audience"><option value="">全部</option><option value="teachers">Teachers & schools</option><option value="parents">Parents & families</option><option value="officials">Officials</option><option value="enterprises">Enterprises & workers</option><option value="researchers">Researchers & students</option><option value="community">Community & NGOs</option></select></label>
-<label>级别<br><select id="lfg-academy-level"><option value="">全部</option><option value="foundation">Foundation</option><option value="practitioner">Practitioner / Educator</option><option value="lead">Coordinator / Lead</option><option value="trainer">Trainer / Assessor</option></select></label>
-<label class="lfg-filter-extra">语言<br><select id="lfg-academy-language"><option value="">全部</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="interface">Interface / EN-VI content</option></select></label>
-<label class="lfg-filter-extra">时长<br><select id="lfg-academy-duration"><option value="">全部</option><option value="short">&le;6 h</option><option value="medium">7–16 h</option><option value="long">17+ h</option></select></label></p>
+<form id="lfg-academy-filter" method="get" data-more-filters="更多筛选">
+<p><label>搜索<br><input type="search" id="lfg-academy-q" name="q" autocomplete="off"></label></p>
+<p><label>学院<br><select id="lfg-academy-faculty" name="faculty"><option value="">全部</option><option value="chd">CHD</option><option value="edu">EDU</option><option value="bat">BAT</option><option value="wst">WST</option><option value="gis">GIS</option><option value="res">RES</option><option value="npo">NPO</option><option value="esg">ESG</option><option value="car">CAR</option><option value="env">ENV</option><option value="ene">ENE</option></select></label>
+<label>适合人群<br><select id="lfg-academy-audience" name="audience"><option value="">全部</option><option value="teachers">Teachers & schools</option><option value="parents">Parents & families</option><option value="officials">Officials</option><option value="enterprises">Enterprises & workers</option><option value="researchers">Researchers & students</option><option value="community">Community & NGOs</option></select></label>
+<label>级别<br><select id="lfg-academy-level" name="level"><option value="">全部</option><option value="foundation">Foundation</option><option value="practitioner">Practitioner / Educator</option><option value="lead">Coordinator / Lead</option><option value="trainer">Trainer / Assessor</option></select></label>
+<label class="lfg-filter-extra">语言<br><select id="lfg-academy-language" name="language"><option value="">全部</option><option value="en">English</option><option value="vi">Tiếng Việt</option><option value="interface">Interface / EN-VI content</option></select></label>
+<label class="lfg-filter-extra">时长<br><select id="lfg-academy-duration" name="duration"><option value="">全部</option><option value="short">&le;6 h</option><option value="medium">7–16 h</option><option value="long">17+ h</option></select></label></p>
 <p><button type="button" id="lfg-academy-reset">重置筛选</button></p>
 </form>
 <p id="lfg-academy-count" data-lfg-orig="17 个课程" aria-live="polite">17 已显示 — 共17：11个学院 + 6条路径</p>
@@ -158,7 +158,7 @@
 <li data-academy-card data-faculty="chd edu npo" data-audience="community" data-level="foundation practitioner lead" data-language="en vi interface" data-duration="medium" data-search="community ambassador pathway lộ trình đại sứ cộng đồng chd edu npo"><h3><a href="/zh/academy/pathways/community-ambassadors/">社区大使路径</a></h3><p>Become a trusted local educator: family health, community sessions and measured behaviour change. 7–11 hours over 6–8 weeks.</p><p>CHD + EDU + NPO · 7–11 h</p><p class="lfg-card-cta"><a href="/zh/academy/pathways/community-ambassadors/">查看课程</a></p></li>
 </ul>
 <p id="lfg-academy-none" hidden>No programme matches. / Không có chương trình khớp bộ lọc.</p>
-<script src="/assets/toolkit/academy.js?v=20261217p3" defer></script>
+<script src="/assets/toolkit/academy.js?v=20261217p5" defer></script>
 <h2 class="lfg-secondary">精选项目</h2>
 <ul>
 <li><b><a href="/zh/academy/edu/">EDU — 社区教育与铅安全学校</a></b> 和 <b><a href="/zh/academy/chd/">CHD — 儿童健康与铅中毒预防</a></b>：教师、学校卫生人员和家长的第一线。从 <a href="/zh/academy/pathways/lead-safe-schools/">铅安全学校路径</a> 或 <a href="/zh/academy/pathways/parents-families/">无铅家庭路径</a> 开始。</li>

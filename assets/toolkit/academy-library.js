@@ -12,6 +12,23 @@
   var status = document.getElementById("lfg-library-status");
   var lang = root.getAttribute("data-lang") || "en";
   var entries = null;
+  /* form-state-2026-12-18: restore/share library state in the URL */
+  var params = new URLSearchParams(location.search);
+  [[q, "q"], [type, "type"], [topic, "topic"]].forEach(function (pair) {
+    var el = pair[0], val = params.get(pair[1]);
+    if (!el || val == null) return;
+    if (el.tagName === "SELECT" && !Array.prototype.some.call(el.options, function (o) { return o.value === val; })) return;
+    el.value = val;
+  });
+  function syncUrl() {
+    var next = new URLSearchParams(location.search);
+    [[q, "q"], [type, "type"], [topic, "topic"]].forEach(function (pair) {
+      var val = pair[0] ? pair[0].value : "";
+      if (val) next.set(pair[1], val); else next.delete(pair[1]);
+    });
+    var qs = next.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  }
   function fold(s) {
     return String(s || "").toLowerCase()
       .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -60,7 +77,7 @@
   /* filter-enter-2026-12-17: Enter in the search box must not submit/reload */
   var libraryForm = document.getElementById("lfg-library-form");
   if (libraryForm) libraryForm.addEventListener("submit", function (ev) {
-    ev.preventDefault(); render();
+    ev.preventDefault(); syncUrl(); render();
   });
   [q, type, topic].forEach(function (el) {
     if (el) { el.addEventListener("input", render); el.addEventListener("change", render); }

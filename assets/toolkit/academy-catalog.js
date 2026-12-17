@@ -18,8 +18,23 @@
   var count = document.getElementById("lfg-academy-count");
   var none = document.getElementById("lfg-academy-none");
   var countSuffix = count ? count.textContent.replace(/^\d+\s*/, "") : "";
+  /* form-state-2026-12-18: restore/share filter state in the URL */
   var params = new URLSearchParams(location.search);
-  if (fields.q && params.get("q")) fields.q.value = params.get("q");
+  Object.keys(fields).forEach(function (k) {
+    var el = fields[k], val = params.get(k);
+    if (!el || val == null) return;
+    if (el.tagName === "SELECT" && !Array.prototype.some.call(el.options, function (o) { return o.value === val; })) return;
+    el.value = val;
+  });
+  function syncUrl() {
+    var next = new URLSearchParams(location.search);
+    Object.keys(fields).forEach(function (k) {
+      var val = fields[k] ? fields[k].value : "";
+      if (val) next.set(k, val); else next.delete(k);
+    });
+    var qs = next.toString();
+    history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+  }
   function has(el, attr, val) {
     if (!val) return true;
     return (" " + (el.getAttribute(attr) || "") + " ").indexOf(" " + val + " ") !== -1;
@@ -71,12 +86,12 @@
   /* filter-enter-2026-12-17: Enter in the search box must not submit/reload */
   var filterForm = document.getElementById("lfg-academy-filter");
   if (filterForm) filterForm.addEventListener("submit", function (ev) {
-    ev.preventDefault(); apply();
+    ev.preventDefault(); syncUrl(); apply();
   });
   var reset = document.getElementById("lfg-academy-reset");
   if (reset) reset.addEventListener("click", function () {
-    Object.keys(fields).forEach(function (k) { if (fields[k]) fields[k].value = ""; });
-    sortCards(); apply();
+    Object.keys(fields).forEach(function (k) { if (fields[k]) fields[k].value = k === "sort" ? "featured" : ""; });
+    syncUrl(); sortCards(); apply();
   });
   sortCards(); apply();
 })();
