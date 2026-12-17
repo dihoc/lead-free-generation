@@ -1,7 +1,8 @@
 /* Lead-Free Generation certificate verification (17/12/2026).
    Looks the Certificate No. up in the organisation registry on the server
-   (/api/verify). A number the server never issued is rejected, however
-   well-formed; revoked certificates report as revoked. */
+   (/api/verify) and shows status (valid / expired / suspended / revoked)
+   with issue and expiry dates. A number the server never issued is
+   rejected, however well-formed. */
 (function () {
   "use strict";
   var cfgEl = document.getElementById("lfg-verify-config");
@@ -11,6 +12,20 @@
     return String(s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
+  }
+  function record(j, heading) {
+    var status = j.revoked ? "REVOKED" : j.expired ? "EXPIRED" :
+      (j.status === "suspended" ? "SUSPENDED" : j.valid ? "VALID" : String(j.status || "").toUpperCase());
+    return "<div role='status'><p><b>" + esc(heading) + "</b></p><ul>" +
+      "<li>Status: <b>" + esc(status) + "</b></li>" +
+      "<li>" + esc(T.cert_code) + ": <b>" + esc(j.code) + "</b></li>" +
+      "<li>" + esc(T.recipient) + ": <b>" + esc(j.name) + "</b></li>" +
+      (j.programme ? "<li>" + esc(j.faculty || "") + " — " + esc(j.programme) + "</li>" : "") +
+      "<li>" + esc(T.level) + ": " + esc(j.level) + "</li>" +
+      "<li>" + esc(T.issue_date) + ": " + esc(j.date) + "</li>" +
+      (j.expiry ? "<li>Valid until: " + esc(j.expiry) + "</li>" : "") +
+      (j.revoked && j.revoked_date ? "<li>Revoked: " + esc(j.revoked_date) + "</li>" : "") +
+      "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li></ul></div>";
   }
   function run() {
     var input = document.getElementById("lfg-verify-code");
@@ -24,22 +39,20 @@
         return r.json();
       })
       .then(function (j) {
-        if (j.revoked) {
-          out.innerHTML = "<p role='alert'><b>" + esc(T.revoked) + "</b></p>";
+        if (j.revoked) { out.innerHTML = record(j, T.revoked); return; }
+        if (j.expired) {
+          out.innerHTML = record(j, "This certificate has expired. Registry record:");
+          return;
+        }
+        if (j.status === "suspended") {
+          out.innerHTML = record(j, "This certificate is suspended — under review. Registry record:");
           return;
         }
         if (!j.valid) {
           out.innerHTML = "<p role='alert'><b>" + esc(T.verify_invalid) + "</b></p>";
           return;
         }
-        out.innerHTML = "<div role='status'><p><b>" + esc(T.verify_valid) + "</b></p><ul>" +
-          "<li>" + esc(T.cert_code) + ": <b>" + esc(j.code) + "</b></li>" +
-          "<li>" + esc(T.recipient) + ": <b>" + esc(j.name) + "</b></li>" +
-          (j.programme ? "<li>" + esc(j.faculty || "") + " — " + esc(j.programme) + "</li>" : "") +
-          "<li>" + esc(T.level) + ": " + esc(j.level) + "</li>" +
-          (j.expiry ? "<li>Valid until: " + esc(j.expiry) + "</li>" : "") +
-          "<li>" + esc(T.issue_date) + ": " + esc(j.date) + "</li>" +
-          "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li></ul></div>";
+        out.innerHTML = record(j, T.verify_valid);
       })
       .catch(function () {
         out.innerHTML = "<p role='alert'><b>" + esc(T.server_error) + "</b></p>";

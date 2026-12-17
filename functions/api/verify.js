@@ -19,7 +19,11 @@ export async function onRequestGet(context) {
   const base = { code, name: r.name, level: r.level, score: r.score,
     date: r.date, faculty: r.faculty || null,
     programme: r.programme || null, expiry: r.expiry || null,
-    status: r.status || "valid" };
+    status: r.status || "valid",
+    revoked_date: r.revoked_date || null };
+  if (r.status === "suspended") {
+    return json(Object.assign({ valid: false, suspended: true }, base));
+  }
   if (r.status === "revoked") {
     return json(Object.assign({ valid: false, revoked: true }, base));
   }
