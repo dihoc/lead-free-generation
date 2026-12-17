@@ -15,6 +15,8 @@ import {
   loadAccount, saveAccount, newAccountId, sessionCookie, clearCookie,
   createSession, destroySessionHash, destroyOtherSessions,
   getAccountInternal, sessionTokenFromRequest, newToken, isToken,
+  accountCertCodes, accountProgress, saveProgressEntry, accountAttempts,
+  listKeys,
   RESET_TTL, isTestEmail, sendResetEmail,
 } from "../_lib/account.js";
 
@@ -70,7 +72,6 @@ async function login(kv, request, body) {
   if (!(await verifyPassword(acct, body.password)))
     return err("invalid_credentials", 401);
   const token = await createSession(kv, key, acct);
-  await saveAccount(kv, key, acct);
   return respond({ ok: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
@@ -79,7 +80,6 @@ async function logout(kv, request) {
   const auth = await getAccountInternal(kv, request);
   if (auth) {
     await destroySessionHash(kv, auth.acct, auth.sessionHash);
-    await saveAccount(kv, auth.key, auth.acct);
   } else {
     // Still drop a stray/expired session record if one was presented.
     const token = sessionTokenFromRequest(request);
@@ -92,7 +92,7 @@ async function me(kv, request) {
   const auth = await getAccountInternal(kv, request);
   if (!auth) return json({ ok: true, logged_in: false });
   const acct = auth.acct;
-  const codes = Array.isArray(acct.certs) ? acct.certs : [];
+  const codes = await accountCertCodes(kv, auth.key, acct);
   const records = await Promise.all(codes.map(async (code) => {
     try {
       const raw = await kv.get("cert:" + code);
@@ -104,7 +104,8 @@ async function me(kv, request) {
   }));
   return json({
     ok: true, logged_in: true, account: publicAccount(acct),
-    progress: acct.progress || {}, attempts: acct.attempts || [],
+    progress: await accountProgress(kv, auth.key, acct),
+    attempts: await accountAttempts(kv, auth.key, acct),
     certificates: records.filter(Boolean),
   });
 }
@@ -153,7 +154,7 @@ async function deleteAccount(kv, request, body) {
   const acct = auth.acct;
   // Certificates stay in the public registry; only the account linkage
   // is removed so they can be claimed again by a future account.
-  const codes = Array.isArray(acct.certs) ? acct.certs : [];
+  const codes = await accountCertCodes(kv, auth.key, acct);
   for (const code of codes) {
     try {
       const raw = await kv.get("cert:" + code);
@@ -164,6 +165,10 @@ async function deleteAccount(kv, request, body) {
         await kv.put("cert:" + code, JSON.stringify(rec));
       }
     } catch (e) { /* a bad record must not block deletion */ }
+  }
+  for (const prefix of ["acctcert:", "acctprog:", "acctatt:"]) {
+    for (const name of await listKeys(kv, prefix + auth.key + ":"))
+      await kv.delete(name);
   }
   await destroyOtherSessions(kv, acct, null);
   if (acct.id) await kv.delete("acctid:" + acct.id);
@@ -240,9 +245,7 @@ async function progressSave(kv, request, body) {
     return err("bad_progress");
   const keys = Object.keys(incoming);
   if (keys.length > 200) return err("bad_progress");
-  const progress = (auth.acct.progress &&
-    typeof auth.acct.progress === "object" &&
-    !Array.isArray(auth.acct.progress)) ? auth.acct.progress : {};
+  const progress = await accountProgress(kv, auth.key, auth.acct);
   const mergedKeys = new Set(Object.keys(progress).concat(keys));
   if (mergedKeys.size > 200) return err("bad_progress");
   for (const k of keys) {
@@ -263,8 +266,7 @@ async function progressSave(kv, request, body) {
       entry[f] = cur[f] === true || incoming[k][f] === true;
     progress[k] = entry;
   }
-  auth.acct.progress = progress;
-  await saveAccount(kv, auth.key, auth.acct);
+  for (const k of keys) await saveProgressEntry(kv, auth.key, k, progress[k]);
   return json({ ok: true, progress });
 }
 
@@ -298,9 +300,7 @@ async function claimCert(kv, request, body) {
     cert.acct = acct.id;
     await kv.put("cert:" + code, JSON.stringify(cert));
   }
-  if (!Array.isArray(acct.certs)) acct.certs = [];
-  if (acct.certs.indexOf(code) === -1) acct.certs.push(code);
-  await saveAccount(kv, auth.key, acct);
+  await kv.put("acctcert:" + auth.key + ":" + code, "1");
   const pub = Object.assign({}, cert, { code });
   delete pub.acct;
   return json({ ok: true, code, certificate: pub });

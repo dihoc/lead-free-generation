@@ -171,12 +171,9 @@ export async function createSession(kv, key, acct) {
   const exp = Date.now() + SESSION_TTL * 1000;
   await kv.put("asess:" + hash, JSON.stringify({ acct: key, exp, pwv: acct.pwv || 0 }),
     { expirationTtl: SESSION_TTL });
-  if (!Array.isArray(acct.sessions)) acct.sessions = [];
-  acct.sessions.push(hash);
-  while (acct.sessions.length > MAX_SESSIONS) {
-    const old = acct.sessions.shift();
-    if (old !== hash) await kv.delete("asess:" + old);
-  }
+  // Sessions are standalone records; never rewrite the account record
+  // here (KV eventual consistency would let a stale copy wipe newer
+  // progress/certificates). Password-version check kills old sessions.
   return token;
 }
 export async function destroySessionHash(kv, acct, hash) {
@@ -253,9 +250,7 @@ export async function linkCertificate(kv, acctKey, code) {
     cert.acct = acct.id;
     await kv.put("cert:" + cleanCode, JSON.stringify(cert));
   }
-  if (!Array.isArray(acct.certs)) acct.certs = [];
-  if (acct.certs.indexOf(cleanCode) === -1) acct.certs.push(cleanCode);
-  await saveAccount(kv, acctKey, acct);
+  await kv.put("acctcert:" + acctKey + ":" + cleanCode, "1");
   return true;
 }
 
@@ -275,11 +270,60 @@ export async function recordAttempt(kv, acctKey, attempt) {
   };
   const code = String(a.code || "").replace(/\s+/g, "").toUpperCase();
   if (code) entry.code = code.slice(0, 64);
-  if (!Array.isArray(acct.attempts)) acct.attempts = [];
-  acct.attempts.unshift(entry);
-  acct.attempts = acct.attempts.slice(0, 50);
-  await saveAccount(kv, acctKey, acct);
+  entry.ts = Date.now();
+  await kv.put("acctatt:" + acctKey + ":" + entry.ts + "-" + randomHex(4),
+    JSON.stringify(entry));
   return true;
+}
+
+
+// Split collections (17/12/2026): progress/certificates/attempts live
+// under their own keys so a stale account-record read can never wipe
+// them. Legacy fields on the account record are merged in on read.
+export async function listKeys(kv, prefix) {
+  const out = [];
+  let cursor;
+  do {
+    const page = await kv.list({ prefix, cursor, limit: 1000 });
+    for (const k of page.keys) out.push(k.name);
+    cursor = page.list_complete ? null : page.cursor;
+  } while (cursor);
+  return out;
+}
+export async function accountCertCodes(kv, key, acct) {
+  const codes = new Set(Array.isArray(acct && acct.certs) ? acct.certs : []);
+  const prefix = "acctcert:" + key + ":";
+  for (const name of await listKeys(kv, prefix)) codes.add(name.slice(prefix.length));
+  return Array.from(codes);
+}
+export async function accountProgress(kv, key, acct) {
+  const progress = Object.assign({}, (acct && acct.progress) || {});
+  const prefix = "acctprog:" + key + ":";
+  for (const name of await listKeys(kv, prefix)) {
+    try {
+      const raw = await kv.get(name);
+      if (!raw) continue;
+      const rec = JSON.parse(raw);
+      if (rec && rec.path) progress[rec.path] = rec.entry;
+    } catch (e) { /* skip bad record */ }
+  }
+  return progress;
+}
+export async function saveProgressEntry(kv, key, path, entry) {
+  const h = (await sha256Hex(path)).slice(0, 32);
+  await kv.put("acctprog:" + key + ":" + h, JSON.stringify({ path, entry }));
+}
+export async function accountAttempts(kv, key, acct) {
+  const out = Array.isArray(acct && acct.attempts) ? acct.attempts.slice() : [];
+  const prefix = "acctatt:" + key + ":";
+  for (const name of await listKeys(kv, prefix)) {
+    try {
+      const raw = await kv.get(name);
+      if (raw) out.push(JSON.parse(raw));
+    } catch (e) { /* skip bad record */ }
+  }
+  out.sort((a, b) => (b.ts || 0) - (a.ts || 0));
+  return out.slice(0, 50);
 }
 
 // ---------- password-reset email (Resend) ----------
