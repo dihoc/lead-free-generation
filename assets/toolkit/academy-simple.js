@@ -127,4 +127,19 @@
       if (prog) prog.textContent = "";
     }
   });
+  /* academy-layout2: bottom nav current state + exam card focus. */
+  ready(function () {
+    var path = location.pathname;
+    document.querySelectorAll(".lfg-bottomnav a").forEach(function (a) {
+      var href = a.getAttribute("href") || "";
+      var target = href.split("#")[0];
+      if (target && path === target) a.setAttribute("aria-current", "page");
+    });
+    document.querySelectorAll(".lfg-exam-card a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        var name = document.getElementById("lfg-exam-name");
+        if (name) setTimeout(function () { name.focus({ preventScroll: true }); }, 350);
+      });
+    });
+  });
 })();
