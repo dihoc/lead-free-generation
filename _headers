@@ -47,6 +47,10 @@
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
 
+/assets/break-free-from-plastic-logo.png
+  ! Cache-Control
+  Cache-Control: public, max-age=14400, must-revalidate
+
 /assets/icon-192.png
   ! Cache-Control
   Cache-Control: public, max-age=14400, must-revalidate
