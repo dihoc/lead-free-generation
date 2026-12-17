@@ -494,6 +494,326 @@
       ]
     },
     {
+      "id": "https://leadfreegeneration.org/zh/updates/who-is-prof-duong-van-sinh/",
+      "url": "https://leadfreegeneration.org/zh/updates/who-is-prof-duong-van-sinh/",
+      "title": "Prof Duong Van Sinh是谁？",
+      "summary": "Prof Duong Van Sinh是越南环境科学家和研发主任，2026年创立Lead-Free Generation Organization并领导它至今，口号Keeping Lead Out of Children's Blood。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-are-lead-acid-batteries-recycled-more-than-lithium-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-are-lead-acid-batteries-recycled-more-than-lithium-batteries/",
+      "title": "为什么铅酸电池比锂电池回收更多？",
+      "summary": "铅酸电池进入围绕一种化学建立的百年、盈利、标准化收集系统，锂电池更新、多样、安全处理更难，仍在建立回收系统。差距关于系统经济，不是哪技术 有德。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-be-recycled-infinitely/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-be-recycled-infinitely/",
+      "title": "铅可以无限回收吗？",
+      "summary": "原则上可以：铅是元素，回收不像回收塑料或纸纤维那样降解它。实际上，“无限”完全取决于收集和安全回收，真正限制在那里。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-often-should-you-add-water-to-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-often-should-you-add-water-to-a-lead-acid-battery/",
+      "title": "铅酸电池多久加一次水？",
+      "summary": "定期使用中每1至3个月检查富液电池电解液水平，炎热或重循环更常，仅当水平接近极板时用蒸馏水补充。密封电池永不打开或加水。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-you-charge-an-agm-battery-with-a-regular-charger/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-you-charge-an-agm-battery-with-a-regular-charger/",
+      "title": "可以用普通充电器给AGM电池充电吗？",
+      "summary": "通常可以，如果充电器是带AGM设置或合适电压限值的现代多阶段设备。旧的未调节充电器或富液电池均衡模式可过充AGM电池并永久使它干涸。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-does-cca-mean-on-a-car-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-does-cca-mean-on-a-car-battery/",
+      "title": "汽车电池上CCA是什么意思？",
+      "summary": "CCA意为冷启动安培：完全充电电池在零下18摄氏度保持至少7.2伏30秒能提供的电流。它评定寒冷启动功率，不是容量或寿命。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-a-deep-cycle-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-a-deep-cycle-lead-acid-battery-be-regenerated/",
+      "title": "深循环铅酸电池可以再生吗？",
+      "summary": "常常可以——当损失是充电不足的硫酸盐化时，深循环电池是较好的再生候选，但其反复深放电的工作寿命也以任何处理都无法逆转的方式磨损极板，所以测试决定。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-battery-regeneration-worth-it/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-battery-regeneration-worth-it/",
+      "title": "电池再生值得吗？",
+      "summary": "有时，答案是算术，不是意识形态：当测试验证的电池以明显低于更换的总成本返回合适使用时再生值得，当它无法验证或电池材料磨损时不值得。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-many-times-can-a-lead-acid-battery-be-regenerated/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-many-times-can-a-lead-acid-battery-be-regenerated/",
+      "title": "铅酸电池可以再生多少次？",
+      "summary": "没有固定数字，任何人不测试你的电池就报价数字都是猜测。极板和材料保持完好时再生可重复，检查和测试说电池结束时它结束。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-you-mix-old-and-new-lead-acid-batteries/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-you-mix-old-and-new-lead-acid-batteries/",
+      "title": "可以混用新旧铅酸电池吗？",
+      "summary": "你可以连接它们，但不应期望它们一起工作良好。在共享电池组中，最弱的电池限制其余，充电对它们都不合适，新电池以旧电池的步伐老化。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-is-there-white-powder-on-my-car-battery-terminals/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-is-there-white-powder-on-my-car-battery-terminals/",
+      "title": "为什么我的电池端子上有白粉？",
+      "summary": "电池端子上的白粉是腐蚀——酸蒸气和水分到达端子和夹子时形成的硫酸铅及相关化合物。它重要，因为它恰好在启动机最需要电流的地方增加电阻。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-a-lead-acid-battery-explode/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-a-lead-acid-battery-explode/",
+      "title": "铅酸电池会爆炸吗？",
+      "summary": "会。给铅酸电池充电产生氢气，如果气体积累并遇到火花，电池可爆炸并抛射酸和外壳碎片。它不常见，但它是 有记录的、可预防的伤害机制。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-sulfation-in-a-lead-acid-battery/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-sulfation-in-a-lead-acid-battery/",
+      "title": "铅酸电池硫酸盐化是什么？",
+      "summary": "硫酸盐化是铅酸电池在放电或充电不足状态下放置时，极板上硬硫酸铅晶体的积累，它是电池在材料真正磨损前失去容量的最常见原因。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/why-does-my-car-battery-keep-dying-overnight/",
+      "url": "https://leadfreegeneration.org/zh/updates/why-does-my-car-battery-keep-dying-overnight/",
+      "title": "为什么我的汽车电池每晚都亏电？",
+      "summary": "隔夜没电的电池通常是停车时被耗电、驾驶时未能充电，或只是磨损了。它何时没电的模式告诉你是哪种，几个简单测试可区分三者。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/when-was-lead-paint-banned/",
+      "url": "https://leadfreegeneration.org/zh/updates/when-was-lead-paint-banned/",
+      "title": "铅漆何时被禁用？",
+      "summary": "没有单一的年份。法国1909年限制铅漆，美国1978年禁止住宅使用，许多国家仍没有可执行的禁令——日期取决于国家和你指的是哪种漆。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-affect-fertility/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-affect-fertility/",
+      "title": "铅会影响生育能力吗？",
+      "summary": "会。铅接触与男性和女性生育力降低有关，证据强度和所见影响取决于血铅水平，所以答案必须按水平给出，而不是单一的是或否。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-protein-powder/",
+      "url": "https://leadfreegeneration.org/zh/updates/is-there-lead-in-protein-powder/",
+      "title": "蛋白粉里有铅吗？",
+      "summary": "有，检测反复在蛋白粉中发现铅，通常是来自植物成分和加工的痕量水平。一份是否值得担心，取决于量、使用频率，以及你用哪个基准比较。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/what-is-a-dangerous-blood-lead-level-for-adults/",
+      "url": "https://leadfreegeneration.org/zh/updates/what-is-a-dangerous-blood-lead-level-for-adults/",
+      "title": "对成人危险的血铅水平是多少？",
+      "summary": "目前尚不知道成年人有安全的血铅水平。5微克/分升是用于触发随访的公共卫生参考值，不是安全阈值，而OSHA等工作场所限值是目的不同的单独规则。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/how-long-does-lead-stay-in-your-body/",
+      "url": "https://leadfreegeneration.org/zh/updates/how-long-does-lead-stay-in-your-body/",
+      "title": "铅在体内停留多久？",
+      "summary": "铅在数周内离开血液，在数月内离开软组织，在数年至数十年内离开骨骼。这种三速模式正是血检可能看起来好转、而终生储存仍在的原因。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
+      "id": "https://leadfreegeneration.org/zh/updates/can-lead-poisoning-be-reversed/",
+      "url": "https://leadfreegeneration.org/zh/updates/can-lead-poisoning-be-reversed/",
+      "title": "铅中毒可以逆转吗？",
+      "summary": "部分可以。停止接触可使血铅下降、一些影响得到改善，但已经储存在骨骼中的铅以及发育中大脑的部分损伤无法简单消除，这正是预防比治疗更重要的原因。",
+      "date_published": "2026-12-17T00:00:00+00:00",
+      "date_modified": "2026-12-17T00:00:00+00:00",
+      "authors": [
+        {
+          "name": "Lead-Free Generation Organization"
+        }
+      ],
+      "tags": [
+        "Childhood lead poisoning"
+      ]
+    },
+    {
       "id": "https://leadfreegeneration.org/zh/updates/are-lead-acid-batteries-hazardous-waste/",
       "url": "https://leadfreegeneration.org/zh/updates/are-lead-acid-batteries-hazardous-waste/",
       "title": "铅酸电池危险废物吗？",
@@ -1088,7 +1408,7 @@
     {
       "id": "https://leadfreegeneration.org/zh/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
       "url": "https://leadfreegeneration.org/zh/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/",
-      "title": "儿童铅中毒有哪些体征和症状？",
+      "title": "Childhood lead poisoning有哪些体征和症状？",
       "summary": "诚实的答案是，通常没有任何看得见的症状。大多数血液中含铅的儿童看起来和表现都很正常，这就是为什么血检——而不是症状清单——才是发现铅中毒的方法。",
       "date_published": "2026-12-15T00:00:00+00:00",
       "date_modified": "2026-12-15T00:00:00+00:00",
