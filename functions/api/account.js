@@ -54,7 +54,7 @@ async function register(kv, request, body) {
   const token = await createSession(kv, key, acct);
   await saveAccount(kv, key, acct);
   await kv.put("acctid:" + id, key);
-  return respond({ ok: true, account: publicAccount(acct) }, 200,
+  return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
 
@@ -72,7 +72,7 @@ async function login(kv, request, body) {
   if (!(await verifyPassword(acct, body.password)))
     return err("invalid_credentials", 401);
   const token = await createSession(kv, key, acct);
-  return respond({ ok: true, account: publicAccount(acct) }, 200,
+  return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
 
@@ -222,7 +222,7 @@ async function reset(kv, request, body) {
   await destroyOtherSessions(kv, acct, null);
   const token = await createSession(kv, rec.acct, acct);
   await saveAccount(kv, rec.acct, acct);
-  return respond({ ok: true, account: publicAccount(acct) }, 200,
+  return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
 

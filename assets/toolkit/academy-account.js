@@ -701,7 +701,7 @@
     if (ours) { ours.textContent = label; ours.href = href; return; }
     var links = nav.querySelectorAll("a[href]");
     for (var i = 0; i < links.length; i++) {
-      var p = links[i].getAttribute("href") || "";
+      var p = links[i].pathname || links[i].getAttribute("href") || "";
       if (/(^|\/)academy\/dashboard\/?([?#].*)?$/.test(p)) return; /* already there */
     }
     var a = el("a", null, label);
@@ -755,7 +755,13 @@
     }
     var local = readLocal();
     var merged = {};
-    Object.keys(server).forEach(function (p) { merged[p] = server[p]; });
+    Object.keys(server).forEach(function (p) {
+      merged[p] = {
+        done: server[p].done.slice(),
+        practice: server[p].practice,
+        official: server[p].official
+      };
+    });
     Object.keys(local).forEach(function (p) {
       var l = normEntry(local[p]);
       if (!merged[p]) { merged[p] = l; return; }
@@ -798,12 +804,18 @@
       renderAccount(true, notice);
       return Promise.resolve();
     }
-    return api({ action: "me" }).then(function (me) {
-      meData = me;
-      updateSubnav(!!me.logged_in);
-      if (me.logged_in) renderAccount(true, notice);
-      else renderAuth("login", notice || t("err_generic"), notice ? "ok" : "error");
-    });
+    var tries = 0;
+    function attempt() {
+      return api({ action: "me" }).then(function (me) {
+        if (!me.logged_in && tries++ < 6)
+          return new Promise(function (res) { setTimeout(res, 2500); }).then(attempt);
+        meData = me;
+        updateSubnav(!!me.logged_in);
+        if (me.logged_in) renderAccount(true, notice);
+        else renderAuth("login", notice || t("err_generic"), notice ? "ok" : "error");
+      });
+    }
+    return attempt();
   }
   function refreshAccount(focus, notice) {
     return api({ action: "me" }).then(function (me) {
