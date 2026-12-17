@@ -78,8 +78,8 @@ export function bankFor(source) {
   return BANKS[source];
 }
 
-export async function startAssessment(kv, request, kind, code, body, extra) {
-  const who = await requireAccount(kv, request);
+export async function startAssessment(kv, request, kind, code, body, extra, env) {
+  const who = await requireAccount(kv, request, env);
   if (!who) return json({ error: "login_required" }, 401);
   const name = who.acct.name;
   const qlang = body && body.qlang === "vi" ? "vi" : "en";

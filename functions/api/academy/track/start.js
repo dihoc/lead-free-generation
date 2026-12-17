@@ -26,5 +26,5 @@ export async function onRequestPost(context) {
   }
   const code = String((body && body.track) || "").toUpperCase();
   if (!TRACKS[code]) return json({ error: "bad_track" }, 400);
-  return startAssessment(kv, request, "track", code, body, {});
+  return startAssessment(kv, request, "track", code, body, {}, env);
 }

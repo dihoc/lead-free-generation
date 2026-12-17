@@ -157,44 +157,85 @@ export function sessionTokenFromRequest(request) {
     if (eq === -1) continue;
     if (part.slice(0, eq).trim() === COOKIE_NAME) {
       const v = part.slice(eq + 1).trim();
-      return isToken(v) ? v : null;
+      return (isToken(v) || /^[A-Za-z0-9_-]+\.[a-f0-9]{64}$/.test(v)) ? v : null;
     }
   }
   return null;
 }
-// Creates a session: writes asess:<hash> and appends the hash to
-// acct.sessions in memory (caller saves the account). Oldest sessions
-// beyond MAX_SESSIONS are revoked. Returns the raw token for the cookie.
-export async function createSession(kv, key, acct) {
-  const token = newToken();
-  const hash = await sha256Hex(token);
-  const exp = Date.now() + SESSION_TTL * 1000;
-  await kv.put("asess:" + hash, JSON.stringify({ acct: key, exp, pwv: acct.pwv || 0 }),
-    { expirationTtl: SESSION_TTL });
-  // Sessions are standalone records; never rewrite the account record
-  // here (KV eventual consistency would let a stale copy wipe newer
-  // progress/certificates). Password-version check kills old sessions.
-  return token;
+// Signed session tokens (17/12/2026): KV eventual consistency made a
+// just-issued session invisible to the next request for up to a minute,
+// so the cookie carries an HMAC-signed payload instead of a KV lookup.
+// Signing key derives from the existing RESEND_API_KEY Pages secret
+// (never exposed); rotating that secret signs everyone out. Password
+// version (pwv) in the payload kills sessions after a password change.
+async function signKey(env) {
+  const secret = (env && env.RESEND_API_KEY) || "lfg-account-dev";
+  const raw = await crypto.subtle.digest("SHA-256",
+    new TextEncoder().encode("lfg-acct-v1|" + secret));
+  return crypto.subtle.importKey("raw", raw, { name: "HMAC", hash: "SHA-256" },
+    false, ["sign", "verify"]);
+}
+function b64url(bytes) {
+  let bin = "";
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function unb64url(str) {
+  const bin = atob(str.replace(/-/g, "+").replace(/_/g, "/"));
+  return Uint8Array.from(bin, (c) => c.charCodeAt(0));
+}
+export async function createSession(kv, key, acct, env) {
+  const payload = {
+    k: key, id: acct.id, name: acct.name, email: acct.email,
+    lang: acct.lang || "en", created: acct.created,
+    pwv: acct.pwv || 0, iat: Date.now(),
+    exp: Date.now() + SESSION_TTL * 1000,
+  };
+  const body = b64url(new TextEncoder().encode(JSON.stringify(payload)));
+  const keyObj = await signKey(env);
+  const sig = await crypto.subtle.sign("HMAC", keyObj,
+    new TextEncoder().encode(body));
+  const sigHex = Array.from(new Uint8Array(sig),
+    (x) => x.toString(16).padStart(2, "0")).join("");
+  return body + "." + sigHex;
 }
 export async function destroySessionHash(kv, acct, hash) {
-  await kv.delete("asess:" + hash);
-  if (acct && Array.isArray(acct.sessions))
-    acct.sessions = acct.sessions.filter((h) => h !== hash);
+  if (hash) await kv.delete("asess:" + hash);
 }
-// Revoke every session except keepHash (null = revoke all). Mutates
-// acct.sessions in memory; caller saves the account.
 export async function destroyOtherSessions(kv, acct, keepHash) {
-  const sessions = Array.isArray(acct.sessions) ? acct.sessions : [];
-  for (const h of sessions)
-    if (h !== keepHash) await kv.delete("asess:" + h);
-  acct.sessions = keepHash ? [keepHash] : [];
+  // Signed tokens are revoked by the pwv bump on password change/reset
+  // and by account deletion; nothing to enumerate here.
+  if (acct) acct.sessions = [];
 }
 
-// Internal auth lookup; also returns the current session hash.
-export async function getAccountInternal(kv, request) {
+// Internal auth lookup. Signed token first; legacy KV session fallback.
+export async function getAccountInternal(kv, request, env) {
   if (!kv || !request) return null;
   const token = sessionTokenFromRequest(request);
   if (!token) return null;
+  if (token.indexOf(".") > -1) {
+    const [body, sigHex] = token.split(".");
+    try {
+      const keyObj = await signKey(env);
+      const sig = Uint8Array.from(sigHex.match(/../g).map((h) => parseInt(h, 16)));
+      const ok = await crypto.subtle.verify("HMAC", keyObj, sig,
+        new TextEncoder().encode(body));
+      if (!ok) return null;
+      const payload = JSON.parse(new TextDecoder().decode(unb64url(body)));
+      if (!payload.k || !payload.exp || payload.exp <= Date.now()) return null;
+      if (await kv.get("acctdel:" + payload.k)) return null;
+      let acct = await loadAccount(kv, payload.k);
+      if (acct && (payload.pwv || 0) !== (acct.pwv || 0)) return null;
+      if (!acct) {
+        // Just registered: account record may not have propagated yet.
+        if (Date.now() - (payload.iat || 0) > 15 * 60000) return null;
+        acct = { id: payload.id, name: payload.name, email: payload.email,
+          lang: payload.lang, created: payload.created, pwv: payload.pwv || 0,
+          certs: [], progress: {}, attempts: [], sessions: [] };
+      }
+      return { key: payload.k, acct, sessionHash: null };
+    } catch (e) { return null; }
+  }
   const hash = await sha256Hex(token);
   let sess = null;
   try {
@@ -202,30 +243,19 @@ export async function getAccountInternal(kv, request) {
     if (raw) sess = JSON.parse(raw);
   } catch (e) { return null; }
   if (!sess || !sess.acct) return null;
-  if (!sess.exp || sess.exp <= Date.now()) {
-    await kv.delete("asess:" + hash);
-    return null;
-  }
+  if (!sess.exp || sess.exp <= Date.now()) return null;
   const acct = await loadAccount(kv, sess.acct);
-  if (acct && (sess.pwv || 0) !== (acct.pwv || 0)) {
-    await kv.delete("asess:" + hash);
-    return null;
-  }
-  if (!acct) {
-    await kv.delete("asess:" + hash);
-    return null;
-  }
-  if (!Array.isArray(acct.sessions) || acct.sessions.indexOf(hash) === -1)
-    return null;
+  if (!acct) return null;
+  if ((sess.pwv || 0) !== (acct.pwv || 0)) return null;
   return { key: sess.acct, acct, sessionHash: hash };
 }
 // For exam endpoints: {key, acct} when logged in, else null.
-export async function getAccount(kv, request) {
-  const auth = await getAccountInternal(kv, request);
+export async function getAccount(kv, request, env) {
+  const auth = await getAccountInternal(kv, request, env);
   return auth ? { key: auth.key, acct: auth.acct } : null;
 }
-export async function requireAccount(kv, request) {
-  return getAccount(kv, request);
+export async function requireAccount(kv, request, env) {
+  return getAccount(kv, request, env);
 }
 
 // ---------- certificate / attempt linking (exam endpoints) ----------
@@ -237,7 +267,6 @@ export async function requireAccount(kv, request) {
 // already claimed by a different account.
 export async function linkCertificate(kv, acctKey, code) {
   const acct = await loadAccount(kv, acctKey);
-  if (!acct) return false;
   const cleanCode = String(code || "").replace(/\s+/g, "").toUpperCase();
   if (!cleanCode) return false;
   let cert = null;
@@ -245,8 +274,8 @@ export async function linkCertificate(kv, acctKey, code) {
     const raw = await kv.get("cert:" + cleanCode);
     if (raw) cert = JSON.parse(raw);
   } catch (e) { cert = null; }
-  if (cert && cert.acct && cert.acct !== acct.id) return false;
-  if (cert && cert.acct !== acct.id) {
+  if (cert && acct && cert.acct && cert.acct !== acct.id) return false;
+  if (cert && acct && cert.acct !== acct.id) {
     cert.acct = acct.id;
     await kv.put("cert:" + cleanCode, JSON.stringify(cert));
   }
@@ -257,8 +286,6 @@ export async function linkCertificate(kv, acctKey, code) {
 // Prepend an attempt {date,kind,programme,score,passed,code?}; keep the
 // newest 50. Returns false when the account does not exist.
 export async function recordAttempt(kv, acctKey, attempt) {
-  const acct = await loadAccount(kv, acctKey);
-  if (!acct) return false;
   const a = attempt || {};
   const entry = {
     date: /^\d{4}-\d{2}-\d{2}$/.test(String(a.date || "")) ? a.date : today(),

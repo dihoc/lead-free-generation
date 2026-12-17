@@ -46,5 +46,5 @@ export async function onRequestPost(context) {
       return json({ error: "constituent_name_mismatch", faculty: f }, 400);
     constituents[f] = cert;
   }
-  return startAssessment(kv, request, "pathway", code, body, { constituents });
+  return startAssessment(kv, request, "pathway", code, body, { constituents }, env);
 }

@@ -27,7 +27,7 @@ function respond(data, status, cookie) {
 }
 function err(code, status) { return json({ error: code }, status || 400); }
 
-async function register(kv, request, body) {
+async function register(kv, request, body, env) {
   if (!(await rateOk(kv, request, "acct-register", 10)))
     return err("rate_limited", 429);
   const name = cleanName(body.name);
@@ -51,14 +51,15 @@ async function register(kv, request, body) {
     created: today(), lang, certs: [], progress: {}, attempts: [],
     sessions: [],
   };
-  const token = await createSession(kv, key, acct);
+  const token = await createSession(kv, key, acct, env);
   await saveAccount(kv, key, acct);
   await kv.put("acctid:" + id, key);
+  await kv.delete("acctdel:" + key);
   return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
 
-async function login(kv, request, body) {
+async function login(kv, request, body, env) {
   const email = normalizeEmail(body.email);
   if (!(await rateOk(kv, request, "acct-login", 30)) ||
       !(await rateOkValue(kv, "acct-login-email", email, 10)))
@@ -71,13 +72,13 @@ async function login(kv, request, body) {
   }
   if (!(await verifyPassword(acct, body.password)))
     return err("invalid_credentials", 401);
-  const token = await createSession(kv, key, acct);
+  const token = await createSession(kv, key, acct, env);
   return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
 }
 
-async function logout(kv, request) {
-  const auth = await getAccountInternal(kv, request);
+async function logout(kv, request, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (auth) {
     await destroySessionHash(kv, auth.acct, auth.sessionHash);
   } else {
@@ -88,8 +89,8 @@ async function logout(kv, request) {
   return respond({ ok: true }, 200, clearCookie());
 }
 
-async function me(kv, request) {
-  const auth = await getAccountInternal(kv, request);
+async function me(kv, request, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return json({ ok: true, logged_in: false });
   const acct = auth.acct;
   const codes = await accountCertCodes(kv, auth.key, acct);
@@ -110,8 +111,8 @@ async function me(kv, request) {
   });
 }
 
-async function updateProfile(kv, request, body) {
-  const auth = await getAccountInternal(kv, request);
+async function updateProfile(kv, request, body, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
   const hasName = Object.prototype.hasOwnProperty.call(body, "name");
   const hasLang = Object.prototype.hasOwnProperty.call(body, "lang");
@@ -130,8 +131,8 @@ async function updateProfile(kv, request, body) {
   return json({ ok: true, account: publicAccount(auth.acct) });
 }
 
-async function changePassword(kv, request, body) {
-  const auth = await getAccountInternal(kv, request);
+async function changePassword(kv, request, body, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
   const pwErr = passwordError(body.next);
   if (pwErr) return err(pwErr);
@@ -141,13 +142,13 @@ async function changePassword(kv, request, body) {
   auth.acct.salt = pw.salt; auth.acct.hash = pw.hash; auth.acct.iter = pw.iter;
   auth.acct.pwv = (auth.acct.pwv || 0) + 1;
   await destroyOtherSessions(kv, auth.acct, null);
-  const token = await createSession(kv, auth.key, auth.acct);
+  const token = await createSession(kv, auth.key, auth.acct, env);
   await saveAccount(kv, auth.key, auth.acct);
   return respond({ ok: true }, 200, sessionCookie(token));
 }
 
-async function deleteAccount(kv, request, body) {
-  const auth = await getAccountInternal(kv, request);
+async function deleteAccount(kv, request, body, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
   if (!(await verifyPassword(auth.acct, body.password)))
     return err("invalid_credentials", 401);
@@ -172,6 +173,7 @@ async function deleteAccount(kv, request, body) {
   }
   await destroyOtherSessions(kv, acct, null);
   if (acct.id) await kv.delete("acctid:" + acct.id);
+  await kv.put("acctdel:" + auth.key, "1", { expirationTtl: 31 * 86400 });
   await kv.delete(auth.key);
   return respond({ ok: true }, 200, clearCookie());
 }
@@ -199,7 +201,7 @@ async function forgot(kv, request, body, env) {
   return json({ ok: true });
 }
 
-async function reset(kv, request, body) {
+async function reset(kv, request, body, env) {
   const pwErr = passwordError(body.password);
   if (pwErr) return err(pwErr);
   if (!isToken(body.token)) return err("invalid_token");
@@ -220,7 +222,7 @@ async function reset(kv, request, body) {
   acct.salt = pw.salt; acct.hash = pw.hash; acct.iter = pw.iter;
   acct.pwv = (acct.pwv || 0) + 1;
   await destroyOtherSessions(kv, acct, null);
-  const token = await createSession(kv, rec.acct, acct);
+  const token = await createSession(kv, rec.acct, acct, env);
   await saveAccount(kv, rec.acct, acct);
   return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
@@ -237,8 +239,8 @@ function validProgressEntry(v) {
   return true;
 }
 
-async function progressSave(kv, request, body) {
-  const auth = await getAccountInternal(kv, request);
+async function progressSave(kv, request, body, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
   const incoming = body.progress;
   if (!incoming || typeof incoming !== "object" || Array.isArray(incoming))
@@ -270,8 +272,8 @@ async function progressSave(kv, request, body) {
   return json({ ok: true, progress });
 }
 
-async function claimCert(kv, request, body) {
-  const auth = await getAccountInternal(kv, request);
+async function claimCert(kv, request, body, env) {
+  const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
   const acct = auth.acct;
   // The submitted email must be the account email; check this first so
@@ -321,17 +323,17 @@ export async function onRequestPost(context) {
     return err("csrf", 403);
   try {
     switch (action) {
-      case "register": return await register(kv, request, body);
-      case "login": return await login(kv, request, body);
-      case "logout": return await logout(kv, request);
-      case "me": return await me(kv, request);
-      case "update_profile": return await updateProfile(kv, request, body);
-      case "change_password": return await changePassword(kv, request, body);
-      case "delete_account": return await deleteAccount(kv, request, body);
+      case "register": return await register(kv, request, body, env);
+      case "login": return await login(kv, request, body, env);
+      case "logout": return await logout(kv, request, env);
+      case "me": return await me(kv, request, env);
+      case "update_profile": return await updateProfile(kv, request, body, env);
+      case "change_password": return await changePassword(kv, request, body, env);
+      case "delete_account": return await deleteAccount(kv, request, body, env);
       case "forgot": return await forgot(kv, request, body, env);
-      case "reset": return await reset(kv, request, body);
-      case "progress_save": return await progressSave(kv, request, body);
-      case "claim_cert": return await claimCert(kv, request, body);
+      case "reset": return await reset(kv, request, body, env);
+      case "progress_save": return await progressSave(kv, request, body, env);
+      case "claim_cert": return await claimCert(kv, request, body, env);
       default: return err("unknown_action");
     }
   } catch (e) {

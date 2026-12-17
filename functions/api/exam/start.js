@@ -19,7 +19,7 @@ export async function onRequestPost(context) {
   if (!kv) return json({ error: "registry_unavailable" }, 503);
   let body;
   try { body = await request.json(); } catch (e) { return json({ error: "bad_json" }, 400); }
-  const who = await requireAccount(kv, request);
+  const who = await requireAccount(kv, request, env);
   if (!who) return json({ error: "login_required" }, 401);
   const name = who.acct.name;
   const qlang = body && body.qlang === "vi" ? "vi" : "en";
