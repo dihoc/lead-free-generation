@@ -46,7 +46,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Regeneration network](https://leadfreegeneration.org/what-we-do/regeneration-network/): training and certification for workshops.
 - [Testing & child health](https://leadfreegeneration.org/what-we-do/testing-child-health/): planned child-health testing, and its conditions.
 - [Country partnerships](https://leadfreegeneration.org/what-we-do/country-partnerships/): how the partnership model works.
-- [Evidence](https://leadfreegeneration.
+- [Evidence](https://leadfreegeneration.org/evidence/): Measured results only: lab testing of the regeneration effect and the Đông Mai clean-up, with independent verification pending. No inferred numbers.
 - [Where we work](https://leadfreegeneration.org/where-we-work/): country partners so far (none yet) and how to apply to become the first.
 - [Transparency](https://leadfreegeneration.org/transparency/): the rules the initiative binds itself to; every future grant will be published.
 - [Child safeguarding](https://leadfreegeneration.org/safeguarding/): interim child safeguarding policy v0.1.
@@ -76,6 +76,15 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Terms of use](https://leadfreegeneration.org/terms/): how content may be shared; targets are targets, not results.
 - [Accessibility](https://leadfreegeneration.org/accessibility/): what the site does and does not yet do for accessibility.
 - [Sitemap](https://leadfreegeneration.org/sitemap/): every page on the site, in one place.
+- [Academy](https://leadfreegeneration.org/academy/): Seven faculties with free online examinations and verifiable certificates: child health, community education, battery safety, waste and EPR, GIS, research and nonprofit leadership. An education programme, not a university or degree.
+- [Academy catalog](https://leadfreegeneration.org/academy/catalog/): Every Academy programme: seven faculties and six audience pathways, filterable by faculty, audience, level, language, duration and format. Free.
+- [Academy library](https://leadfreegeneration.org/academy/library/): Articles, downloadable toolkits in 12 languages, school, province and enterprise packs, and primary WHO and UNICEF sources.
+- [Open courses](https://leadfreegeneration.org/learn/): Three free open courses with quiz and internal completion certificate: parents and community, teachers and local officers, journalists.
+- [Online examination and certificate](https://leadfreegeneration.org/learn/exam/): Free mock exam and the Academy's 30-question online examination with certificate. Pass with at least 80% and every safety question correct.
+- [Free toolkit](https://leadfreegeneration.org/toolkit/): Free CC BY 4.0 packs for local government, schools, press, families and small workshops. Children and environment at the centre; education the main pillar.
+- [Lead-Free Schools](https://leadfreegeneration.org/toolkit/schools/): Free self-download school pack: four pupil sessions, teacher and parent materials, hard safeguarding gate. No school is a partner yet.
+- [Verify a certificate](https://leadfreegeneration.org/verify/): Verify a Lead-Free Generation education certificate number in the organisation registry: registered name, level, score and date.
+- [Province toolkit](https://leadfreegeneration.org/where-we-work/province-toolkit/): Three-tier province toolkit with selection scoring criteria. Tier 1 is open and free now; no province is a partner yet. A province does not need to wait for us.
 
 ## Other language versions
 
