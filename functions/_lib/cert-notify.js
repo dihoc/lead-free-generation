@@ -16,6 +16,12 @@
 //   programme/faculty certificate title, level, score, Certificate No.,
 //   issue date, expiry, verification link. Nothing else.
 const TO = "contact@leadfreegeneration.org";
+// Test certificates NEVER notify (founder 15:19 17/12/2026).
+export function isTestRecord(r) {
+  if (!r) return false;
+  if (r.test === true) return true;
+  return /\btest\b|test learner|notification check/i.test(String(r.name || ""));
+}
 const FROM = "Lead-Free Generation Organization <contact@leadfreegeneration.org>";
 
 function esc(s) {
@@ -96,7 +102,7 @@ async function sweepQueue(env, kv, exceptCode) {
       }
       let q = null;
       try { q = JSON.parse(await kv.get(k.name)); } catch (e) {}
-      if (!q || !q.record) { await kv.delete(k.name); continue; }
+      if (!q || !q.record || isTestRecord(q.record)) { await kv.delete(k.name); continue; }
       const r = await sendOne(env, code, q.record);
       if (r.ok) {
         await kv.put("notify:cert:" + code,
@@ -115,6 +121,12 @@ async function sweepQueue(env, kv, exceptCode) {
 export async function notifyCertificateIssued(env, kv, code, record) {
   try {
     if (!kv || !code || !record) return { ok: false, error: "bad_args" };
+    if (env && String(env.CERT_NOTIFY_DISABLED || "") === "1")
+      return { ok: true, skipped: "notify_disabled" };
+    if (isTestRecord(record)) {
+      await kv.delete("notifyq:" + code);
+      return { ok: true, skipped: "test_record" };
+    }
     if (await kv.get("notify:cert:" + code))
       return { ok: true, deduped: true };
     const r = await sendOne(env, code, record);

@@ -177,6 +177,10 @@ export async function submitAssessment(kv, body, env) {
     if (!(await kv.get("cert:" + candidate))) code = candidate;
   }
   if (!code) return json({ error: "code_collision" }, 500);
+  if (/\btest\b|test learner|notification check/i.test(record.name || "")) {
+    record.test = true; record.status = "revoked";
+    record.revoked_date = record.date;
+  }
   await kv.put("cert:" + code, JSON.stringify(record));
   await notifyCertificateIssued(env, kv, code, record);
   result.certificate = Object.assign({ code }, record);

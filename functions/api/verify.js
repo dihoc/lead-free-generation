@@ -18,6 +18,8 @@ export async function onRequestGet(context) {
   const raw = await kv.get("cert:" + code);
   if (!raw) return json({ valid: false, code });
   const r = JSON.parse(raw);
+  if (r.test === true || /\btest\b|test learner|notification check/i.test(r.name || ""))
+    return json({ valid: false, code, test: true });
   const parsed = parseCode(code);
   const base = {
     code, name: r.name, kind: r.kind || parsed.kind,

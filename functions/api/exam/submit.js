@@ -73,6 +73,10 @@ export async function onRequestPost(context) {
     date: now.toISOString().slice(0, 10),
     expiry: expiry.toISOString().slice(0, 10), status: "valid",
   };
+  if (/\btest\b|test learner|notification check/i.test(record.name || "")) {
+    record.test = true; record.status = "revoked";
+    record.revoked_date = record.date;
+  }
   await kv.put("cert:" + code, JSON.stringify(record));
   await notifyCertificateIssued(env, kv, code, record);
   result.certificate = Object.assign({ code }, record);
