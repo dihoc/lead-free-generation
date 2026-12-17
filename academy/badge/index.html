@@ -125,7 +125,7 @@
 <!-- academy-p2-nav --><nav aria-label="Academy"><ul class="academy-subnav"><li><a href="/academy/">Academy home</a></li><li><a href="/academy/catalog/">Catalog</a></li><li><a href="/academy/library/">Library</a></li><li><a href="/academy/dashboard/">My dashboard</a></li><li><a href="/academy/cohorts/">Cohorts &amp; community</a></li><li><a href="/academy/practitioner/">Practitioner</a></li><li><a href="/academy/badge/" aria-current="page">Badge</a></li><li><a href="/academy/instructors/">Instructors</a></li><li><a href="/academy/partners/">Partners</a></li><li><a href="/academy/help/">Help &amp; FAQ</a></li><li><a href="/academy/regulations/">Regulations</a></li><li><a href="/learn/exam/">Examination</a></li><li><a href="/verify/">Verify certificate</a></li></ul></nav>
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge">
-<form id="lfg-badge-form">
+<form id="lfg-badge-form" method="get" action="/api/academy/badge">
 <p><label>Certificate No.<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">Show badge</button></p>
 </form>

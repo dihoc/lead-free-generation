@@ -146,7 +146,7 @@
 <p>Vai trò dự kiến: chủ tịch hội đồng (độc lập với người dạy), chuyên gia sức khỏe trẻ em, chuyên gia giáo dục/safeguarding, chuyên gia ắc quy–chất thải–EPR, chuyên gia dữ liệu/GIS, chuyên gia nghiên cứu/đạo đức, thư ký hồ sơ. Tiêu chí chọn: kinh nghiệm thật kiểm chứng được, không xung đột lợi ích với học viên, cam kết chấm theo rubric và bảo mật hồ sơ. Danh sách người thật trình thầy duyệt và công bố trước khi xét hồ sơ đầu tiên; tới lúc đó mọi hồ sơ ở trạng thái hàng chờ.</p>
 
 <h2>Nộp hồ sơ vào hàng chờ</h2>
-<form data-academy-form="apply">
+<form data-academy-form="apply" method="post" action="/api/academy/apply">
 <p><label>Họ và tên<br><input name="name" required autocomplete="name"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
 <p><label>Khoa<br><select name="faculty"><option value="CHD">CHD — Child Health &amp; Lead Poisoning Prevention</option><option value="EDU">EDU — Community Education &amp; Lead-Safe Schools</option><option value="BAT">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</option><option value="WST">WST — Waste Management, EPR &amp; Local Environmental Policy</option><option value="GIS">GIS — Data, GIS &amp; Environmental Exposure Monitoring</option><option value="RES">RES — Scientific Research, Writing &amp; Evidence Communication</option><option value="NPO">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</option></select></label>
@@ -159,7 +159,7 @@
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <h2>Tra trạng thái hồ sơ</h2>
-<form data-academy-status="apply">
+<form data-academy-status="apply" method="get" action="/api/academy/apply">
 <p><label>Mã hồ sơ / đăng ký của bạn<br><input name="code" required autocomplete="off" placeholder="APP-XXXXXXXX"></label>
 <button type="submit">Kiểm tra trạng thái</button></p>
 <p data-form-result hidden aria-live="polite"></p>

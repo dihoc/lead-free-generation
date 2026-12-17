@@ -123,7 +123,7 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">Введите Certificate No. или отсканируйте QR-код. Проверка ищет номер в реестре сертификатов организации и показывает зарегистрированные имя, уровень, балл и дату. Номер, которого нет в реестре, недействителен.</p>
- <form id="lfg-verify-form">
+ <form id="lfg-verify-form" method="get" action="/api/verify">
   <p><label>Код сертификата<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label></p>
   <p><button type="submit" id="lfg-verify-btn">Проверить</button></p>
  </form>

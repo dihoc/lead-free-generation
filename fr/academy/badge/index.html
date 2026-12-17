@@ -126,7 +126,7 @@
 <p><i>L&#x27;interface de cette page est dans votre langue et les formulaires fonctionnent. Le contenu complet des facultés et parcours est traduit dans votre langue ; les questions d&#x27;examen sont pour l&#x27;instant en anglais et en vietnamien et le certificat est délivré en anglais. L&#x27;explication détaillée ci-dessous est en anglais.</i></p>
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge" data-t-cert="Certificat" data-t-valid-until="valable jusqu&#x27;au" data-t-verify="Vérifier dans le registre" data-t-share="Partager sur LinkedIn" data-t-copy="Copier le texte de partage" data-t-copied="Copié" data-t-no-badge="Aucun badge n&#x27;est délivré pour ce code." data-t-network="Erreur réseau. Veuillez réessayer.">
-<form id="lfg-badge-form">
+<form id="lfg-badge-form" method="get" action="/api/academy/badge">
 <p><label>N° de certificat<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">Afficher le badge</button></p>
 </form>

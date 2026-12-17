@@ -132,7 +132,7 @@
 <p id="lfg-dash-saved-empty">Aún no hay nada guardado. Use el botón Guardar del catálogo.</p>
 <ul id="lfg-dash-saved"></ul>
 <h2>Mis certificados e insignias</h2>
-<form id="lfg-dash-cert-form" data-t-badge="Insignia" data-t-expiry="vencimiento" data-t-not-added="No añadido." data-t-network="Error de red. Inténtelo de nuevo.">
+<form id="lfg-dash-cert-form" method="get" action="/api/verify" data-t-badge="Insignia" data-t-expiry="vencimiento" data-t-not-added="No añadido." data-t-network="Error de red. Inténtelo de nuevo.">
 <p><label>N.º de certificado<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">Verificar y añadir</button></p>
 </form>

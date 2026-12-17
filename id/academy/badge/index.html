@@ -126,7 +126,7 @@
 <p><i>Antarmuka halaman ini dalam bahasa Anda dan formulir dapat digunakan. Konten lengkap fakultas dan jalur telah diterjemahkan ke bahasa Anda; soal ujian saat ini dalam bahasa Inggris dan Vietnam dan sertifikat diterbitkan dalam bahasa Inggris. Penjelasan rinci di bawah dalam bahasa Inggris.</i></p>
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge" data-t-cert="Sertifikat" data-t-valid-until="berlaku hingga" data-t-verify="Verifikasi di registri" data-t-share="Bagikan ke LinkedIn" data-t-copy="Salin teks berbagi" data-t-copied="Tersalin" data-t-no-badge="Tidak ada lencana yang diterbitkan untuk kode ini." data-t-network="Kesalahan jaringan. Silakan coba lagi.">
-<form id="lfg-badge-form">
+<form id="lfg-badge-form" method="get" action="/api/academy/badge">
 <p><label>No. Sertifikat<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">Tampilkan lencana</button></p>
 </form>

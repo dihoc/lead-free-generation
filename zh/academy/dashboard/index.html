@@ -132,7 +132,7 @@
 <p id="lfg-dash-saved-empty">尚未保存任何内容。请使用目录中的保存按钮。</p>
 <ul id="lfg-dash-saved"></ul>
 <h2>我的证书与徽章</h2>
-<form id="lfg-dash-cert-form" data-t-badge="徽章" data-t-expiry="到期" data-t-not-added="未添加。" data-t-network="网络错误。请重试。">
+<form id="lfg-dash-cert-form" method="get" action="/api/verify" data-t-badge="徽章" data-t-expiry="到期" data-t-not-added="未添加。" data-t-network="网络错误。请重试。">
 <p><label>证书编号<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">验证并添加</button></p>
 </form>

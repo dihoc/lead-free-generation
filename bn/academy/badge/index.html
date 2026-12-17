@@ -126,7 +126,7 @@
 <p><i>এই পৃষ্ঠার ইন্টারফেস আপনার ভাষায় এবং ফর্মগুলো ব্যবহারযোগ্য। অনুষদ ও পথের পূর্ণ পাঠ্য আপনার ভাষায় অনূদিত; পরীক্ষার প্রশ্ন আপাতত ইংরেজি ও ভিয়েতনামিতে এবং সনদ ইংরেজিতে দেওয়া হয়। নিচের বিস্তারিত ব্যাখ্যা ইংরেজিতে।</i></p>
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge" data-t-cert="সনদ" data-t-valid-until="পর্যন্ত বৈধ" data-t-verify="রেজিস্ট্রিতে যাচাই করুন" data-t-share="LinkedIn-এ শেয়ার করুন" data-t-copy="শেয়ার পাঠ্য কপি করুন" data-t-copied="কপি হয়েছে" data-t-no-badge="এই কোডের জন্য কোনো ব্যাজ দেওয়া হয় না।" data-t-network="নেটওয়ার্ক ত্রুটি। আবার চেষ্টা করুন।">
-<form id="lfg-badge-form">
+<form id="lfg-badge-form" method="get" action="/api/academy/badge">
 <p><label>সনদ নম্বর<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">ব্যাজ দেখান</button></p>
 </form>

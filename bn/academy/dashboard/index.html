@@ -132,7 +132,7 @@
 <p id="lfg-dash-saved-empty">এখনো কিছু সংরক্ষিত নেই। ক্যাটালগে সংরক্ষণ বোতাম ব্যবহার করুন।</p>
 <ul id="lfg-dash-saved"></ul>
 <h2>আমার সনদ ও ব্যাজ</h2>
-<form id="lfg-dash-cert-form" data-t-badge="ব্যাজ" data-t-expiry="মেয়াদ শেষ" data-t-not-added="যোগ করা হয়নি।" data-t-network="নেটওয়ার্ক ত্রুটি। আবার চেষ্টা করুন।">
+<form id="lfg-dash-cert-form" method="get" action="/api/verify" data-t-badge="ব্যাজ" data-t-expiry="মেয়াদ শেষ" data-t-not-added="যোগ করা হয়নি।" data-t-network="নেটওয়ার্ক ত্রুটি। আবার চেষ্টা করুন।">
 <p><label>সনদ নম্বর<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">যাচাই করে যোগ করুন</button></p>
 </form>

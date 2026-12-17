@@ -132,7 +132,7 @@
 <p id="lfg-dash-saved-empty">Rien d&#x27;enregistré pour l&#x27;instant. Utilisez le bouton Enregistrer du catalogue.</p>
 <ul id="lfg-dash-saved"></ul>
 <h2>Mes certificats et badges</h2>
-<form id="lfg-dash-cert-form" data-t-badge="Badge" data-t-expiry="expiration" data-t-not-added="Non ajouté." data-t-network="Erreur réseau. Veuillez réessayer.">
+<form id="lfg-dash-cert-form" method="get" action="/api/verify" data-t-badge="Badge" data-t-expiry="expiration" data-t-not-added="Non ajouté." data-t-network="Erreur réseau. Veuillez réessayer.">
 <p><label>N° de certificat<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
 <button type="submit">Vérifier et ajouter</button></p>
 </form>

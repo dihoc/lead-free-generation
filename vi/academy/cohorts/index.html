@@ -127,7 +127,7 @@
 <p class="lead">Đăng ký cohort 4 tuần theo khoa và ngôn ngữ, tham gia cộng đồng theo khoa, đề xuất chủ đề Academy Live, đăng ký đại sứ cộng đồng và mã giới thiệu tổ chức. Hệ thống phía máy chủ cấp mã xác nhận ngay. Chưa có lịch sự kiện cố định nên không hứa ngày hay diễn giả; cohort mở khi đủ nhóm và báo qua email.</p>
 <h2>Đăng ký cohort 4 tuần</h2>
 <p>4 tuần học có hướng dẫn: module hằng tuần, dự án cộng đồng thật, buổi hỏi đáp. Miễn phí. Ngày bắt đầu báo qua email khi đủ nhóm cùng khoa và ngôn ngữ.</p>
-<form data-academy-form="cohort">
+<form data-academy-form="cohort" method="post" action="/api/academy/cohort">
 <p><label>Họ và tên<br><input name="name" required autocomplete="name"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
 <p><label>Khoa<br><select name="faculty"><option value="CHD">CHD — Child Health &amp; Lead Poisoning Prevention</option><option value="EDU">EDU — Community Education &amp; Lead-Safe Schools</option><option value="BAT">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</option><option value="WST">WST — Waste Management, EPR &amp; Local Environmental Policy</option><option value="GIS">GIS — Data, GIS &amp; Environmental Exposure Monitoring</option><option value="RES">RES — Scientific Research, Writing &amp; Evidence Communication</option><option value="NPO">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</option></select></label>
@@ -138,7 +138,7 @@
 <p><button type="submit">Gửi</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
-<form data-academy-status="cohort">
+<form data-academy-status="cohort" method="get" action="/api/academy/cohort">
 <p><label>Mã hồ sơ / đăng ký của bạn<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX"></label>
 <button type="submit">Kiểm tra trạng thái</button></p>
 <p data-form-result hidden aria-live="polite"></p>
@@ -147,7 +147,7 @@
 <ul><li><a href="/vi/academy/chd/">CHD — Sức khỏe trẻ em &amp; Phòng chống ngộ độc chì</a></li><li><a href="/vi/academy/edu/">EDU — Giáo dục cộng đồng &amp; Trường học an toàn chì</a></li><li><a href="/vi/academy/bat/">BAT — Vòng đời ắc quy chì, Tái chế an toàn &amp; An toàn lao động</a></li><li><a href="/vi/academy/wst/">WST — Quản lý chất thải, EPR &amp; Chính sách môi trường địa phương</a></li><li><a href="/vi/academy/gis/">GIS — Dữ liệu, GIS &amp; Giám sát phơi nhiễm môi trường</a></li><li><a href="/vi/academy/res/">RES — Nghiên cứu khoa học, Viết bài &amp; Truyền thông bằng chứng</a></li><li><a href="/vi/academy/npo/">NPO — Lãnh đạo phi lợi nhuận, Gây quỹ đạo đức &amp; Quản trị chương trình</a></li></ul>
 <p>Luật cộng đồng: tôn trọng, không dữ liệu/ảnh trẻ, không tư vấn y tế cá nhân, không bán hàng, không tuyên bố sai danh xưng. Vi phạm bị loại và chứng nhận có thể bị thu hồi theo Quy chế.</p>
 <h2>Academy Live · Cộng đồng · Đại sứ</h2>
-<form data-academy-form="events">
+<form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Tôi muốn<br><select name="kind"><option value="topic">Đề xuất chủ đề Academy Live</option><option value="notify">Báo cho tôi về các buổi Academy Live</option><option value="community">Tham gia cộng đồng theo khoa</option><option value="ambassador">Trở thành đại sứ cộng đồng</option></select></label></p>
 <p><label>Họ và tên<br><input name="name" required autocomplete="name"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
@@ -160,13 +160,13 @@
 </form>
 <h2>Mã giới thiệu tổ chức</h2>
 <p>Trường học, tỉnh, doanh nghiệp và NGO nhận mã riêng để đếm số đăng ký qua tổ chức mình. Không hoa hồng, không đa cấp, không bán dữ liệu học viên.</p>
-<form data-academy-form="referral">
+<form data-academy-form="referral" method="post" action="/api/academy/referral">
 <p><label>Tên tổ chức<br><input name="org" required autocomplete="organization"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
 <p><button type="submit">Gửi</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
-<form data-academy-status="referral">
+<form data-academy-status="referral" method="get" action="/api/academy/referral">
 <p><label>Mã giới thiệu<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label>
 <button type="submit">Kiểm tra trạng thái</button></p>
 <p data-form-result hidden aria-live="polite"></p>

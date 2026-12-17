@@ -17,6 +17,17 @@ export function validEmail(s) {
   return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s) && s.length <= 120;
 }
 export async function readBody(request) {
+  const ct = request.headers.get("content-type") || "";
+  if (ct.includes("application/x-www-form-urlencoded") ||
+      ct.includes("multipart/form-data")) {
+    try {
+      const fd = await request.formData();
+      const body = {};
+      fd.forEach(function (v, k) { body[k] = v; });
+      body.attest = fd.has("attest");
+      return body;
+    } catch (e) { return null; }
+  }
   try { return await request.json(); } catch (e) { return null; }
 }
 // Simple per-IP daily cap. Returns true when the caller may proceed.

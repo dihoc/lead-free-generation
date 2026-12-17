@@ -127,7 +127,7 @@
 <p class="lead">Register for a 4-week cohort by faculty and language, join a faculty community, propose Academy Live topics, sign up as a community ambassador, and get an organisation referral code. The server issues a confirmation code immediately. There is no fixed event calendar yet, so no date or speaker is promised; cohorts are scheduled when a group forms and registrants are emailed.</p>
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
-<form data-academy-form="cohort">
+<form data-academy-form="cohort" method="post" action="/api/academy/cohort">
 <p><label>Nama lengkap<br><input name="name" required autocomplete="name"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
 <p><label>Fakultas<br><select name="faculty"><option value="CHD">CHD — Child Health &amp; Lead Poisoning Prevention</option><option value="EDU">EDU — Community Education &amp; Lead-Safe Schools</option><option value="BAT">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</option><option value="WST">WST — Waste Management, EPR &amp; Local Environmental Policy</option><option value="GIS">GIS — Data, GIS &amp; Environmental Exposure Monitoring</option><option value="RES">RES — Scientific Research, Writing &amp; Evidence Communication</option><option value="NPO">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</option></select></label>
@@ -138,7 +138,7 @@
 <p><button type="submit">Kirim</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
-<form data-academy-status="cohort">
+<form data-academy-status="cohort" method="get" action="/api/academy/cohort">
 <p><label>Kode aplikasi / pendaftaran Anda<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX"></label>
 <button type="submit">Periksa status</button></p>
 <p data-form-result hidden aria-live="polite"></p>
@@ -147,7 +147,7 @@
 <ul><li><a href="/id/academy/chd/">CHD — Child Health &amp; Lead Poisoning Prevention</a></li><li><a href="/id/academy/edu/">EDU — Community Education &amp; Lead-Safe Schools</a></li><li><a href="/id/academy/bat/">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</a></li><li><a href="/id/academy/wst/">WST — Waste Management, EPR &amp; Local Environmental Policy</a></li><li><a href="/id/academy/gis/">GIS — Data, GIS &amp; Environmental Exposure Monitoring</a></li><li><a href="/id/academy/res/">RES — Scientific Research, Writing &amp; Evidence Communication</a></li><li><a href="/id/academy/npo/">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</a></li></ul>
 <p>Community rules: be respectful; no child data or photos; no personal medical advice; no selling; no false claims of title. Violations mean removal, and certificates can be revoked under the Regulations.</p>
 <h2>Academy Live · Komunitas · Duta</h2>
-<form data-academy-form="events">
+<form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Saya ingin<br><select name="kind"><option value="topic">Usulkan topik Academy Live</option><option value="notify">Beri tahu saya tentang sesi Academy Live</option><option value="community">Bergabung dengan komunitas fakultas</option><option value="ambassador">Menjadi duta komunitas</option></select></label></p>
 <p><label>Nama lengkap<br><input name="name" required autocomplete="name"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
@@ -160,13 +160,13 @@
 </form>
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
-<form data-academy-form="referral">
+<form data-academy-form="referral" method="post" action="/api/academy/referral">
 <p><label>Nama organisasi<br><input name="org" required autocomplete="organization"></label>
 <label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
 <p><button type="submit">Kirim</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
-<form data-academy-status="referral">
+<form data-academy-status="referral" method="get" action="/api/academy/referral">
 <p><label>Kode rujukan<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label>
 <button type="submit">Periksa status</button></p>
 <p data-form-result hidden aria-live="polite"></p>

@@ -123,7 +123,7 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">Enter the Certificate No., or scan its QR code. Verification looks the number up in the organisation&#x27;s certificate registry and shows the registered name, faculty, level, score, issue and expiry dates and status (valid, expired, suspended or revoked). A number that is not in the registry is not valid.</p>
- <form id="lfg-verify-form">
+ <form id="lfg-verify-form" method="get" action="/api/verify">
   <p><label>Certificate code<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label></p>
   <p><button type="submit" id="lfg-verify-btn">Verify</button></p>
  </form>
