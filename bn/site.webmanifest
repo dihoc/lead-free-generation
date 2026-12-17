@@ -12,6 +12,25 @@
   "start_url": "/bn/",
   "scope": "/bn/",
   "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "share_target": {
+    "action": "/bn/search/",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "q",
+      "url": "url"
+    }
+  },
   "background_color": "#14532d",
   "theme_color": "#14532d",
   "shortcuts": [
