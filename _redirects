@@ -1,3 +1,9 @@
+/feed /feed.xml 301
+/rss /feed.xml 301
+/rss.xml /feed.xml 301
+/index.xml /feed.xml 301
+/apple-touch-icon.png /assets/apple-touch-icon.png 301
+/manifest.json /site.webmanifest 301
 /security.txt /.well-known/security.txt 301
 /.well-known/change-password /academy/dashboard/ 302
 https://leadfreegeneration.com/* https://leadfreegeneration.org/:splat 301
