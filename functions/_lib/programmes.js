@@ -13,6 +13,8 @@ export const FACULTIES = {
   NPO: { name: "Nonprofit Leadership, Ethical Fundraising & Programme Management", accent: "#5c1f2e" },
   ESG: { name: "ESG, Sustainability Reporting & Climate Governance", accent: "#14532d" },
   CAR: { name: "Carbon, Climate & Energy", accent: "#7c2d12" },
+  ENV: { name: "Environment, Pollution Control & Public Health", accent: "#0f766e" },
+  ENE: { name: "Energy, Climate Resilience & Built Environment", accent: "#b45309" },
 };
 
 // Named Foundation programmes (ESG/Carbon wave 1): own bank, own
@@ -23,9 +25,49 @@ export const NAMED_PROGRAMMES = {
   GHG12: { faculty: "CAR", name: "Greenhouse Gas Inventory: Scope 1 and 2", accent: "#7c2d12" },
   CCOI: { faculty: "CAR", name: "Carbon Credits and Offset Integrity", accent: "#7c2d12" },
   CBAMX: { faculty: "CAR", name: "CBAM Compliance for Exporters", accent: "#7c2d12" },
+  S3VC: { faculty: "CAR", name: "Scope 3 Value Chain Carbon Accounting", accent: "#7c2d12", level: "practitioner" },
+  DMAT: { faculty: "ESG", name: "Double Materiality Assessment for Sustainability Reporting", accent: "#14532d", level: "practitioner" },
+  ESGD: { faculty: "ESG", name: "ESG Data Governance and Assurance Readiness", accent: "#14532d", level: "practitioner" },
+  NZTP: { faculty: "CAR", name: "Net Zero Transition Planning", accent: "#7c2d12", level: "coordinator" },
+  CEPR: { faculty: "WST", name: "Circular Economy and Extended Producer Responsibility (EPR)", accent: "#5a3d1e", level: "practitioner" },
+  SHWM: { faculty: "WST", name: "Solid and Hazardous Waste Management", accent: "#5a3d1e", level: "practitioner" },
+  WSWC: { faculty: "ENV", name: "Water Stewardship and Wastewater Compliance", accent: "#0f766e", level: "practitioner" },
+  AQEC: { faculty: "ENV", name: "Air Quality and Industrial Emissions Control", accent: "#0f766e", level: "practitioner" },
+  EMS14: { faculty: "ENV", name: "Environmental Management Systems: ISO 14001 in Practice", accent: "#0f766e", level: "practitioner" },
+  PFAS: { faculty: "ENV", name: "Hazardous Chemicals, PFAS and Safer Substitution", accent: "#0f766e", level: "practitioner" },
+  EIAP: { faculty: "ENV", name: "Environmental Impact Assessment (EIA) in Practice", accent: "#0f766e", level: "practitioner" },
+  OHS45: { faculty: "BAT", name: "Occupational Health and Safety Management: ISO 45001 in Practice", accent: "#3a3a3a", level: "practitioner" },
+  ENM50: { faculty: "ENE", name: "Energy Efficiency and Energy Management: ISO 50001 in Practice", accent: "#b45309", level: "practitioner" },
+  RENF: { faculty: "ENE", name: "Renewable Energy Project Foundations", accent: "#b45309", level: "foundation" },
+  ADAPT: { faculty: "ENE", name: "Climate Adaptation and Resilience Planning", accent: "#b45309", level: "coordinator" },
+  GFIN: { faculty: "ESG", name: "Green Finance Foundations", accent: "#14532d", level: "foundation" },
+  TNFD: { faculty: "ENV", name: "Biodiversity and Nature-Related Disclosure Foundations (TNFD)", accent: "#0f766e", level: "foundation" },
+  PLAST: { faculty: "WST", name: "Plastics, Marine Litter and Ocean Protection", accent: "#5a3d1e", level: "foundation" },
+  SUP3: { faculty: "CAR", name: "Supplier Engagement for Scope 3 Reduction", accent: "#7c2d12", level: "coordinator" },
+  PCFL: { faculty: "CAR", name: "Product Carbon Footprint and Life Cycle Assessment (LCA)", accent: "#7c2d12", level: "practitioner" },
+  LEAP: { faculty: "GIS", name: "Biodiversity Assessment and TNFD LEAP in Practice", accent: "#0f4c4c", level: "practitioner" },
+  NBSW: { faculty: "ENV", name: "Nature-Based Solutions for Climate and Water", accent: "#0f766e", level: "coordinator" },
+  SOIL: { faculty: "ENV", name: "Soil Protection and Contaminated Land Management", accent: "#0f766e", level: "practitioner" },
+  NVAC: { faculty: "ENV", name: "Noise and Vibration Assessment and Control", accent: "#0f766e", level: "foundation" },
+  SAFS: { faculty: "ENV", name: "Sustainable Agriculture and Food Systems", accent: "#0f766e", level: "practitioner" },
+  GBEC: { faculty: "ENE", name: "Green Buildings and Embodied Carbon", accent: "#b45309", level: "practitioner" },
+  GTFD: { faculty: "ENE", name: "Green Transport and Fleet Decarbonisation", accent: "#b45309", level: "practitioner" },
+  REPC: { faculty: "ENE", name: "Renewable Energy Project Coordination", accent: "#b45309", level: "coordinator" },
+  GFBL: { faculty: "ESG", name: "Green Finance in Practice: Taxonomies, Bonds and Loans", accent: "#14532d", level: "practitioner" },
+  CRFI: { faculty: "ESG", name: "Climate Risk Scenario Analysis and Financial Impact", accent: "#14532d", level: "coordinator" },
+  SEAE: { faculty: "ENV", name: "Strategic Environmental Assessment and EIA Coordination", accent: "#0f766e", level: "coordinator" },
+  IEHS: { faculty: "ESG", name: "Integrated EHS Management Systems (ISO 14001, ISO 45001 and ISO 50001)", accent: "#14532d", level: "coordinator" },
+  WTRC: { faculty: "ENV", name: "Water Risk and Watershed Coordination", accent: "#0f766e", level: "coordinator" },
+  CHCC: { faculty: "ENV", name: "Chemical Safety and Regulatory Compliance Coordination", accent: "#0f766e", level: "coordinator" },
+  CDIS: { faculty: "WST", name: "Circular Design and Industrial Symbiosis", accent: "#5a3d1e", level: "coordinator" },
+  EMLQ: { faculty: "GIS", name: "Environmental Monitoring, Sampling and Laboratory Quality Assurance", accent: "#0f4c4c", level: "practitioner" },
 };
 export function namedCertTitle(code) {
-  return "Certificate in " + NAMED_PROGRAMMES[code].name;
+  const lv = NAMED_PROGRAMMES[code].level;
+  const pre = lv === "practitioner" ? "Practitioner Certificate in "
+    : lv === "coordinator" ? "Coordinator Certificate in "
+    : "Certificate in ";
+  return pre + NAMED_PROGRAMMES[code].name;
 }
 
 
@@ -95,7 +137,7 @@ const TRK = Object.keys(TRACKS).join("|");
 const NAMED = Object.keys(NAMED_PROGRAMMES).join("|");
 export const CERT_RE = new RegExp(
   "^LFG-(?:(?:" + FAC + ")-\\d{8}-(?:FND|PRC|COO|TRA|ADV)" +
-  "|(?:ESG|CAR)-(?:" + NAMED + ")-\\d{8}-FND" +
+  "|(?:BAT|CAR|ENE|ENV|ESG|GIS|WST)-(?:" + NAMED + ")-\\d{8}-(?:FND|PRC|COO)" +
   "|(?:" + PWY + ")-\\d{8}-PWY" +
   "|(?:" + TRK + ")-\\d{8}-TRK)-[A-Z2-9]{8}$");
 export const FOUNDATION_RE = new RegExp(
@@ -103,9 +145,9 @@ export const FOUNDATION_RE = new RegExp(
 
 // Parse a certificate code into {kind, programmeCode, levelSlug} or null.
 export function parseCode(code) {
-  const nm = /^LFG-(ESG|CAR)-([A-Z0-9]+)-\d{8}-FND-[A-Z2-9]{8}$/.exec(code || "");
-  if (nm && CERT_RE.test(code))
-    return { kind: "programme", programmeCode: nm[2], faculty: nm[1], levelSlug: "foundation" };
+  const nm = /^LFG-(BAT|CAR|ENE|ENV|ESG|GIS|WST)-([A-Z0-9]+)-\d{8}-(FND|PRC|COO)-[A-Z2-9]{8}$/.exec(code || "");
+  if (nm && CERT_RE.test(code) && NAMED_PROGRAMMES[nm[2]] && NAMED_PROGRAMMES[nm[2]].faculty === nm[1] && ({ foundation: "FND", practitioner: "PRC", coordinator: "COO" }[NAMED_PROGRAMMES[nm[2]].level || "foundation"] === nm[3]))
+    return { kind: "programme", programmeCode: nm[2], faculty: nm[1], levelSlug: NAMED_PROGRAMMES[nm[2]].level || "foundation" };
   const m = /^LFG-([A-Z]{3})-\d{8}-([A-Z]{3})-[A-Z2-9]{8}$/.exec(code || "");
   if (!m || !CERT_RE.test(code)) return null;
   const [, pc, lc] = m;

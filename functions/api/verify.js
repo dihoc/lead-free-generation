@@ -32,6 +32,9 @@ export async function onRequestGet(context) {
     expiry: r.expiry || null, status: r.status || "valid",
     revoked_date: r.revoked_date || null,
   };
+  if (r.status === "pending_portfolio")
+    return json(Object.assign({ valid: false, pending: true,
+      next_step: "portfolio_viva" }, base));
   if (r.status === "suspended")
     return json(Object.assign({ valid: false, suspended: true }, base));
   if (r.status === "revoked")

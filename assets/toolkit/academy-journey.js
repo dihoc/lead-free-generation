@@ -11,7 +11,7 @@ if(location.pathname.indexOf("/learn/exam/")>-1){
 }
 var box=document.querySelector(".lfg-journey");if(!box)return;
 var key="lfg-journey:"+location.pathname;
-var state={done:[],practice:false,official:false};
+var state={done:[],practice:false,official:false,portfolio:false};
 try{state=Object.assign(state,JSON.parse(localStorage.getItem(key)||"{}"));}catch(e){}
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
 var main=document.getElementById("main")||document.body;
@@ -25,12 +25,16 @@ var prog=box.querySelector(".lfg-journey-progress");
 var steps=box.querySelectorAll(".lfg-journey-steps li");
 var labels={start:cta.getAttribute("data-start"),cont:cta.getAttribute("data-continue"),
   practice:cta.getAttribute("data-practice"),official:cta.getAttribute("data-official"),
-  cert:cta.getAttribute("data-cert"),done:prog.getAttribute("data-done")};
+  cert:cta.getAttribute("data-cert"),done:prog.getAttribute("data-done"),
+  portfolio:cta.getAttribute("data-portfolio"),
+  portfolioStatus:cta.getAttribute("data-portfolio-status")};
 function render(){
   var n=items.length,d=state.done.filter(function(x){return x<n;}).length;
   prog.textContent=n?(d+"/"+n+" "+labels.done):"";
   var stage=0,href="#lfg-lessons",text=labels.start;
-  if(state.official){stage=3;href=box.getAttribute("data-verify");text=labels.cert;}
+  if(state.portfolio&&box.getAttribute("data-portfolio")){stage=4;href="#lfg-portfolio";text=labels.portfolioStatus;}
+  else if(state.official&&box.getAttribute("data-portfolio")){stage=3;href=box.getAttribute("data-portfolio");text=labels.portfolio;}
+  else if(state.official){stage=3;href=box.getAttribute("data-verify");text=labels.cert;}
   else if(state.practice){stage=2;href=box.getAttribute("data-official");text=labels.official;}
   else if(n&&d>=n){stage=1;href=box.getAttribute("data-practice");text=labels.practice;}
   else if(d>0){text=labels.cont;}
@@ -51,5 +55,10 @@ cta.addEventListener("click",function(){
   if(href.indexOf("mode=mock")>-1){state.practice=true;save();}
   if(href.indexOf("mode=official")>-1){state.official=true;save();}
 });
+var pform=document.querySelector('form[data-academy-form="portfolio"]');
+if(pform){var pres=pform.querySelector('[data-form-result]');
+  if(pres&&window.MutationObserver){new MutationObserver(function(){
+    if(/APP-[A-Z2-9]{8}/.test(pres.textContent||'')){state.portfolio=true;save();render();}
+  }).observe(pres,{childList:true,characterData:true,subtree:true});}}
 render();
 })();

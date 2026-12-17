@@ -7,6 +7,8 @@
 // submitted once only; explanations are not returned for the official exam.
 import { BANKS } from "../../_lib/exam-bank.js";
 import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
+import { ENV_PROG_BANKS } from "../../_lib/env-wave23-bank.js";
+const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS };
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
 import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
@@ -28,7 +30,7 @@ export async function onRequestPost(context) {
   const programme = NAMED_PROGRAMMES[sess.programme] ? sess.programme : null;
   const faculty = programme ? NAMED_PROGRAMMES[programme].faculty
     : (FACULTIES[sess.faculty] ? sess.faculty : "CHD");
-  const BANK = programme ? PROG_BANKS[programme] : BANKS[faculty];
+  const BANK = programme ? ALL_PROG_BANKS[programme] : BANKS[faculty];
   const answers = (body && body.answers) || {};
   const byId = {};
   for (const q of BANK) byId[q.id] = q;
@@ -60,7 +62,7 @@ export async function onRequestPost(context) {
   let code = null;
   for (let attempt = 0; attempt < 5 && !code; attempt++) {
     const candidate = programme
-      ? "LFG-" + faculty + "-" + programme + "-" + ymd + "-FND-" + randomCodePart(8)
+      ? "LFG-" + faculty + "-" + programme + "-" + ymd + "-" + ({ practitioner: "PRC", coordinator: "COO" }[NAMED_PROGRAMMES[programme].level] || "FND") + "-" + randomCodePart(8)
       : "LFG-" + faculty + "-" + ymd + "-FND-" + randomCodePart(8);
     if (!(await kv.get("cert:" + candidate))) code = candidate;
   }
@@ -68,7 +70,8 @@ export async function onRequestPost(context) {
   const expiry = new Date(now); expiry.setUTCFullYear(expiry.getUTCFullYear() + 3);
   const record = {
     name: sess.name, kind: programme ? "programme" : "faculty",
-    level: "Foundation", level_slug: "foundation", score,
+    level: programme && NAMED_PROGRAMMES[programme].level ? NAMED_PROGRAMMES[programme].level[0].toUpperCase() + NAMED_PROGRAMMES[programme].level.slice(1) : "Foundation",
+    level_slug: programme && NAMED_PROGRAMMES[programme].level ? NAMED_PROGRAMMES[programme].level : "foundation", score,
     faculty, programme_code: programme,
     programme: programme ? NAMED_PROGRAMMES[programme].name : FACULTIES[faculty].name,
     cert_title: programme ? namedCertTitle(programme)
@@ -76,16 +79,18 @@ export async function onRequestPost(context) {
     accent: programme ? NAMED_PROGRAMMES[programme].accent : FACULTIES[faculty].accent,
     basis: "Completing the Lead-Free Generation Academy programme " +
       (programme ? NAMED_PROGRAMMES[programme].name : FACULTIES[faculty].name) +
-      " (" + faculty + " faculty) and passing its online examination at the Foundation level",
+      " (" + faculty + " faculty) and passing its online examination",
     date: now.toISOString().slice(0, 10),
-    expiry: expiry.toISOString().slice(0, 10), status: "valid",
+    expiry: expiry.toISOString().slice(0, 10),
+    status: programme && NAMED_PROGRAMMES[programme].level && NAMED_PROGRAMMES[programme].level !== "foundation" ? "pending_portfolio" : "valid",
   };
   if (/\btest\b|test learner|notification check/i.test(record.name || "")) {
     record.test = true; record.status = "revoked";
     record.revoked_date = record.date;
   }
   await kv.put("cert:" + code, JSON.stringify(record));
-  await notifyCertificateIssued(env, kv, code, record);
+  if (record.status === "valid") await notifyCertificateIssued(env, kv, code, record);
+  if (record.status === "pending_portfolio") { result.pending = true; result.next_step = "portfolio_viva"; }
   result.certificate = Object.assign({ code }, record);
   return json(result);
 }

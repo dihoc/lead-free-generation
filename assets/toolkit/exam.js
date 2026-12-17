@@ -12,8 +12,8 @@
   var T = CFG.t, LANG = CFG.lang;
   var root = document.getElementById("lfg-exam");
   var bank = null, session = null, timer = null;
-  var FACULTY_NAMES = {"CHD": "Child Health & Lead Poisoning Prevention", "EDU": "Community Education & Lead-Safe Schools", "BAT": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "WST": "Waste Management, EPR & Local Environmental Policy", "GIS": "Data, GIS & Environmental Exposure Monitoring", "RES": "Scientific Research, Writing & Evidence Communication", "NPO": "Nonprofit Leadership, Ethical Fundraising & Programme Management", "ESGF": "ESG Foundations", "SRGI": "Sustainability Reporting with GRI and ISSB", "GHG12": "Greenhouse Gas Inventory: Scope 1 and 2", "CCOI": "Carbon Credits and Offset Integrity", "CBAMX": "CBAM Compliance for Exporters"};
-  var FACULTY_ACCENTS = {"CHD": "#16283f", "EDU": "#1e4d3a", "BAT": "#3a3a3a", "WST": "#5a3d1e", "GIS": "#0f4c4c", "RES": "#3d2b56", "NPO": "#5c1f2e", "ESGF": "#14532d", "SRGI": "#14532d", "GHG12": "#7c2d12", "CCOI": "#7c2d12", "CBAMX": "#7c2d12"};
+  var FACULTY_NAMES = {"CHD": "Child Health & Lead Poisoning Prevention", "EDU": "Community Education & Lead-Safe Schools", "BAT": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "WST": "Waste Management, EPR & Local Environmental Policy", "GIS": "Data, GIS & Environmental Exposure Monitoring", "RES": "Scientific Research, Writing & Evidence Communication", "NPO": "Nonprofit Leadership, Ethical Fundraising & Programme Management", "ESGF": "ESG Foundations", "SRGI": "Sustainability Reporting with GRI and ISSB", "GHG12": "Greenhouse Gas Inventory: Scope 1 and 2", "CCOI": "Carbon Credits and Offset Integrity", "CBAMX": "CBAM Compliance for Exporters", "S3VC": "Scope 3 Value Chain Carbon Accounting", "DMAT": "Double Materiality Assessment for Sustainability Reporting", "ESGD": "ESG Data Governance and Assurance Readiness", "NZTP": "Net Zero Transition Planning", "CEPR": "Circular Economy and Extended Producer Responsibility (EPR)", "SHWM": "Solid and Hazardous Waste Management", "WSWC": "Water Stewardship and Wastewater Compliance", "AQEC": "Air Quality and Industrial Emissions Control", "EMS14": "Environmental Management Systems: ISO 14001 in Practice", "PFAS": "Hazardous Chemicals, PFAS and Safer Substitution", "EIAP": "Environmental Impact Assessment (EIA) in Practice", "OHS45": "Occupational Health and Safety Management: ISO 45001 in Practice", "ENM50": "Energy Efficiency and Energy Management: ISO 50001 in Practice", "RENF": "Renewable Energy Project Foundations", "ADAPT": "Climate Adaptation and Resilience Planning", "GFIN": "Green Finance Foundations", "TNFD": "Biodiversity and Nature-Related Disclosure Foundations (TNFD)", "PLAST": "Plastics, Marine Litter and Ocean Protection", "SUP3": "Supplier Engagement for Scope 3 Reduction", "PCFL": "Product Carbon Footprint and Life Cycle Assessment (LCA)", "LEAP": "Biodiversity Assessment and TNFD LEAP in Practice", "NBSW": "Nature-Based Solutions for Climate and Water", "SOIL": "Soil Protection and Contaminated Land Management", "NVAC": "Noise and Vibration Assessment and Control", "SAFS": "Sustainable Agriculture and Food Systems", "GBEC": "Green Buildings and Embodied Carbon", "GTFD": "Green Transport and Fleet Decarbonisation", "REPC": "Renewable Energy Project Coordination", "GFBL": "Green Finance in Practice: Taxonomies, Bonds and Loans", "CRFI": "Climate Risk Scenario Analysis and Financial Impact", "SEAE": "Strategic Environmental Assessment and EIA Coordination", "IEHS": "Integrated EHS Management Systems (ISO 14001, ISO 45001 and ISO 50001)", "WTRC": "Water Risk and Watershed Coordination", "CHCC": "Chemical Safety and Regulatory Compliance Coordination", "CDIS": "Circular Design and Industrial Symbiosis", "EMLQ": "Environmental Monitoring, Sampling and Laboratory Quality Assurance"};
+  var FACULTY_ACCENTS = {"CHD": "#16283f", "EDU": "#1e4d3a", "BAT": "#3a3a3a", "WST": "#5a3d1e", "GIS": "#0f4c4c", "RES": "#3d2b56", "NPO": "#5c1f2e", "ESGF": "#14532d", "SRGI": "#14532d", "GHG12": "#7c2d12", "CCOI": "#7c2d12", "CBAMX": "#7c2d12", "S3VC": "#7c2d12", "DMAT": "#14532d", "ESGD": "#14532d", "NZTP": "#7c2d12", "CEPR": "#5a3d1e", "SHWM": "#5a3d1e", "WSWC": "#0f766e", "AQEC": "#0f766e", "EMS14": "#0f766e", "PFAS": "#0f766e", "EIAP": "#0f766e", "OHS45": "#3a3a3a", "ENM50": "#b45309", "RENF": "#b45309", "ADAPT": "#b45309", "GFIN": "#14532d", "TNFD": "#0f766e", "PLAST": "#5a3d1e", "SUP3": "#7c2d12", "PCFL": "#7c2d12", "LEAP": "#0f4c4c", "NBSW": "#0f766e", "SOIL": "#0f766e", "NVAC": "#0f766e", "SAFS": "#0f766e", "GBEC": "#b45309", "GTFD": "#b45309", "REPC": "#b45309", "GFBL": "#14532d", "CRFI": "#14532d", "SEAE": "#0f766e", "IEHS": "#14532d", "WTRC": "#0f766e", "CHCC": "#0f766e", "CDIS": "#5a3d1e", "EMLQ": "#0f4c4c"};
   function faculty() {
     var el = document.getElementById("lfg-exam-faculty");
     return el && FACULTY_NAMES[el.value] ? el.value : "CHD";
@@ -184,7 +184,10 @@
       }).then(function (j) {
         root.innerHTML = resultHtml(j.passed, j.score, j.correct, j.total,
           j.safetyOk, j.safetyTotal, j.weakModules, false);
-        if (j.passed && j.certificate) showCertificate(j.certificate);
+        if (j.passed && j.certificate &&
+            j.certificate.status === "pending_portfolio")
+          showPending(j.certificate);
+        else if (j.passed && j.certificate) showCertificate(j.certificate);
         root.scrollIntoView({ block: "start" });
       }).catch(function () {
         root.innerHTML = "<p role='alert'>" + esc(T.server_error) + "</p>";
@@ -211,6 +214,23 @@
     html += "</div>";
     root.innerHTML = html;
     root.scrollIntoView({ block: "start" });
+  }
+
+  function showPending(cert) {
+    var el = document.getElementById("lfg-certificate");
+    if (!el) return;
+    var vi = LANG === "vi";
+    el.innerHTML = "<div role='status'><h3>" + esc(vi
+      ? "Đậu thi — giai đoạn 2: portfolio / vấn đáp"
+      : "Exam passed — Stage 2: portfolio / viva") + "</h3><p>" + esc(vi
+      ? "Mã chứng nhận đang chờ (pending) của bạn: "
+      : "Your pending certificate number: ")
+      + "<b>" + esc(cert.code) + "</b>. " + esc(vi
+      ? "Đây chưa phải bằng có hiệu lực. Nộp portfolio/đề án kèm mã này trên trang chương trình; bằng chỉ được cấp sau khi Hội đồng duyệt và vấn đáp."
+      : "This is not yet a valid certificate. Submit your portfolio/project with this number on the programme page; the certificate is issued only after Assessment Board approval and viva.")
+      + "</p><p><a href='/academy/practitioner/#lfg-portfolio'>" + esc(vi
+      ? "Nộp portfolio / tra trạng thái" : "Submit portfolio / check status")
+      + "</a></p></div>";
   }
 
   function showCertificate(cert) {
