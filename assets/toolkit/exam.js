@@ -1,7 +1,9 @@
 /* Lead-Free Generation online examination + certificate (17/12/2026).
-   Runs entirely in the browser: no data is sent to or stored on a server.
-   Certificate codes are self-contained (format + checksum + embedded
-   details); there is no central registry server yet. */
+   Mock exam runs in the browser with a public practice bank. The official
+   examination is graded on the server: questions come from
+   /api/exam/start without answers, answers go to /api/exam/submit, and the
+   certificate number is issued by the server and kept in the registry
+   that /verify/ looks up. No child data is collected. */
 (function () {
   "use strict";
   var cfgEl = document.getElementById("lfg-exam-config");
@@ -26,22 +28,6 @@
     }
     return a;
   }
-  function hash36(s) {
-    var h = 5381;
-    for (var i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0;
-    return h.toString(36).toUpperCase();
-  }
-  function makeCode(name, level, score, date) {
-    var ymd = date.getFullYear() + ("0" + (date.getMonth() + 1)).slice(-2) + ("0" + date.getDate()).slice(-2);
-    var lvl = { foundation: "FND", educator: "EDU", coordinator: "COO" }[level] || "FND";
-    var rand = "";
-    var chars = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
-    for (var i = 0; i < 6; i++) rand += chars[Math.floor(Math.random() * chars.length)];
-    var nameHash = ("0000" + hash36(name.trim().toLowerCase())).slice(-4);
-    var payload = ["LFG", "EDU", ymd, lvl, String(score), rand, nameHash].join("-");
-    return payload + "-" + ("00" + hash36(payload + "|lead-free-generation")).slice(-2);
-  }
-  window.LFGMakeCode = makeCode;
 
   function loadBank() {
     if (bank) return Promise.resolve(bank);
@@ -51,43 +37,60 @@
     }).then(function (j) { bank = j.questions; return bank; });
   }
 
-  function pick(mode) {
-    // mock: 15 (at least 1 safety per module); official: 30 = 5/module
-    // incl. exactly 1 safety per module (6 safety total, all must pass).
+  function pickMock() {
     var out = [];
     for (var m = 1; m <= 6; m++) {
       var inMod = bank.filter(function (q) { return q.module === m; });
       var safety = shuffle(inMod.filter(function (q) { return q.safety; }));
       var rest = shuffle(inMod.filter(function (q) { return !q.safety; }));
-      if (mode === "official") out = out.concat([safety[0]]).concat(rest.slice(0, 4));
-      else out = out.concat([safety[0]]).concat(rest.slice(0, 1)).concat(shuffle(rest.slice(1)).slice(0, m <= 3 ? 1 : 0));
+      out = out.concat([safety[0]]).concat(rest.slice(0, 1))
+        .concat(shuffle(rest.slice(1)).slice(0, m <= 3 ? 1 : 0));
     }
-    return shuffle(out).slice(0, mode === "official" ? 30 : 15);
+    return shuffle(out).slice(0, 15);
   }
 
-  function start(mode) {
-    var nameEl = document.getElementById("lfg-exam-name");
-    var honourEl = document.getElementById("lfg-exam-honour");
-    var levelEl = document.getElementById("lfg-exam-level");
+  function startMock() {
     var qlangEl = document.getElementById("lfg-exam-qlang");
-    if (mode === "official") {
-      if (!nameEl.value.trim()) { nameEl.focus(); nameEl.setAttribute("aria-invalid", "true"); return; }
-      if (!honourEl.checked) { honourEl.focus(); return; }
-    }
     loadBank().then(function () {
       session = {
-        mode: mode, qs: pick(mode), idx: 0, answers: {},
-        name: nameEl.value.trim(), level: levelEl.value,
-        qlang: qlangEl.value, deadline: Date.now() + (mode === "official" ? 30 : 15) * 60000
+        mode: "mock", qs: pickMock(), idx: 0, answers: {},
+        qlang: qlangEl.value, deadline: Date.now() + 15 * 60000
       };
-      session.qs.forEach(function (q) {
-        q._order = shuffle([0, 1, 2, 3]);
-      });
+      session.qs.forEach(function (q) { q._order = shuffle([0, 1, 2, 3]); });
       renderQ();
       clearInterval(timer);
       timer = setInterval(tick, 1000); tick();
     }).catch(function () {
-      root.innerHTML = "<p role='alert'>" + esc(T.verify_invalid) + "</p>";
+      root.innerHTML = "<p role='alert'>" + esc(T.server_error) + "</p>";
+    });
+  }
+
+  function startOfficial() {
+    var nameEl = document.getElementById("lfg-exam-name");
+    var honourEl = document.getElementById("lfg-exam-honour");
+    var qlangEl = document.getElementById("lfg-exam-qlang");
+    if (!nameEl.value.trim()) { nameEl.focus(); nameEl.setAttribute("aria-invalid", "true"); return; }
+    if (!honourEl.checked) { honourEl.focus(); return; }
+    root.innerHTML = "<p role='status'>…</p>";
+    fetch("/api/exam/start", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: nameEl.value.trim(), qlang: qlangEl.value, honour: true
+      })
+    }).then(function (r) {
+      if (!r.ok) throw new Error("start");
+      return r.json();
+    }).then(function (j) {
+      session = {
+        mode: "official", token: j.token, qs: j.questions, idx: 0,
+        answers: {}, qlang: qlangEl.value, deadline: j.deadline
+      };
+      renderQ();
+      clearInterval(timer);
+      timer = setInterval(tick, 1000); tick();
+    }).catch(function () {
+      root.innerHTML = "<p role='alert'>" + esc(T.server_error) + "</p>";
     });
   }
 
@@ -101,16 +104,25 @@
   }
 
   function renderQ() {
-    var q = session.qs[session.idx], body = q[session.qlang] || q.en;
+    var q = session.qs[session.idx];
+    var text, options;
+    if (session.mode === "official") {
+      text = q.q; options = q.options;
+    } else {
+      var body = q[session.qlang] || q.en;
+      text = body.q;
+      options = q._order.map(function (oi) { return body.options[oi]; });
+    }
     var html = "<p class='lfg-exam-meta'><span>" +
       esc(fill(T.question_of, { n: session.idx + 1, total: session.qs.length })) +
       "</span> · <span id='lfg-exam-timer' role='timer'></span> · <span>" +
       esc(T.module_check) + " " + q.module + "</span></p>";
-    html += "<fieldset class='lfg-exam-q'><legend>" + esc(body.q) + "</legend>";
-    q._order.forEach(function (oi) {
-      var checked = session.answers[q.id] === oi ? " checked" : "";
-      html += "<label class='lfg-exam-opt'><input type='radio' name='lfg-q' value='" + oi + "'" + checked + "> " +
-        esc(body.options[oi]) + "</label>";
+    html += "<fieldset class='lfg-exam-q'><legend>" + esc(text) + "</legend>";
+    options.forEach(function (opt, di) {
+      var value = session.mode === "official" ? di : q._order[di];
+      var checked = session.answers[q.id] === value ? " checked" : "";
+      html += "<label class='lfg-exam-opt'><input type='radio' name='lfg-q' value='" + value + "'" + checked + "> " +
+        esc(opt) + "</label>";
     });
     html += "</fieldset><p class='lfg-exam-nav'>";
     if (session.idx > 0) html += "<button type='button' id='lfg-prev'>" + esc(T.previous) + "</button> ";
@@ -128,10 +140,42 @@
     tick();
   }
 
+  function resultHtml(passed, score, correct, total, safetyOk, safetyTotal, weakModules, isMock) {
+    var html = "<div class='lfg-exam-result' role='status'><h3>" +
+      esc(isMock ? T.mock_done : (passed ? T.passed : T.failed)) + "</h3><p>" +
+      esc(fill(T.your_score, { score: score })) + " (" + correct + "/" + total + ") · " +
+      esc(fill(T.safety_score, { n: safetyOk, total: safetyTotal })) + "</p>";
+    if (!isMock && !passed) {
+      html += "<p>" + esc(T.retake_advice) + "</p>";
+      if (weakModules && weakModules.length) html += "<p>" + esc(T.weak_modules) + ": " +
+        weakModules.map(function (m) { return esc(T.module_check) + " " + m; }).join(", ") + "</p>";
+    }
+    return html + "</div>";
+  }
+
   function finish() {
     if (!session) return;
     clearInterval(timer);
     var s = session; session = null;
+    if (s.mode === "official") {
+      root.innerHTML = "<p role='status'>…</p>";
+      fetch("/api/exam/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ token: s.token, answers: s.answers })
+      }).then(function (r) {
+        if (!r.ok) throw new Error("submit");
+        return r.json();
+      }).then(function (j) {
+        root.innerHTML = resultHtml(j.passed, j.score, j.correct, j.total,
+          j.safetyOk, j.safetyTotal, j.weakModules, false);
+        if (j.passed && j.certificate) showCertificate(j.certificate);
+        root.scrollIntoView({ block: "start" });
+      }).catch(function () {
+        root.innerHTML = "<p role='alert'>" + esc(T.server_error) + "</p>";
+      });
+      return;
+    }
     var correct = 0, safetyOk = 0, safetyTotal = 0, weak = {};
     s.qs.forEach(function (q) {
       var body = q[s.qlang] || q.en;
@@ -140,50 +184,32 @@
       if (q.safety) { safetyTotal++; if (ok) safetyOk++; }
     });
     var score = Math.round(correct / s.qs.length * 100);
-    var passed = s.mode === "official" && score >= 80 && safetyOk === safetyTotal;
-    var html = "<div class='lfg-exam-result' role='status'><h3>" +
-      esc(s.mode === "mock" ? T.mock_done : (passed ? T.passed : T.failed)) + "</h3><p>" +
-      esc(fill(T.your_score, { score: score })) + " (" + correct + "/" + s.qs.length + ") · " +
-      esc(fill(T.safety_score, { n: safetyOk, total: safetyTotal })) + "</p>";
-    if (s.mode === "official" && !passed) {
-      html += "<p>" + esc(T.retake_advice) + "</p>";
-      var mods = Object.keys(weak).sort();
-      if (mods.length) html += "<p>" + esc(T.weak_modules) + ": " + mods.map(function (m) {
-        return esc(T.module_check) + " " + m;
-      }).join(", ") + "</p>";
-    }
+    var html = resultHtml(false, score, correct, s.qs.length, safetyOk, safetyTotal, null, true);
+    html += "<div class='lfg-exam-review'>";
+    s.qs.forEach(function (q, i) {
+      var body = q[s.qlang] || q.en;
+      var ok = s.answers[q.id] === body.answer;
+      html += "<div class='lfg-exam-rev'><p><b>" + (i + 1) + ". " + esc(ok ? T.correct : T.incorrect) +
+        "</b> — " + esc(body.q) + "</p><p>" + esc(body.options[body.answer]) + "</p><p><i>" +
+        esc(T.explanation) + ":</i> " + esc(body.why) + "</p></div>";
+    });
     html += "</div>";
-    if (s.mode === "mock" || !passed) {
-      html += "<div class='lfg-exam-review'>";
-      s.qs.forEach(function (q, i) {
-        var body = q[s.qlang] || q.en;
-        var ok = s.answers[q.id] === body.answer;
-        html += "<div class='lfg-exam-rev'><p><b>" + (i + 1) + ". " + esc(ok ? T.correct : T.incorrect) +
-          "</b> — " + esc(body.q) + "</p><p>" + esc(body.options[body.answer]) + "</p><p><i>" +
-          esc(T.explanation) + ":</i> " + esc(body.why) + "</p></div>";
-      });
-      html += "</div>";
-    }
     root.innerHTML = html;
-    if (passed) showCertificate(s, score);
     root.scrollIntoView({ block: "start" });
   }
 
-  function showCertificate(s, score) {
-    var date = new Date();
-    var code = makeCode(s.name, s.level, score, date);
-    var dateStr = date.toLocaleDateString("en-GB",
-      { day: "numeric", month: "long", year: "numeric" });
-    var levelLabel = { foundation: "Foundation", educator: "Educator",
-      coordinator: "Coordinator" }[s.level];
+  function showCertificate(cert) {
+    var code = cert.code;
+    var dateStr = new Date(cert.date + "T00:00:00Z").toLocaleDateString("en-GB",
+      { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
     var verifyUrl = "https://leadfreegeneration.org/verify/?code=" + encodeURIComponent(code);
     var qrSvg = "";
     try {
       var qr = qrcode(0, "M"); qr.addData(verifyUrl); qr.make();
       qrSvg = qr.createSvgTag({ cellSize: 3, margin: 0, scalable: true });
     } catch (e) { qrSvg = ""; }
-    var cert = document.getElementById("lfg-certificate");
-    cert.innerHTML =
+    var el = document.getElementById("lfg-certificate");
+    el.innerHTML =
       "<div class='lfg-cert-sheet' lang='en'>" +
       "<div class='lfg-cert-frame'>" +
       "<p class='lfg-cert-org'>LEAD-FREE GENERATION ORGANIZATION</p>" +
@@ -192,11 +218,11 @@
       "<h2 class='lfg-cert-title'>CERTIFICATE OF ACHIEVEMENT</h2>" +
       "<p class='lfg-cert-no'>Certificate No.: <b>" + esc(code) + "</b></p>" +
       "<p class='lfg-cert-presented'>This certificate is proudly presented to</p>" +
-      "<p class='lfg-cert-name'>" + esc(s.name) + "</p>" +
+      "<p class='lfg-cert-name'>" + esc(cert.name) + "</p>" +
       "<p class='lfg-cert-body'>for successfully completing the Lead-Free Generation education programme and passing its online examination.</p>" +
       "<div class='lfg-cert-meta'>" +
-      "<div><span>LEVEL</span><b>" + esc(levelLabel) + "</b></div>" +
-      "<div><span>SCORE</span><b>" + score + " / 100</b></div>" +
+      "<div><span>LEVEL</span><b>" + esc(cert.level) + "</b></div>" +
+      "<div><span>SCORE</span><b>" + cert.score + " / 100</b></div>" +
       "<div><span>DATE OF ISSUE</span><b>" + esc(dateStr) + "</b></div></div>" +
       "<div class='lfg-cert-foot'>" +
       "<div class='lfg-cert-qr'>" + qrSvg + "<b>Certificate No.: " + esc(code) + "</b>" +
@@ -210,7 +236,7 @@
       "It is not a university degree or a professional licence. The programme is hosted by RIDES HCMC Branch, certificate A-1684.</p>" +
       "</div></div>" +
       "<p class='lfg-cert-controls'><button type='button' id='lfg-print-cert'>" + esc(T.download_cert) + "</button></p>";
-    cert.hidden = false;
+    el.hidden = false;
     document.getElementById("lfg-print-cert").addEventListener("click", function () { window.print(); });
   }
 
@@ -218,6 +244,6 @@
   if (examForm) examForm.addEventListener("submit", function (ev) { ev.preventDefault(); });
   var mockBtn = document.getElementById("lfg-start-mock");
   var offBtn = document.getElementById("lfg-start-official");
-  if (mockBtn) mockBtn.addEventListener("click", function () { start("mock"); });
-  if (offBtn) offBtn.addEventListener("click", function () { start("official"); });
+  if (mockBtn) mockBtn.addEventListener("click", startMock);
+  if (offBtn) offBtn.addEventListener("click", startOfficial);
 })();

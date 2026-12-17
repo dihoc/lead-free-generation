@@ -1,0 +1,66 @@
+// POST /api/exam/submit — grade an official sitting on the server.
+// Pass: score >= 80% AND every safety question correct. On a pass the
+// certificate is issued here and written to the registry KV; the code is
+// random and only valid because it exists in the registry. One level is
+// issued online (Foundation); Educator/Coordinator need an evidence process
+// that is not open yet, so they are not self-selected. A sitting can be
+// submitted once only; explanations are not returned for the official exam.
+import { BANK } from "../../_lib/exam-bank.js";
+import { json, randomCodePart, registry } from "../../_lib/exam-common.js";
+
+export async function onRequestPost(context) {
+  const { request, env } = context;
+  const kv = registry(env);
+  if (!kv) return json({ error: "registry_unavailable" }, 503);
+  let body;
+  try { body = await request.json(); } catch (e) { return json({ error: "bad_json" }, 400); }
+  const token = String((body && body.token) || "");
+  if (!/^[a-f0-9]{48}$/.test(token)) return json({ error: "bad_token" }, 400);
+  const raw = await kv.get("sess:" + token);
+  if (!raw) return json({ error: "session_expired" }, 410);
+  await kv.delete("sess:" + token); // one submission per sitting
+  const sess = JSON.parse(raw);
+  if (Date.now() > sess.deadline + 60000) return json({ error: "time_expired" }, 410);
+
+  const answers = (body && body.answers) || {};
+  const byId = {};
+  for (const q of BANK) byId[q.id] = q;
+  let correct = 0, safetyOk = 0, safetyTotal = 0;
+  const weak = {};
+  for (const id of sess.ids) {
+    const q = byId[id];
+    if (!q) continue;
+    const src = q[sess.qlang] || q.en;
+    const disp = answers[id];
+    const orig = Number.isInteger(disp) && sess.perms[id] ? sess.perms[id][disp] : -1;
+    const ok = orig === src.answer;
+    if (ok) correct++; else weak[q.module] = (weak[q.module] || 0) + 1;
+    if (q.safety) { safetyTotal++; if (ok) safetyOk++; }
+  }
+  const total = sess.ids.length;
+  const score = Math.round((correct / total) * 100);
+  const passed = score >= 80 && safetyOk === safetyTotal;
+  const result = {
+    passed, score, correct, total, safetyOk, safetyTotal,
+    weakModules: Object.keys(weak).map(Number).sort(),
+  };
+  if (!passed) return json(result);
+
+  const now = new Date();
+  const ymd = now.getUTCFullYear() +
+    String(now.getUTCMonth() + 1).padStart(2, "0") +
+    String(now.getUTCDate()).padStart(2, "0");
+  let code = null;
+  for (let attempt = 0; attempt < 5 && !code; attempt++) {
+    const candidate = "LFG-EDU-" + ymd + "-FND-" + randomCodePart(8);
+    if (!(await kv.get("cert:" + candidate))) code = candidate;
+  }
+  if (!code) return json({ error: "code_collision" }, 500);
+  const record = {
+    name: sess.name, level: "Foundation", score,
+    date: now.toISOString().slice(0, 10), status: "valid",
+  };
+  await kv.put("cert:" + code, JSON.stringify(record));
+  result.certificate = Object.assign({ code }, record);
+  return json(result);
+}
