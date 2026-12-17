@@ -138,9 +138,11 @@ async function changePassword(kv, request, body) {
     return err("invalid_credentials", 401);
   const pw = await newPasswordFields(body.next);
   auth.acct.salt = pw.salt; auth.acct.hash = pw.hash; auth.acct.iter = pw.iter;
-  await destroyOtherSessions(kv, auth.acct, auth.sessionHash);
+  auth.acct.pwv = (auth.acct.pwv || 0) + 1;
+  await destroyOtherSessions(kv, auth.acct, null);
+  const token = await createSession(kv, auth.key, auth.acct);
   await saveAccount(kv, auth.key, auth.acct);
-  return json({ ok: true });
+  return respond({ ok: true }, 200, sessionCookie(token));
 }
 
 async function deleteAccount(kv, request, body) {
@@ -211,6 +213,7 @@ async function reset(kv, request, body) {
   if (!acct) return err("invalid_token");
   const pw = await newPasswordFields(body.password);
   acct.salt = pw.salt; acct.hash = pw.hash; acct.iter = pw.iter;
+  acct.pwv = (acct.pwv || 0) + 1;
   await destroyOtherSessions(kv, acct, null);
   const token = await createSession(kv, rec.acct, acct);
   await saveAccount(kv, rec.acct, acct);

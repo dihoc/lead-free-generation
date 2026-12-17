@@ -169,7 +169,7 @@ export async function createSession(kv, key, acct) {
   const token = newToken();
   const hash = await sha256Hex(token);
   const exp = Date.now() + SESSION_TTL * 1000;
-  await kv.put("asess:" + hash, JSON.stringify({ acct: key, exp }),
+  await kv.put("asess:" + hash, JSON.stringify({ acct: key, exp, pwv: acct.pwv || 0 }),
     { expirationTtl: SESSION_TTL });
   if (!Array.isArray(acct.sessions)) acct.sessions = [];
   acct.sessions.push(hash);
@@ -210,6 +210,10 @@ export async function getAccountInternal(kv, request) {
     return null;
   }
   const acct = await loadAccount(kv, sess.acct);
+  if (acct && (sess.pwv || 0) !== (acct.pwv || 0)) {
+    await kv.delete("asess:" + hash);
+    return null;
+  }
   if (!acct) {
     await kv.delete("asess:" + hash);
     return null;
