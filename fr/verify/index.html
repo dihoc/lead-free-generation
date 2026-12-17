@@ -123,9 +123,9 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">Saisissez le code du certificat ou scannez son code QR. La vérification contrôle le format du code, sa somme de contrôle intégrée et les informations incorporées. Il n&#x27;y a pas encore de serveur de registre central, elle ne recherche donc pas d&#x27;enregistrement central.</p>
- <form id="lfg-verify-form" onsubmit="return false">
-  <p><label>Code du certificat<br><input id="lfg-verify-code" type="text" autocomplete="off" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
-  <p><button type="button" id="lfg-verify-btn">Vérifier</button></p>
+ <form id="lfg-verify-form">
+  <p><label>Code du certificat<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
+  <p><button type="submit" id="lfg-verify-btn">Vérifier</button></p>
  </form>
  <div id="lfg-verify-result" aria-live="polite"></div>
  <p><a href="/fr/learn/exam/">Examen en ligne et certificat</a></p>

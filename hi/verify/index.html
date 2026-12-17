@@ -123,9 +123,9 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">प्रमाणपत्र कोड दर्ज करें, या उसका QR कोड स्कैन करें। सत्यापन कोड प्रारूप तथा उसके अंतर्निहित चेकसम और एम्बेडेड विवरण की जाँच करता है। अभी कोई केंद्रीय रजिस्ट्री सर्वर नहीं है, इसलिए यह केंद्रीय रिकॉर्ड नहीं खोजता।</p>
- <form id="lfg-verify-form" onsubmit="return false">
-  <p><label>प्रमाणपत्र कोड<br><input id="lfg-verify-code" type="text" autocomplete="off" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
-  <p><button type="button" id="lfg-verify-btn">सत्यापित करें</button></p>
+ <form id="lfg-verify-form">
+  <p><label>प्रमाणपत्र कोड<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
+  <p><button type="submit" id="lfg-verify-btn">सत्यापित करें</button></p>
  </form>
  <div id="lfg-verify-result" aria-live="polite"></div>
  <p><a href="/hi/learn/exam/">ऑनलाइन परीक्षा और प्रमाणपत्र</a></p>

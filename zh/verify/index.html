@@ -123,9 +123,9 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">输入证书代码，或扫描其二维码。验证会检查代码格式、内置校验码和嵌入的详细信息。目前尚无中央登记服务器，因此不会查询中央记录。</p>
- <form id="lfg-verify-form" onsubmit="return false">
-  <p><label>证书代码<br><input id="lfg-verify-code" type="text" autocomplete="off" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
-  <p><button type="button" id="lfg-verify-btn">验证</button></p>
+ <form id="lfg-verify-form">
+  <p><label>证书代码<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
+  <p><button type="submit" id="lfg-verify-btn">验证</button></p>
  </form>
  <div id="lfg-verify-result" aria-live="polite"></div>
  <p><a href="/zh/learn/exam/">在线考试与证书</a></p>

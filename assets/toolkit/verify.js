@@ -17,7 +17,7 @@
     return h.toString(36).toUpperCase();
   }
   function check(code) {
-    code = String(code || "").trim().toUpperCase();
+    code = String(code || "").replace(/\s+/g, "").toUpperCase(); /* verify-enter: pasted codes may carry spaces/newlines */
     var m = code.match(/^LFG-EDU-(\d{8})-(FND|EDU|COO)-(\d{1,3})-([A-Z2-9]{6})-([A-Z0-9]{4})-([A-Z0-9]{2})$/);
     if (!m) return null;
     var payload = code.slice(0, code.length - 3);
@@ -48,6 +48,8 @@
   }
   var btn = document.getElementById("lfg-verify-btn");
   if (btn) btn.addEventListener("click", run);
+  var form = document.getElementById("lfg-verify-form");
+  if (form) form.addEventListener("submit", function (ev) { ev.preventDefault(); run(); });
   var params = new URLSearchParams(location.search);
   var pre = params.get("code");
   if (pre) {

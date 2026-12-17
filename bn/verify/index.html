@@ -123,9 +123,9 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">সনদের কোড লিখুন, অথবা এর QR কোড স্ক্যান করুন। যাচাই কোডের ফরম্যাট এবং এর অন্তর্নির্মিত চেকসাম ও এমবেড করা বিবরণ পরীক্ষা করে। এখনো কোনো কেন্দ্রীয় রেজিস্ট্রি সার্ভার নেই, তাই এটি কেন্দ্রীয় রেকর্ড খোঁজে না।</p>
- <form id="lfg-verify-form" onsubmit="return false">
-  <p><label>সনদের কোড<br><input id="lfg-verify-code" type="text" autocomplete="off" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
-  <p><button type="button" id="lfg-verify-btn">যাচাই করুন</button></p>
+ <form id="lfg-verify-form">
+  <p><label>সনদের কোড<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
+  <p><button type="submit" id="lfg-verify-btn">যাচাই করুন</button></p>
  </form>
  <div id="lfg-verify-result" aria-live="polite"></div>
  <p><a href="/bn/learn/exam/">অনলাইন পরীক্ষা ও সনদ</a></p>

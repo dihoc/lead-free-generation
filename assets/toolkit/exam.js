@@ -216,6 +216,8 @@
     document.getElementById("lfg-print-cert").addEventListener("click", function () { window.print(); });
   }
 
+  var examForm = document.getElementById("lfg-exam-form");
+  if (examForm) examForm.addEventListener("submit", function (ev) { ev.preventDefault(); });
   var mockBtn = document.getElementById("lfg-start-mock");
   var offBtn = document.getElementById("lfg-start-official");
   if (mockBtn) mockBtn.addEventListener("click", function () { start("mock"); });

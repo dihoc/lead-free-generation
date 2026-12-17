@@ -123,9 +123,9 @@
  <div class="reveal">
  <!-- exam-certificate-live-2026-12-17 -->
  <p class="lead">Enter the certificate code, or scan its QR code. Verification checks the code format and its built-in checksum and embedded details. There is no central registry server yet, so this does not look up a central record.</p>
- <form id="lfg-verify-form" onsubmit="return false">
-  <p><label>Certificate code<br><input id="lfg-verify-code" type="text" autocomplete="off" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
-  <p><button type="button" id="lfg-verify-btn">Verify</button></p>
+ <form id="lfg-verify-form">
+  <p><label>Certificate code<br><input id="lfg-verify-code" name="code" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" enterkeyhint="go" spellcheck="false" placeholder="LFG-EDU-20261217-EDU-92-XXXXXX-XXXX-XX"></label></p>
+  <p><button type="submit" id="lfg-verify-btn">Verify</button></p>
  </form>
  <div id="lfg-verify-result" aria-live="polite"></div>
  <p><a href="/learn/exam/">Online examination and certificate</a></p>
