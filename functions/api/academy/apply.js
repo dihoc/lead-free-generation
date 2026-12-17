@@ -1,11 +1,36 @@
 // POST /api/academy/apply — Practitioner-and-above evidence application.
 // Applications enter a queue. No higher certificate is issued until a
 // named Assessment Board is published and approved; the status says so.
-// GET /api/academy/apply?code=APP-XXXXXXXX — application status by code.
-import { json, registry, FACULTIES, LEVELS, LANGS, clean, validEmail,
+// Gates enforced here: same-faculty Foundation certificate in the
+// registry, valid and unexpired, programme matching the faculty (legacy
+// pre-Academy codes never pass), applicant name matching the certificate,
+// and the ladder — Lead needs Practitioner/Educator, Trainer/Assessor
+// needs Lead, Advanced needs Trainer/Assessor, each in the same faculty
+// and name. GET ?code=APP-XXXXXXXX — application status by code.
+import { json, registry, FACULTIES, LANGS, clean, validEmail,
   readBody, rateOk, newCode, today } from "../../_lib/academy-common.js";
+import { LEVELS, facultyCertTitle, sameName, recordUsable }
+  from "../../_lib/programmes.js";
 
-const CERT_RE = /^LFG-(CHD|EDU|BAT|WST|GIS|RES|NPO)-\d{8}-FND-[A-Z2-9]{8}$/;
+const APPLY_LEVELS = ["practitioner", "lead", "trainer", "advanced"];
+
+async function checkCert(kv, code, faculty, levelSlug, name) {
+  const want = LEVELS[levelSlug];
+  const re = new RegExp("^LFG-" + faculty + "-\\d{8}-" + want.code + "-[A-Z2-9]{8}$");
+  if (!re.test(code)) return { error: "bad_cert_faculty" };
+  const raw = await kv.get("cert:" + code);
+  if (!raw) return { error: "cert_not_in_registry" };
+  const r = JSON.parse(raw);
+  if (r.faculty !== faculty || r.programme !== FACULTIES[faculty].name)
+    return { error: "cert_wrong_programme" };
+  if ((r.level_slug || levelSlug) !== levelSlug && r.level !== want.label &&
+      !(levelSlug === "practitioner" && faculty === "EDU" && r.level === "Educator"))
+    return { error: "cert_wrong_level" };
+  if (!recordUsable(r, today()))
+    return { error: "cert_not_valid", status: r.status || "expired" };
+  if (!sameName(r.name, name)) return { error: "cert_name_mismatch" };
+  return { record: r };
+}
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -19,33 +44,40 @@ export async function onRequestPost(context) {
   const faculty = clean(body.faculty, 4).toUpperCase();
   const level = clean(body.level, 20).toLowerCase();
   const cert = clean(body.cert, 40).replace(/\s+/g, "").toUpperCase();
+  const prevCert = clean(body.prev_cert, 40).replace(/\s+/g, "").toUpperCase();
   const evidence = clean(body.evidence, 4000);
   const language = LANGS.includes(body.language) ? body.language : "en";
   if (name.length < 2) return json({ error: "bad_name" }, 400);
   if (!validEmail(email)) return json({ error: "bad_email" }, 400);
   if (!FACULTIES[faculty]) return json({ error: "bad_faculty" }, 400);
-  if (!LEVELS.includes(level)) return json({ error: "bad_level" }, 400);
-  if (!CERT_RE.test(cert) || !cert.startsWith("LFG-" + faculty + "-")) {
-    return json({ error: "bad_cert_faculty" }, 400);
-  }
+  if (!APPLY_LEVELS.includes(level)) return json({ error: "bad_level" }, 400);
   if (evidence.length < 50) return json({ error: "evidence_too_short" }, 400);
   if (body.attest !== true) return json({ error: "attest_required" }, 400);
-  const certRaw = await kv.get("cert:" + cert);
-  if (!certRaw) return json({ error: "cert_not_in_registry" }, 400);
-  const certRec = JSON.parse(certRaw);
-  if (certRec.status && certRec.status !== "valid") {
-    return json({ error: "cert_not_valid", status: certRec.status }, 400);
+  const fnd = await checkCert(kv, cert, faculty, "foundation", name);
+  if (fnd.error) return json(fnd, 400);
+  const prevLevel = LEVELS[level].prev;
+  if (prevLevel && prevLevel !== "foundation") {
+    if (!prevCert)
+      return json({ error: "prev_cert_required", prev_level: prevLevel,
+        note: "This level requires the " + facultyCertTitle(faculty, prevLevel) +
+          " first. No higher certificate is issued until the named Assessment Board is published." }, 400);
+    const prev = await checkCert(kv, prevCert, faculty, prevLevel, name);
+    if (prev.error) return json(prev, 400);
   }
-  if (!(await rateOk(kv, request, "apply", 10))) {
+  if (!(await rateOk(kv, request, "apply", 10)))
     return json({ error: "rate_limited" }, 429);
-  }
   const code = await newCode(kv, "APP-", "app:", 8);
   if (!code) return json({ error: "code_collision" }, 500);
-  const rec = { code, name, email, faculty, level, cert, evidence, language,
+  const certTitle = facultyCertTitle(faculty, level);
+  const rec = { code, name, email, faculty, level, cert,
+    prev_cert: prevCert || null, evidence, language,
+    programme: FACULTIES[faculty].name, cert_title: certTitle,
     status: "queued_board_forming", date: today() };
   await kv.put("app:" + code, JSON.stringify(rec));
   return json({ ok: true, code, status: rec.status, faculty, level,
-    note: "Application received into the queue. No higher certificate is issued until the named Assessment Board is published and approved. Keep your code to check status." });
+    programme: rec.programme, cert_title: certTitle,
+    note: "Application received into the queue for the " + certTitle +
+      ". No higher certificate is issued until the named Assessment Board is published and approved. Keep your code to check status." });
 }
 
 export async function onRequestGet(context) {
@@ -58,7 +90,9 @@ export async function onRequestGet(context) {
   if (!raw) return json({ found: false, code });
   const r = JSON.parse(raw);
   return json({ found: true, code, status: r.status, faculty: r.faculty,
-    level: r.level, date: r.date,
+    level: r.level, programme: r.programme || FACULTIES[r.faculty].name,
+    cert_title: r.cert_title || facultyCertTitle(r.faculty, r.level),
+    date: r.date,
     note: r.status === "queued_board_forming"
       ? "Queued. The Assessment Board is being formed; formal assessment opens only after its named members are published and approved."
       : undefined });

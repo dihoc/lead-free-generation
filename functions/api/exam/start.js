@@ -5,7 +5,8 @@
 // the only personal data stored is the certificate name, kept in the
 // registry only if the candidate passes (shown when the code is verified).
 import { BANKS } from "../../_lib/exam-bank.js";
-import { json, shuffle, randomToken, registry, sha256Hex, FACULTIES } from "../../_lib/exam-common.js";
+import { json, shuffle, randomToken, registry, FACULTIES } from "../../_lib/exam-common.js";
+import { attemptGate } from "../../_lib/assessment.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -19,15 +20,14 @@ export async function onRequestPost(context) {
     return json({ error: "bad_name" }, 400);
   }
   if (!body || body.honour !== true) return json({ error: "honour_required" }, 400);
-  const faculty = FACULTIES[body.faculty] ? body.faculty : "CHD";
+  if (!FACULTIES[body.faculty]) return json({ error: "bad_faculty" }, 400);
+  const faculty = body.faculty;
   const BANK = BANKS[faculty];
 
-  // Light rate limit: at most 10 official sittings per IP per day.
-  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  const rlKey = "rl:" + faculty + ":" + (await sha256Hex(ip)).slice(0, 32);
-  const rl = Number((await kv.get(rlKey)) || "0");
-  if (rl >= 10) return json({ error: "rate_limited" }, 429);
-  await kv.put(rlKey, String(rl + 1), { expirationTtl: 86400 });
+  // Regulations attempt rule: max 3 official attempts per faculty in
+  // 30 days, at least 7 days apart (per candidate name + IP).
+  const gate = await attemptGate(kv, request, "foundation:" + faculty, name);
+  if (!gate.ok) return json({ error: gate.error }, 429);
 
   const picked = [];
   for (let m = 1; m <= 6; m++) {

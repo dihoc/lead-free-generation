@@ -1,10 +1,9 @@
-// GET /api/academy/badge?code=LFG-XXX-... — digital badge data tied to
-// a real registry certificate. A badge exists only for a valid,
-// unexpired, unrevoked certificate; anything else returns its status
-// and no badge.
+// GET /api/academy/badge?code=LFG-... — digital badge data tied to a
+// real registry certificate of any programme (faculty level, pathway or
+// open-course track). A badge exists only for a valid, unexpired,
+// unrevoked certificate; anything else returns its status and no badge.
 import { json, registry, clean } from "../../_lib/academy-common.js";
-
-const CERT_RE = /^LFG-(CHD|EDU|BAT|WST|GIS|RES|NPO)-\d{8}-FND-[A-Z2-9]{8}$/;
+import { CERT_RE, parseCode, certTitleFor, accentFor } from "../../_lib/programmes.js";
 
 export async function onRequestGet(context) {
   const { request, env } = context;
@@ -20,16 +19,21 @@ export async function onRequestGet(context) {
   const expired = r.expiry && new Date().toISOString().slice(0, 10) > r.expiry;
   if (status !== "valid" || expired) {
     return json({ badge: false, code, status: expired ? "expired" : status,
+      cert_title: certTitleFor(r, code),
       expiry: r.expiry || null, revoked_date: r.revoked_date || null });
   }
+  const parsed = parseCode(code);
   const verifyUrl = "https://leadfreegeneration.org/verify/?code=" + code;
   const badgeUrl = "https://leadfreegeneration.org/academy/badge/?code=" + code;
-  return json({ badge: true, code, name: r.name, level: r.level || "Foundation",
-    faculty: r.faculty || null, programme: r.programme || null,
+  const title = certTitleFor(r, code);
+  return json({ badge: true, code, name: r.name, kind: r.kind || parsed.kind,
+    level: r.level || null, faculty: r.faculty || null,
+    pathway: r.pathway || null, track: r.track || null,
+    programme: r.programme || null, cert_title: title,
+    accent: accentFor(r, code),
     date: r.date, expiry: r.expiry || null, status: "valid",
     verify_url: verifyUrl, badge_url: badgeUrl,
-    share_text: "I earned the " + (r.level || "Foundation") +
-      " Certificate in " + (r.programme || "Lead-Free Generation Academy") +
+    share_text: "I earned the " + title +
       " from Lead-Free Generation Academy (free, verifiable): " + badgeUrl,
     linkedin_share: "https://www.linkedin.com/sharing/share-offsite/?url=" +
       encodeURIComponent(badgeUrl) });

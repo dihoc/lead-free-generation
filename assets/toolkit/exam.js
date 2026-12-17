@@ -47,15 +47,21 @@
   }
 
   function pickMock() {
-    var out = [];
+    // 15 questions: 1 safety + 1 other per module (12), plus 3 more.
+    // A module with no safety question in the practice bank contributes
+    // two ordinary questions instead of an undefined entry.
+    var out = [], used = {};
     for (var m = 1; m <= 6; m++) {
       var inMod = bank.filter(function (q) { return q.module === m; });
       var safety = shuffle(inMod.filter(function (q) { return q.safety; }));
       var rest = shuffle(inMod.filter(function (q) { return !q.safety; }));
-      out = out.concat([safety[0]]).concat(rest.slice(0, 1))
-        .concat(shuffle(rest.slice(1)).slice(0, m <= 3 ? 1 : 0));
+      var take = [];
+      if (safety.length) take.push(safety[0]);
+      take = take.concat(rest.slice(0, 2 - take.length));
+      take.forEach(function (q) { used[q.id] = true; out.push(q); });
     }
-    return shuffle(out).slice(0, 15);
+    var extra = shuffle(bank.filter(function (q) { return !used[q.id]; }));
+    return shuffle(out.concat(extra.slice(0, 15 - out.length))).slice(0, 15);
   }
 
   function startMock() {
@@ -207,58 +213,26 @@
     root.scrollIntoView({ block: "start" });
   }
 
-  var CREST_SVG = "<svg viewBox='0 0 200 240' aria-hidden='true'><path d='M100 8 L182 34 V118 C182 176 146 212 100 232 C54 212 18 176 18 118 V34 Z' fill='#16283f' stroke='#b08a3e' stroke-width='6'/><path d='M100 22 L168 44 V118 C168 168 138 200 100 218 C62 200 32 168 32 118 V44 Z' fill='none' stroke='#c39a3b' stroke-width='2.5'/><path d='M100 44 C100 44 62 94 62 122 a38 38 0 0 0 76 0 C138 94 100 44 100 44 Z' fill='#fdf8ea'/><text x='100' y='140' text-anchor='middle' font-family='Georgia,serif' font-size='37' font-weight='700' fill='#16283f'>Pb</text><line x1='68' y1='152' x2='134' y2='96' stroke='#b08a3e' stroke-width='8' stroke-linecap='round'/><path d='M48 178 C70 167 88 167 100 178 C112 167 130 167 152 178 V198 C130 187 112 187 100 198 C88 187 70 187 48 198 Z' fill='#c39a3b'/><line x1='100' y1='178' x2='100' y2='198' stroke='#16283f' stroke-width='3'/></svg>";
-
   function showCertificate(cert) {
-    var code = cert.code;
-    var dateStr = new Date(cert.date + "T00:00:00Z").toLocaleDateString("en-GB",
-      { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-    var verifyUrl = "https://leadfreegeneration.org/verify/?code=" + encodeURIComponent(code);
-    var qrSvg = "";
-    try {
-      var qr = qrcode(0, "M"); qr.addData(verifyUrl); qr.make();
-      qrSvg = qr.createSvgTag({ cellSize: 3, margin: 0, scalable: true });
-    } catch (e) { qrSvg = ""; }
     var el = document.getElementById("lfg-certificate");
-    el.innerHTML =
-      "<div class='lfg-cert-sheet' lang='en'>" +
-      "<div class='lfg-cert-head'><div class='lfg-cert-crest'>" + CREST_SVG + "</div>" +
-      "<div class='lfg-cert-divider'></div>" +
-      "<div class='lfg-cert-wordmark'><div>Lead-Free</div><div>Generation</div>" +
-      "<div class='lfg-cert-wm-org'>Organization</div></div></div>" +
-      "<p class='lfg-cert-slogan'>Keeping Lead Out of Children’s Blood</p>" +
-      "<h2 class='lfg-cert-title'>Certificate of Achievement</h2>" +
-      "<p class='lfg-cert-presented'>Presented to</p>" +
-      "<p class='lfg-cert-name'>" + esc(cert.name) + "</p>" +
-      "<p class='lfg-cert-body'>In recognition of successfully completing<br>" +
-      "the Lead-Free Generation Academy programme<br>" +
-      esc(cert.programme || "Child Health & Lead Poisoning Prevention") +
-      "<br>and passing its online examination<br>" +
-      "at the <b>" + esc(cert.level) + "</b> level</p>" +
-      "<p class='lfg-cert-meta'>Score&nbsp; " + cert.score + " / 100<br>" + esc(dateStr) + "</p>" +
-      "<p class='lfg-cert-no'><b>Certificate No.:</b> " + esc(code) + "</p>" +
-      "<div class='lfg-cert-foot'>" +
-      "<div class='lfg-cert-sign'><img src='/assets/toolkit/certificate-signature.png' alt=''>" +
-      "<div class='lfg-cert-sigline'></div><b>Prof Duong Van Sinh</b>" +
-      "<span>Founder, Lead-Free Generation organization</span></div>" +
-      "<div class='lfg-cert-qr'>" + qrSvg +
-      "<small>Verify at<br>leadfreegeneration.org/verify</small></div>" +
-      "<img class='lfg-cert-seal' src='/assets/toolkit/certificate-seal.png' alt=''>" +
-      "</div>" +
-      "<p class='lfg-cert-small'>This certificate records completion of the Lead-Free Generation education programme and its online examination. " +
-      "It is not a university degree or a professional licence. The programme is hosted by RIDES HCMC Branch, certificate A-1684.</p>" +
-      "</div>" +
-      "<p class='lfg-cert-controls'><button type='button' id='lfg-print-cert'>" + esc(T.download_cert) + "</button></p>";
-    el.hidden = false;
-    document.getElementById("lfg-print-cert").addEventListener("click", function () { window.print(); });
+    if (window.LFGRenderCertificate) {
+      window.LFGRenderCertificate(el, cert, T.download_cert);
+    }
   }
 
   var examForm = document.getElementById("lfg-exam-form");
   if (examForm) examForm.addEventListener("submit", function (ev) { ev.preventDefault(); });
   var facParam = new URLSearchParams(location.search).get("faculty");
   var facEl = document.getElementById("lfg-exam-faculty");
-  if (facEl && facParam && FACULTY_NAMES[facParam.toUpperCase()])
-    facEl.value = facParam.toUpperCase();
+  if (facEl && facParam) {
+    if (FACULTY_NAMES[facParam.toUpperCase()]) {
+      facEl.value = facParam.toUpperCase();
+    } else if (root) {
+      root.innerHTML = "<p role='alert'>" + esc(LANG === "vi"
+        ? "Mã khoa trong liên kết không hợp lệ; hãy chọn khoa trước khi thi."
+        : "The faculty code in this link is not valid; please choose your faculty before sitting.") + "</p>";
+    }
+  }
   var mockBtn = document.getElementById("lfg-start-mock");
   var offBtn = document.getElementById("lfg-start-official");
   if (mockBtn) mockBtn.addEventListener("click", startMock);

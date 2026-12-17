@@ -45,3 +45,26 @@
   .lfg-cert-foot{margin-top:auto}
   @page{size:A4 portrait;margin:8mm}
 }
+/* Per-programme certificate face (17/12/2026): accent per faculty/pathway/track */
+.lfg-cert-eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.82rem;color:#8a6a2a;margin:2rem 0 0}
+.lfg-cert-programme-title{font-size:1.9rem;line-height:1.3;letter-spacing:.04em;text-transform:none;margin-top:.7rem}
+.lfg-cert-kindline{font-variant:small-caps;letter-spacing:.14em;font-size:1.02rem;color:#8a6a2a;margin:.8rem 0 0}
+.lfg-cert-accent-CHD .lfg-cert-divider,.lfg-cert-accent-LFF .lfg-cert-divider,.lfg-cert-accent-PAR .lfg-cert-divider{background:#16283f}
+.lfg-cert-accent-CHD .lfg-cert-wordmark,.lfg-cert-accent-CHD .lfg-cert-no,.lfg-cert-accent-LFF .lfg-cert-wordmark,.lfg-cert-accent-LFF .lfg-cert-no,.lfg-cert-accent-PAR .lfg-cert-wordmark,.lfg-cert-accent-PAR .lfg-cert-no{color:#16283f}
+.lfg-cert-accent-EDU .lfg-cert-divider,.lfg-cert-accent-LSS .lfg-cert-divider,.lfg-cert-accent-TEA .lfg-cert-divider{background:#1e4d3a}
+.lfg-cert-accent-EDU .lfg-cert-wordmark,.lfg-cert-accent-EDU .lfg-cert-no,.lfg-cert-accent-LSS .lfg-cert-wordmark,.lfg-cert-accent-LSS .lfg-cert-no,.lfg-cert-accent-TEA .lfg-cert-wordmark,.lfg-cert-accent-TEA .lfg-cert-no{color:#1e4d3a}
+.lfg-cert-accent-BAT .lfg-cert-divider,.lfg-cert-accent-SRE .lfg-cert-divider{background:#3a3a3a}
+.lfg-cert-accent-BAT .lfg-cert-wordmark,.lfg-cert-accent-BAT .lfg-cert-no,.lfg-cert-accent-SRE .lfg-cert-wordmark,.lfg-cert-accent-SRE .lfg-cert-no{color:#3a3a3a}
+.lfg-cert-accent-WST .lfg-cert-divider,.lfg-cert-accent-PVO .lfg-cert-divider{background:#5a3d1e}
+.lfg-cert-accent-WST .lfg-cert-wordmark,.lfg-cert-accent-WST .lfg-cert-no,.lfg-cert-accent-PVO .lfg-cert-wordmark,.lfg-cert-accent-PVO .lfg-cert-no{color:#5a3d1e}
+.lfg-cert-accent-GIS .lfg-cert-divider{background:#0f4c4c}
+.lfg-cert-accent-GIS .lfg-cert-wordmark,.lfg-cert-accent-GIS .lfg-cert-no{color:#0f4c4c}
+.lfg-cert-accent-RES .lfg-cert-divider,.lfg-cert-accent-YRS .lfg-cert-divider,.lfg-cert-accent-JOU .lfg-cert-divider{background:#3d2b56}
+.lfg-cert-accent-RES .lfg-cert-wordmark,.lfg-cert-accent-RES .lfg-cert-no,.lfg-cert-accent-YRS .lfg-cert-wordmark,.lfg-cert-accent-YRS .lfg-cert-no,.lfg-cert-accent-JOU .lfg-cert-wordmark,.lfg-cert-accent-JOU .lfg-cert-no{color:#3d2b56}
+.lfg-cert-accent-NPO .lfg-cert-divider,.lfg-cert-accent-CAM .lfg-cert-divider{background:#5c1f2e}
+.lfg-cert-accent-NPO .lfg-cert-wordmark,.lfg-cert-accent-NPO .lfg-cert-no,.lfg-cert-accent-CAM .lfg-cert-wordmark,.lfg-cert-accent-CAM .lfg-cert-no{color:#5c1f2e}
+@media print{
+  body.lfg-printing-cert *{visibility:hidden}
+  body.lfg-printing-cert .lfg-cert-print-area,body.lfg-printing-cert .lfg-cert-print-area *{visibility:visible}
+  body.lfg-printing-cert .lfg-cert-print-area{position:absolute;inset:0}
+}

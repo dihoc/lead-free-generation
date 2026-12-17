@@ -24,11 +24,11 @@
         var box = document.createElement("div");
         box.className = "academy-badge";
         var h = document.createElement("h2");
-        h.textContent = j.level + " " + t("cert", "Certificate") + " — " + (j.faculty || "");
+        h.textContent = j.cert_title || (j.level + " " + t("cert", "Certificate") + " — " + (j.faculty || ""));
         var who = document.createElement("p");
         who.textContent = j.name;
         var prog = document.createElement("p");
-        prog.textContent = j.programme || "";
+        prog.textContent = ((j.faculty || j.pathway || j.track || "") + " — " + (j.programme || "")).replace(/^ — /, "");
         var meta = document.createElement("p");
         meta.textContent = j.code + " · " + j.date +
           (j.expiry ? " · " + t("valid-until", "valid until") + " " + j.expiry : "") +

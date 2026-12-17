@@ -16,16 +16,19 @@
   function record(j, heading) {
     var status = j.revoked ? "REVOKED" : j.expired ? "EXPIRED" :
       (j.status === "suspended" ? "SUSPENDED" : j.valid ? "VALID" : String(j.status || "").toUpperCase());
-    return "<div role='status'><p><b>" + esc(heading) + "</b></p><ul>" +
+    var pcode = j.faculty || j.pathway || j.track || "";
+    return "<div role='status'><p><b>" + esc(heading) + "</b></p>" +
+      (j.cert_title ? "<p><b>" + esc(j.cert_title) + "</b></p>" : "") + "<ul>" +
       "<li>Status: <b>" + esc(status) + "</b></li>" +
       "<li>" + esc(T.cert_code) + ": <b>" + esc(j.code) + "</b></li>" +
       "<li>" + esc(T.recipient) + ": <b>" + esc(j.name) + "</b></li>" +
-      (j.programme ? "<li>" + esc(j.faculty || "") + " — " + esc(j.programme) + "</li>" : "") +
-      "<li>" + esc(T.level) + ": " + esc(j.level) + "</li>" +
+      (j.programme ? "<li>" + esc(pcode) + " — " + esc(j.programme) + "</li>" : "") +
+      (j.level ? "<li>" + esc(T.level) + ": " + esc(j.level) + "</li>" : "") +
       "<li>" + esc(T.issue_date) + ": " + esc(j.date) + "</li>" +
-      (j.expiry ? "<li>Valid until: " + esc(j.expiry) + "</li>" : "") +
+      "<li>Valid until: " + esc(j.expiry || "no expiry — completion record") + "</li>" +
       (j.revoked && j.revoked_date ? "<li>Revoked: " + esc(j.revoked_date) + "</li>" : "") +
-      "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li></ul></div>";
+      (j.score != null ? "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li>" : "") +
+      "</ul></div>";
   }
   function run() {
     var input = document.getElementById("lfg-verify-code");

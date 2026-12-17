@@ -27,7 +27,7 @@
         .then(function (pair) {
           var j = pair[1];
           if (pair[0] === 200 && j.ok) {
-            show(out, (j.code ? j.code + " — " : "") + (j.note || "OK"), true);
+            show(out, (j.code ? j.code + " — " : "") + (j.cert_title ? j.cert_title + ". " : "") + (j.note || "OK"), true);
             form.reset();
           } else {
             show(out, "Error: " + (j.error || pair[0]) +
@@ -49,6 +49,7 @@
         .then(function (j) {
           if (j.found) {
             show(out, j.code + " — " + j.status +
+              (j.cert_title ? " · " + j.cert_title : "") +
               (j.faculty ? " · " + j.faculty : "") +
               (j.level ? " · " + j.level : "") +
               (j.language ? " · " + j.language : "") +

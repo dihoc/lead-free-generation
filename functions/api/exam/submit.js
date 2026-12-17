@@ -7,6 +7,7 @@
 // submitted once only; explanations are not returned for the official exam.
 import { BANKS } from "../../_lib/exam-bank.js";
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
+import { facultyCertTitle } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
 
 export async function onRequestPost(context) {
@@ -61,8 +62,14 @@ export async function onRequestPost(context) {
   if (!code) return json({ error: "code_collision" }, 500);
   const expiry = new Date(now); expiry.setUTCFullYear(expiry.getUTCFullYear() + 3);
   const record = {
-    name: sess.name, level: "Foundation", score,
+    name: sess.name, kind: "faculty", level: "Foundation",
+    level_slug: "foundation", score,
     faculty, programme: FACULTIES[faculty].name,
+    cert_title: facultyCertTitle(faculty, "foundation"),
+    accent: FACULTIES[faculty].accent,
+    basis: "Completing the Lead-Free Generation Academy programme " +
+      FACULTIES[faculty].name + " (" + faculty +
+      " faculty) and passing its online examination at the Foundation level",
     date: now.toISOString().slice(0, 10),
     expiry: expiry.toISOString().slice(0, 10), status: "valid",
   };

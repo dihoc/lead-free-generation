@@ -1,8 +1,12 @@
-// GET /api/verify?code=LFG-CHD-... — look the code up in the registry.
-// A code is valid only if the server issued it and it is in the registry;
-// codes invented in a browser are rejected. Revoked and expired records
-// report their status. Legacy LFG-EDU codes (pre-Academy CHD) still verify.
+// GET /api/verify?code=LFG-... — look the code up in the registry.
+// Every programme's own certificate verifies here: faculty levels
+// (FND/PRC/COO/TRA/ADV), pathway completion (PWY) and open-course track
+// completion (TRK). A code is valid only if the server issued it and it
+// is in the registry; invented codes are rejected. Revoked, suspended
+// and expired records report their status. Legacy pre-Academy records
+// verify as legacy, never as a faculty award.
 import { json, registry } from "../_lib/exam-common.js";
+import { CERT_RE, parseCode, certTitleFor, accentFor } from "../_lib/programmes.js";
 
 export async function onRequestGet(context) {
   const { request, env } = context;
@@ -10,25 +14,27 @@ export async function onRequestGet(context) {
   if (!kv) return json({ error: "registry_unavailable" }, 503);
   const code = String(new URL(request.url).searchParams.get("code") || "")
     .replace(/\s+/g, "").toUpperCase();
-  if (!/^LFG-(CHD|EDU|BAT|WST|GIS|RES|NPO)-\d{8}-FND-[A-Z2-9]{8}$/.test(code)) {
-    return json({ valid: false, code });
-  }
+  if (!CERT_RE.test(code)) return json({ valid: false, code });
   const raw = await kv.get("cert:" + code);
   if (!raw) return json({ valid: false, code });
   const r = JSON.parse(raw);
-  const base = { code, name: r.name, level: r.level, score: r.score,
+  const parsed = parseCode(code);
+  const base = {
+    code, name: r.name, kind: r.kind || parsed.kind,
+    level: r.level || null, score: r.score != null ? r.score : null,
     date: r.date, faculty: r.faculty || null,
-    programme: r.programme || null, expiry: r.expiry || null,
-    status: r.status || "valid",
-    revoked_date: r.revoked_date || null };
-  if (r.status === "suspended") {
+    pathway: r.pathway || null, track: r.track || null,
+    programme: r.programme || null,
+    cert_title: certTitleFor(r, code), accent: accentFor(r, code),
+    constituents: r.constituents || null,
+    expiry: r.expiry || null, status: r.status || "valid",
+    revoked_date: r.revoked_date || null,
+  };
+  if (r.status === "suspended")
     return json(Object.assign({ valid: false, suspended: true }, base));
-  }
-  if (r.status === "revoked") {
+  if (r.status === "revoked")
     return json(Object.assign({ valid: false, revoked: true }, base));
-  }
-  if (r.expiry && new Date().toISOString().slice(0, 10) > r.expiry) {
+  if (r.expiry && new Date().toISOString().slice(0, 10) > r.expiry)
     return json(Object.assign({ valid: false, expired: true }, base));
-  }
   return json(Object.assign({ valid: true }, base));
 }
