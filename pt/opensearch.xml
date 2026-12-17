@@ -3,7 +3,7 @@
   <ShortName>Lead-Free</ShortName>
   <Description>Pesquisar no site — Lead-Free Generation Organization — Manter o chumbo fora do sangue das crianças</Description>
   <Url type="text/html" template="https://leadfreegeneration.org/pt/search/?q={searchTerms}"/>
-  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>pt-BR</Language>
 </OpenSearchDescription>

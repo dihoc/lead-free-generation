@@ -24,7 +24,7 @@
   }
   function crest(accent) {
     /* logo-shield-2026-12-17: site shield logo */
-    return "<img src='/assets/logo.svg' alt='' aria-hidden='true'>";
+    return "<img src='/assets/logo.svg?v=shield-green-20261217' alt='' aria-hidden='true'>";
   }
   function programmeCode(cert) {
     return cert.faculty || cert.pathway || cert.track || "";

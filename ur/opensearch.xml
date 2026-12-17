@@ -3,7 +3,7 @@
   <ShortName>Lead-Free</ShortName>
   <Description>سائٹ تلاش کریں — Lead-Free Generation Organization — بچوں کے خون سے سیسہ دور رکھنا</Description>
   <Url type="text/html" template="https://leadfreegeneration.org/ur/search/?q={searchTerms}"/>
-  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>ur</Language>
 </OpenSearchDescription>

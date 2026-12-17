@@ -3,7 +3,7 @@
   <ShortName>Lead-Free</ShortName>
   <Description>搜索本站 — Lead-Free Generation Organization — 让铅远离儿童的血液</Description>
   <Url type="text/html" template="https://leadfreegeneration.org/zh/search/?q={searchTerms}"/>
-  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>zh-CN</Language>
 </OpenSearchDescription>

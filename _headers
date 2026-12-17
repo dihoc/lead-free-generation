@@ -25,27 +25,27 @@
 
 /assets/logo.svg
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/favicon.svg
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/mask-icon.svg
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/favicon-32.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/apple-touch-icon.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/og-image.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/break-free-from-plastic-logo.png
   ! Cache-Control
@@ -53,19 +53,19 @@
 
 /assets/icon-192.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/icon-512.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/logo.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/logo-2048.png
   ! Cache-Control
-  Cache-Control: public, max-age=14400, must-revalidate
+  Cache-Control: public, max-age=0, must-revalidate
 
 /assets/founder-*
   ! Cache-Control

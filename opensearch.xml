@@ -3,7 +3,7 @@
   <ShortName>Lead-Free</ShortName>
   <Description>Search Lead-Free Generation Organization — Keeping Lead Out of Children's Blood</Description>
   <Url type="text/html" template="https://leadfreegeneration.org/search/?q={searchTerms}"/>
-  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png</Image>
+  <Image width="32" height="32" type="image/png">https://leadfreegeneration.org/assets/favicon-32.png?v=shield-green-20261217</Image>
   <InputEncoding>UTF-8</InputEncoding>
   <Language>en</Language>
 </OpenSearchDescription>
