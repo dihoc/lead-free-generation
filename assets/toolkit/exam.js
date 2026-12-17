@@ -198,6 +198,8 @@
     root.scrollIntoView({ block: "start" });
   }
 
+  var CREST_SVG = "<svg viewBox='0 0 200 240' aria-hidden='true'><path d='M100 8 L182 34 V118 C182 176 146 212 100 232 C54 212 18 176 18 118 V34 Z' fill='#16283f' stroke='#b08a3e' stroke-width='6'/><path d='M100 22 L168 44 V118 C168 168 138 200 100 218 C62 200 32 168 32 118 V44 Z' fill='none' stroke='#c39a3b' stroke-width='2.5'/><path d='M100 44 C100 44 62 94 62 122 a38 38 0 0 0 76 0 C138 94 100 44 100 44 Z' fill='#fdf8ea'/><text x='100' y='140' text-anchor='middle' font-family='Georgia,serif' font-size='37' font-weight='700' fill='#16283f'>Pb</text><line x1='68' y1='152' x2='134' y2='96' stroke='#b08a3e' stroke-width='8' stroke-linecap='round'/><path d='M48 178 C70 167 88 167 100 178 C112 167 130 167 152 178 V198 C130 187 112 187 100 198 C88 187 70 187 48 198 Z' fill='#c39a3b'/><line x1='100' y1='178' x2='100' y2='198' stroke='#16283f' stroke-width='3'/></svg>";
+
   function showCertificate(cert) {
     var code = cert.code;
     var dateStr = new Date(cert.date + "T00:00:00Z").toLocaleDateString("en-GB",
@@ -211,30 +213,30 @@
     var el = document.getElementById("lfg-certificate");
     el.innerHTML =
       "<div class='lfg-cert-sheet' lang='en'>" +
-      "<div class='lfg-cert-frame'>" +
-      "<p class='lfg-cert-org'>LEAD-FREE GENERATION ORGANIZATION</p>" +
+      "<div class='lfg-cert-head'><div class='lfg-cert-crest'>" + CREST_SVG + "</div>" +
+      "<div class='lfg-cert-divider'></div>" +
+      "<div class='lfg-cert-wordmark'><div>Lead-Free</div><div>Generation</div>" +
+      "<div class='lfg-cert-wm-org'>Organization</div></div></div>" +
       "<p class='lfg-cert-slogan'>Keeping Lead Out of Children’s Blood</p>" +
-      "<div class='lfg-cert-rule'><span></span><i></i><span></span></div>" +
-      "<h2 class='lfg-cert-title'>CERTIFICATE OF ACHIEVEMENT</h2>" +
-      "<p class='lfg-cert-no'>Certificate No.: <b>" + esc(code) + "</b></p>" +
-      "<p class='lfg-cert-presented'>This certificate is proudly presented to</p>" +
+      "<h2 class='lfg-cert-title'>Certificate of Achievement</h2>" +
+      "<p class='lfg-cert-presented'>Presented to</p>" +
       "<p class='lfg-cert-name'>" + esc(cert.name) + "</p>" +
-      "<p class='lfg-cert-body'>for successfully completing the Lead-Free Generation education programme and passing its online examination.</p>" +
-      "<div class='lfg-cert-meta'>" +
-      "<div><span>LEVEL</span><b>" + esc(cert.level) + "</b></div>" +
-      "<div><span>SCORE</span><b>" + cert.score + " / 100</b></div>" +
-      "<div><span>DATE OF ISSUE</span><b>" + esc(dateStr) + "</b></div></div>" +
+      "<p class='lfg-cert-body'>In recognition of successfully completing<br>" +
+      "the Lead-Free Generation education programme<br>and passing its online examination<br>" +
+      "at the <b>" + esc(cert.level) + "</b> level</p>" +
+      "<p class='lfg-cert-meta'>Score&nbsp; " + cert.score + " / 100<br>" + esc(dateStr) + "</p>" +
+      "<p class='lfg-cert-no'><b>Certificate No.:</b> " + esc(code) + "</p>" +
       "<div class='lfg-cert-foot'>" +
-      "<div class='lfg-cert-qr'>" + qrSvg + "<b>Certificate No.: " + esc(code) + "</b>" +
-      "<small>Verify at leadfreegeneration.org/verify</small></div>" +
-      "<div class='lfg-cert-seal' aria-hidden='true'><div class='lfg-seal-ring'><span>LEAD-FREE GENERATION</span>" +
-      "<strong>Pb</strong><span>EDUCATION · EST. 2026</span></div><div class='lfg-seal-ribbons'><i></i><i></i></div></div>" +
       "<div class='lfg-cert-sign'><img src='/assets/toolkit/certificate-signature.png' alt=''>" +
-      "<b>Prof Duong Van Sinh</b><span>Founder, Lead-Free Generation organization</span></div>" +
+      "<div class='lfg-cert-sigline'></div><b>Prof Duong Van Sinh</b>" +
+      "<span>Founder, Lead-Free Generation organization</span></div>" +
+      "<div class='lfg-cert-qr'>" + qrSvg +
+      "<small>Verify at<br>leadfreegeneration.org/verify</small></div>" +
+      "<img class='lfg-cert-seal' src='/assets/toolkit/certificate-seal.png' alt=''>" +
       "</div>" +
       "<p class='lfg-cert-small'>This certificate records completion of the Lead-Free Generation education programme and its online examination. " +
       "It is not a university degree or a professional licence. The programme is hosted by RIDES HCMC Branch, certificate A-1684.</p>" +
-      "</div></div>" +
+      "</div>" +
       "<p class='lfg-cert-controls'><button type='button' id='lfg-print-cert'>" + esc(T.download_cert) + "</button></p>";
     el.hidden = false;
     document.getElementById("lfg-print-cert").addEventListener("click", function () { window.print(); });
