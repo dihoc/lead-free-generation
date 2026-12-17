@@ -17,7 +17,8 @@
 .lfg-cert-rule span{height:1px;background:#b08a3c;flex:1}
 .lfg-cert-rule i{width:9px;height:9px;background:#16283f;transform:rotate(45deg)}
 .lfg-cert-title{font-size:2rem;letter-spacing:.06em;margin:.4rem 0 0}
-.lfg-cert-title-vi{letter-spacing:.42em;color:#8a6d2f;font-size:1rem;margin:.5rem 0 0}
+.lfg-cert-no{letter-spacing:.08em;color:#16283f;font-size:1.15rem;margin:.7rem 0 0;font-family:'Courier New',monospace}
+.lfg-cert-no b{color:#8a6d2f}
 .lfg-cert-presented{font-style:italic;color:#3d4c5c;margin:1.4rem 0 0}
 .lfg-cert-name{font-size:2.1rem;font-style:italic;font-weight:700;margin:.5rem auto 0;border-bottom:1px solid #b08a3c;display:inline-block;padding:0 2.5rem .35rem}
 .lfg-cert-body{color:#2c3a48;line-height:1.55;margin:1.2rem auto 0;max-width:640px}
@@ -26,7 +27,7 @@
 .lfg-cert-meta b{font-size:1.05rem}
 .lfg-cert-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-top:1.8rem;text-align:left}
 .lfg-cert-qr svg{width:84px;height:84px;display:block}
-.lfg-cert-qr b{display:block;font-size:.8rem;margin-top:.35rem;word-break:break-all}
+.lfg-cert-qr b{display:block;font-size:.95rem;margin-top:.4rem;word-break:break-all;color:#16283f}
 .lfg-cert-qr small{color:#5a6270;line-height:1.35}
 .lfg-cert-seal{text-align:center}
 .lfg-seal-ring{width:104px;height:104px;border:2px solid #16283f;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:#16283f;color:#f3e5c3;margin:0 auto}

@@ -28,7 +28,7 @@
     var y = m[1].slice(0, 4), mo = m[1].slice(4, 6), d = m[1].slice(6, 8);
     var dt = new Date(Date.UTC(+y, +mo - 1, +d));
     if (dt.getUTCFullYear() !== +y || dt.getUTCMonth() !== +mo - 1 || dt.getUTCDate() !== +d) return null;
-    var levels = { FND: "Foundation · Cơ bản", EDU: "Educator · Giáo viên", COO: "Coordinator · Điều phối viên" };
+    var levels = { FND: "Foundation", EDU: "Educator", COO: "Coordinator" };
     return { code: code, date: y + "-" + mo + "-" + d, level: levels[m[2]], score: score };
   }
   window.LFGCheckCode = check;

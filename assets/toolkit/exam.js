@@ -172,10 +172,10 @@
   function showCertificate(s, score) {
     var date = new Date();
     var code = makeCode(s.name, s.level, score, date);
-    var dateStr = date.toLocaleDateString(LANG === "vi" ? "vi-VN" : "en-GB",
+    var dateStr = date.toLocaleDateString("en-GB",
       { day: "numeric", month: "long", year: "numeric" });
-    var levelLabel = { foundation: "Foundation · Cơ bản", educator: "Educator · Giáo viên",
-      coordinator: "Coordinator · Điều phối viên" }[s.level];
+    var levelLabel = { foundation: "Foundation", educator: "Educator",
+      coordinator: "Coordinator" }[s.level];
     var verifyUrl = "https://leadfreegeneration.org/verify/?code=" + encodeURIComponent(code);
     var qrSvg = "";
     try {
@@ -190,26 +190,24 @@
       "<p class='lfg-cert-slogan'>Keeping Lead Out of Children’s Blood</p>" +
       "<div class='lfg-cert-rule'><span></span><i></i><span></span></div>" +
       "<h2 class='lfg-cert-title'>CERTIFICATE OF ACHIEVEMENT</h2>" +
-      "<p class='lfg-cert-title-vi'>CHỨNG NHẬN THÀNH TÍCH</p>" +
-      "<p class='lfg-cert-presented'>This certificate is proudly presented to · Chứng nhận này được trân trọng trao cho</p>" +
+      "<p class='lfg-cert-no'>Certificate No.: <b>" + esc(code) + "</b></p>" +
+      "<p class='lfg-cert-presented'>This certificate is proudly presented to</p>" +
       "<p class='lfg-cert-name'>" + esc(s.name) + "</p>" +
-      "<p class='lfg-cert-body'>for successfully completing the Lead-Free Generation education programme and passing its online examination.<br>" +
-      "Đã hoàn thành chương trình giáo dục Lead-Free Generation và đạt kỳ kiểm tra trực tuyến của tổ chức.</p>" +
+      "<p class='lfg-cert-body'>for successfully completing the Lead-Free Generation education programme and passing its online examination.</p>" +
       "<div class='lfg-cert-meta'>" +
-      "<div><span>LEVEL · CẤP ĐỘ</span><b>" + esc(levelLabel) + "</b></div>" +
-      "<div><span>SCORE · ĐIỂM</span><b>" + score + " / 100</b></div>" +
-      "<div><span>DATE OF ISSUE · NGÀY CẤP</span><b>" + esc(dateStr) + "</b></div></div>" +
+      "<div><span>LEVEL</span><b>" + esc(levelLabel) + "</b></div>" +
+      "<div><span>SCORE</span><b>" + score + " / 100</b></div>" +
+      "<div><span>DATE OF ISSUE</span><b>" + esc(dateStr) + "</b></div></div>" +
       "<div class='lfg-cert-foot'>" +
-      "<div class='lfg-cert-qr'>" + qrSvg + "<b>" + esc(code) + "</b>" +
-      "<small>Verify at leadfreegeneration.org/verify<br>Tra cứu xác minh bằng mã trên</small></div>" +
+      "<div class='lfg-cert-qr'>" + qrSvg + "<b>Certificate No.: " + esc(code) + "</b>" +
+      "<small>Verify at leadfreegeneration.org/verify</small></div>" +
       "<div class='lfg-cert-seal' aria-hidden='true'><div class='lfg-seal-ring'><span>LEAD-FREE GENERATION</span>" +
       "<strong>Pb</strong><span>EDUCATION · EST. 2026</span></div><div class='lfg-seal-ribbons'><i></i><i></i></div></div>" +
       "<div class='lfg-cert-sign'><img src='/assets/toolkit/certificate-signature.png' alt=''>" +
       "<b>Prof Duong Van Sinh</b><span>Founder, Lead-Free Generation organization</span></div>" +
       "</div>" +
       "<p class='lfg-cert-small'>This certificate records completion of the Lead-Free Generation education programme and its online examination. " +
-      "It is not a university degree or a professional licence. The programme is hosted by RIDES HCMC Branch, certificate A-1684. · " +
-      "Chứng nhận này ghi nhận việc hoàn thành chương trình giáo dục và kỳ kiểm tra trực tuyến của tổ chức; không phải bằng đại học hay chứng chỉ hành nghề.</p>" +
+      "It is not a university degree or a professional licence. The programme is hosted by RIDES HCMC Branch, certificate A-1684.</p>" +
       "</div></div>" +
       "<p class='lfg-cert-controls'><button type='button' id='lfg-print-cert'>" + esc(T.download_cert) + "</button></p>";
     cert.hidden = false;
