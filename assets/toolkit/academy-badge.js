@@ -1,0 +1,67 @@
+/* Academy digital badge (17/12/2026): renders a shareable badge only
+   when /api/academy/badge confirms a valid registry certificate. */
+(function () {
+  "use strict";
+  var root = document.getElementById("lfg-badge");
+  if (!root) return;
+  var out = document.getElementById("lfg-badge-result");
+  var form = document.getElementById("lfg-badge-form");
+  function render(code) {
+    if (!code) return;
+    fetch("/api/academy/badge?code=" + encodeURIComponent(code))
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        out.innerHTML = "";
+        var p = document.createElement("p");
+        if (!j.badge) {
+          p.textContent = code + " — " + String(j.status || "not_found")
+            .replace("_", " ").toUpperCase() +
+            ". No badge is issued for this code.";
+          out.appendChild(p);
+          return;
+        }
+        var box = document.createElement("div");
+        box.className = "academy-badge";
+        var h = document.createElement("h2");
+        h.textContent = j.level + " Certificate — " + (j.faculty || "");
+        var who = document.createElement("p");
+        who.textContent = j.name;
+        var prog = document.createElement("p");
+        prog.textContent = j.programme || "";
+        var meta = document.createElement("p");
+        meta.textContent = j.code + " · " + j.date +
+          (j.expiry ? " · valid until " + j.expiry : "") +
+          " · Lead-Free Generation Academy";
+        var links = document.createElement("p");
+        var v = document.createElement("a");
+        v.href = j.verify_url; v.textContent = "Verify in the registry";
+        var li = document.createElement("a");
+        li.href = j.linkedin_share; li.target = "_blank"; li.rel = "noopener";
+        li.textContent = "Share on LinkedIn";
+        links.appendChild(v);
+        links.appendChild(document.createTextNode(" · "));
+        links.appendChild(li);
+        var copy = document.createElement("button");
+        copy.type = "button";
+        copy.textContent = "Copy share text";
+        copy.addEventListener("click", function () {
+          if (navigator.clipboard) navigator.clipboard.writeText(j.share_text);
+          copy.textContent = "Copied";
+        });
+        box.appendChild(h); box.appendChild(who); box.appendChild(prog);
+        box.appendChild(meta); box.appendChild(links); box.appendChild(copy);
+        out.appendChild(box);
+      })
+      .catch(function () { out.textContent = "Network error. Please try again."; });
+  }
+  var params = new URLSearchParams(location.search);
+  if (params.get("code")) {
+    var input = form && form.querySelector("[name=code]");
+    if (input) input.value = params.get("code");
+    render(params.get("code").trim().toUpperCase());
+  }
+  if (form) form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    render((form.querySelector("[name=code]").value || "").trim().toUpperCase());
+  });
+})();
