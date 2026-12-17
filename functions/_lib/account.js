@@ -1,0 +1,348 @@
+// Learner account core for leadfreegeneration.org (17/12/2026).
+// Cloudflare Pages Functions + KV (CERT_REGISTRY binding, same namespace
+// as the certificate registry, separate key prefixes):
+//   acct:<sha256(email lowercase)>  account record
+//   acctid:<id>                     -> emailKey (reverse lookup)
+//   asess:<sha256(session token)>   -> {acct: emailKey, exp}  TTL 30 days
+//   areset:<sha256(reset token)>    -> {acct: emailKey, exp}  TTL 1 hour
+// Passwords: PBKDF2-HMAC-SHA256, 100000 iterations, 16-byte random salt,
+// hex hash, constant-time comparison. Session/reset tokens are 32 random
+// bytes (64 hex); only their SHA-256 hashes are stored. Passwords and
+// tokens are never logged.
+import { randomToken, sha256Hex } from "./exam-common.js";
+import { clean, validEmail, LANGS, today } from "./academy-common.js";
+
+export { LANGS, clean, validEmail, today };
+
+export const SESSION_TTL = 2592000; // 30 days, seconds
+export const RESET_TTL = 3600; // 1 hour, seconds
+export const PBKDF2_ITER = 100000;
+export const COOKIE_NAME = "lfg_acct";
+const MAX_SESSIONS = 10;
+const FROM = "Lead-Free Generation Organization <contact@leadfreegeneration.org>";
+
+// ---------- small helpers ----------
+
+function bytesToHex(b) {
+  return Array.from(b, (x) => x.toString(16).padStart(2, "0")).join("");
+}
+function hexToBytes(hex) {
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++)
+    out[i] = parseInt(hex.slice(i * 2, i * 2 + 2), 16);
+  return out;
+}
+export function randomHex(nBytes) {
+  const b = new Uint8Array(nBytes);
+  crypto.getRandomValues(b);
+  return bytesToHex(b);
+}
+// 64-hex token (session / password reset).
+export function newToken() { return randomHex(32); }
+export function isToken(s) { return /^[a-f0-9]{64}$/.test(String(s || "")); }
+
+export function normalizeEmail(s) {
+  return String(s == null ? "" : s).trim().toLowerCase().slice(0, 160);
+}
+export async function emailKey(email) {
+  return "acct:" + (await sha256Hex(normalizeEmail(email)));
+}
+export function validName(s) {
+  return typeof s === "string" && s.length >= 2 && s.length <= 80 &&
+    !/[<>\u0000-\u001f\u007f]/.test(s);
+}
+export function cleanName(s) {
+  return String(s == null ? "" : s).replace(/\s+/g, " ").trim();
+}
+export function validLang(s) { return LANGS.indexOf(s) !== -1; }
+// Returns an error code or null.
+export function passwordError(pw) {
+  if (typeof pw !== "string" || pw.length > 256) return "bad_password";
+  if (pw.length < 8) return "weak_password";
+  return null;
+}
+// Name comparison for certificate claiming: strip diacritics (incl. đ),
+// lowercase, collapse whitespace/punctuation.
+export function normalizeName(s) {
+  return String(s || "")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/đ/g, "d").replace(/Đ/g, "D")
+    .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+}
+export function publicAccount(acct) {
+  return { name: acct.name, email: acct.email, lang: acct.lang || "en",
+    created: acct.created };
+}
+
+// Per-value daily cap (e.g. per email), mirroring rateOk's IP cap in
+// academy-common.js. The value is hashed so no email lands in a KV key.
+export async function rateOkValue(kv, bucket, value, cap) {
+  const day = new Date().toISOString().slice(0, 10);
+  const h = (await sha256Hex(String(value || ""))).slice(0, 32);
+  const key = "rate:" + bucket + ":" + day + ":" + h;
+  const n = parseInt((await kv.get(key)) || "0", 10);
+  if (n >= cap) return false;
+  await kv.put(key, String(n + 1), { expirationTtl: 90000 });
+  return true;
+}
+
+// ---------- password hashing ----------
+
+async function pbkdf2Hex(password, saltHex, iter) {
+  const key = await crypto.subtle.importKey(
+    "raw", new TextEncoder().encode(password), "PBKDF2", false, ["deriveBits"]);
+  const bits = await crypto.subtle.deriveBits(
+    { name: "PBKDF2", salt: hexToBytes(saltHex), iterations: iter, hash: "SHA-256" },
+    key, 256);
+  return bytesToHex(new Uint8Array(bits));
+}
+export async function newPasswordFields(password) {
+  const salt = randomHex(16);
+  const hash = await pbkdf2Hex(password, salt, PBKDF2_ITER);
+  return { salt, hash, iter: PBKDF2_ITER };
+}
+function timingSafeEqual(a, b) {
+  a = String(a || ""); b = String(b || "");
+  let diff = a.length ^ b.length;
+  const n = Math.max(a.length, b.length);
+  for (let i = 0; i < n; i++)
+    diff |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0);
+  return diff === 0;
+}
+export async function verifyPassword(acct, password) {
+  if (!acct || typeof password !== "string") return false;
+  const hash = await pbkdf2Hex(password, acct.salt, acct.iter || PBKDF2_ITER);
+  return timingSafeEqual(hash, acct.hash);
+}
+// Run a full PBKDF2 against a dummy record so login timing does not
+// reveal whether an email is registered.
+const DUMMY = { salt: "00".repeat(16), hash: "00".repeat(32), iter: PBKDF2_ITER };
+export async function dummyVerify(password) {
+  await verifyPassword(DUMMY, typeof password === "string" ? password : "");
+}
+
+// ---------- account storage ----------
+
+export async function loadAccount(kv, key) {
+  if (!key) return null;
+  try {
+    const raw = await kv.get(key);
+    return raw ? JSON.parse(raw) : null;
+  } catch (e) { return null; }
+}
+export async function saveAccount(kv, key, acct) {
+  await kv.put(key, JSON.stringify(acct));
+}
+export async function newAccountId(kv) {
+  for (let i = 0; i < 8; i++) {
+    const id = randomHex(8);
+    if (!(await kv.get("acctid:" + id))) return id;
+  }
+  return null;
+}
+
+// ---------- sessions ----------
+
+export function sessionCookie(token) {
+  return COOKIE_NAME + "=" + token + "; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=" + SESSION_TTL;
+}
+export function clearCookie() {
+  return COOKIE_NAME + "=; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=0";
+}
+export function sessionTokenFromRequest(request) {
+  const header = request.headers.get("cookie") || "";
+  const parts = header.split(";");
+  for (const part of parts) {
+    const eq = part.indexOf("=");
+    if (eq === -1) continue;
+    if (part.slice(0, eq).trim() === COOKIE_NAME) {
+      const v = part.slice(eq + 1).trim();
+      return isToken(v) ? v : null;
+    }
+  }
+  return null;
+}
+// Creates a session: writes asess:<hash> and appends the hash to
+// acct.sessions in memory (caller saves the account). Oldest sessions
+// beyond MAX_SESSIONS are revoked. Returns the raw token for the cookie.
+export async function createSession(kv, key, acct) {
+  const token = newToken();
+  const hash = await sha256Hex(token);
+  const exp = Date.now() + SESSION_TTL * 1000;
+  await kv.put("asess:" + hash, JSON.stringify({ acct: key, exp }),
+    { expirationTtl: SESSION_TTL });
+  if (!Array.isArray(acct.sessions)) acct.sessions = [];
+  acct.sessions.push(hash);
+  while (acct.sessions.length > MAX_SESSIONS) {
+    const old = acct.sessions.shift();
+    if (old !== hash) await kv.delete("asess:" + old);
+  }
+  return token;
+}
+export async function destroySessionHash(kv, acct, hash) {
+  await kv.delete("asess:" + hash);
+  if (acct && Array.isArray(acct.sessions))
+    acct.sessions = acct.sessions.filter((h) => h !== hash);
+}
+// Revoke every session except keepHash (null = revoke all). Mutates
+// acct.sessions in memory; caller saves the account.
+export async function destroyOtherSessions(kv, acct, keepHash) {
+  const sessions = Array.isArray(acct.sessions) ? acct.sessions : [];
+  for (const h of sessions)
+    if (h !== keepHash) await kv.delete("asess:" + h);
+  acct.sessions = keepHash ? [keepHash] : [];
+}
+
+// Internal auth lookup; also returns the current session hash.
+export async function getAccountInternal(kv, request) {
+  if (!kv || !request) return null;
+  const token = sessionTokenFromRequest(request);
+  if (!token) return null;
+  const hash = await sha256Hex(token);
+  let sess = null;
+  try {
+    const raw = await kv.get("asess:" + hash);
+    if (raw) sess = JSON.parse(raw);
+  } catch (e) { return null; }
+  if (!sess || !sess.acct) return null;
+  if (!sess.exp || sess.exp <= Date.now()) {
+    await kv.delete("asess:" + hash);
+    return null;
+  }
+  const acct = await loadAccount(kv, sess.acct);
+  if (!acct) {
+    await kv.delete("asess:" + hash);
+    return null;
+  }
+  if (!Array.isArray(acct.sessions) || acct.sessions.indexOf(hash) === -1)
+    return null;
+  return { key: sess.acct, acct, sessionHash: hash };
+}
+// For exam endpoints: {key, acct} when logged in, else null.
+export async function getAccount(kv, request) {
+  const auth = await getAccountInternal(kv, request);
+  return auth ? { key: auth.key, acct: auth.acct } : null;
+}
+export async function requireAccount(kv, request) {
+  return getAccount(kv, request);
+}
+
+// ---------- certificate / attempt linking (exam endpoints) ----------
+
+// Add a certificate code to the account. Also stamps cert.acct = account
+// id when the registry record exists and is unclaimed (or already this
+// account's), so the certificate cannot later be claimed by someone else.
+// Returns false when the account does not exist or the certificate is
+// already claimed by a different account.
+export async function linkCertificate(kv, acctKey, code) {
+  const acct = await loadAccount(kv, acctKey);
+  if (!acct) return false;
+  const cleanCode = String(code || "").replace(/\s+/g, "").toUpperCase();
+  if (!cleanCode) return false;
+  let cert = null;
+  try {
+    const raw = await kv.get("cert:" + cleanCode);
+    if (raw) cert = JSON.parse(raw);
+  } catch (e) { cert = null; }
+  if (cert && cert.acct && cert.acct !== acct.id) return false;
+  if (cert && cert.acct !== acct.id) {
+    cert.acct = acct.id;
+    await kv.put("cert:" + cleanCode, JSON.stringify(cert));
+  }
+  if (!Array.isArray(acct.certs)) acct.certs = [];
+  if (acct.certs.indexOf(cleanCode) === -1) acct.certs.push(cleanCode);
+  await saveAccount(kv, acctKey, acct);
+  return true;
+}
+
+// Prepend an attempt {date,kind,programme,score,passed,code?}; keep the
+// newest 50. Returns false when the account does not exist.
+export async function recordAttempt(kv, acctKey, attempt) {
+  const acct = await loadAccount(kv, acctKey);
+  if (!acct) return false;
+  const a = attempt || {};
+  const entry = {
+    date: /^\d{4}-\d{2}-\d{2}$/.test(String(a.date || "")) ? a.date : today(),
+    kind: clean(a.kind, 40),
+    programme: clean(a.programme, 160),
+    score: (typeof a.score === "number" && isFinite(a.score))
+      ? Math.max(0, Math.min(100, Math.round(a.score))) : null,
+    passed: a.passed === true,
+  };
+  const code = String(a.code || "").replace(/\s+/g, "").toUpperCase();
+  if (code) entry.code = code.slice(0, 64);
+  if (!Array.isArray(acct.attempts)) acct.attempts = [];
+  acct.attempts.unshift(entry);
+  acct.attempts = acct.attempts.slice(0, 50);
+  await saveAccount(kv, acctKey, acct);
+  return true;
+}
+
+// ---------- password-reset email (Resend) ----------
+
+export function resetLink(lang, token) {
+  const prefix = lang && lang !== "en" ? lang + "/" : "";
+  return "https://leadfreegeneration.org/" + prefix +
+    "academy/dashboard/?reset=" + token;
+}
+export function isTestEmail(email) {
+  return /@(example\.com|example\.org)$/.test(normalizeEmail(email));
+}
+// Best-effort send; returns true/false, never throws, never logs the
+// token or the recipient. Caller still answers {ok:true} either way.
+export async function sendResetEmail(env, email, lang, token) {
+  const apiKey = env && env.RESEND_API_KEY;
+  if (!apiKey) return false;
+  const link = resetLink(lang, token);
+  const subject = "Reset your Lead-Free Generation Academy password / Đặt lại mật khẩu";
+  const text = [
+    "Hello,",
+    "",
+    "We received a request to reset the password for your Lead-Free Generation Academy account.",
+    "Open this link within 1 hour to choose a new password:",
+    link,
+    "",
+    "If you did not request this, you can ignore this email; your password stays unchanged.",
+    "",
+    "---",
+    "",
+    "Xin chào,",
+    "",
+    "Chúng tôi nhận được yêu cầu đặt lại mật khẩu tài khoản Lead-Free Generation Academy của bạn.",
+    "Hãy mở liên kết sau trong vòng 1 giờ để chọn mật khẩu mới:",
+    link,
+    "",
+    "Nếu bạn không yêu cầu việc này, hãy bỏ qua email này; mật khẩu của bạn không thay đổi.",
+    "",
+    "Lead-Free Generation Organization",
+  ].join("\n");
+  const html = "<p>Hello,</p>"
+    + "<p>We received a request to reset the password for your Lead-Free Generation Academy account. "
+    + "Open this link within 1 hour to choose a new password:</p>"
+    + "<p><a href=\"" + link + "\">" + link + "</a></p>"
+    + "<p>If you did not request this, you can ignore this email; your password stays unchanged.</p>"
+    + "<hr />"
+    + "<p>Xin chào,</p>"
+    + "<p>Chúng tôi nhận được yêu cầu đặt lại mật khẩu tài khoản Lead-Free Generation Academy của bạn. "
+    + "Hãy mở liên kết sau trong vòng 1 giờ để chọn mật khẩu mới:</p>"
+    + "<p><a href=\"" + link + "\">" + link + "</a></p>"
+    + "<p>Nếu bạn không yêu cầu việc này, hãy bỏ qua email này; mật khẩu của bạn không thay đổi.</p>"
+    + "<p>Lead-Free Generation Organization</p>";
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        "User-Agent": "lead-free-generation-account/1.0",
+        Authorization: "Bearer " + apiKey,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ from: FROM, to: [email], subject, text, html }),
+    });
+    return res.ok;
+  } catch (e) {
+    return false;
+  }
+}
+
+// Re-exported so exam endpoints can mint tokens from one place if needed.
+export { randomToken };

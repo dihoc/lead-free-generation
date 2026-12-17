@@ -9,6 +9,7 @@ import { BANKS } from "./exam-bank.js";
 import { PATHWAY_BANK, TRACK_BANK } from "./scenario-bank.js";
 import { json, shuffle, randomToken, randomCodePart, sha256Hex } from "./exam-common.js";
 import { notifyCertificateIssued } from "./cert-notify.js";
+import { requireAccount, linkCertificate, recordAttempt } from "./account.js";
 import { PATHWAYS, TRACKS, pathwayCertTitle, trackCertTitle,
   normalizeName, sameName, recordUsable } from "./programmes.js";
 
@@ -78,7 +79,9 @@ export function bankFor(source) {
 }
 
 export async function startAssessment(kv, request, kind, code, body, extra) {
-  const name = String((body && body.name) || "").trim().replace(/\s+/g, " ");
+  const who = await requireAccount(kv, request);
+  if (!who) return json({ error: "login_required" }, 401);
+  const name = who.acct.name;
   const qlang = body && body.qlang === "vi" ? "vi" : "en";
   if (name.length < 2 || name.length > 80 || /[<>]/.test(name))
     return json({ error: "bad_name" }, 400);
@@ -98,7 +101,7 @@ export async function startAssessment(kv, request, kind, code, body, extra) {
   const token = randomToken();
   const deadline = Date.now() + minutes * 60000;
   await kv.put("sess:" + token, JSON.stringify(Object.assign(
-    { name, qlang, kind, code, items, deadline }, extra || {})),
+    { name, qlang, kind, code, items, deadline, acctKey: who.key, acctId: who.acct.id, email: who.acct.email }, extra || {})),
     { expirationTtl: (minutes + 15) * 60 });
   return json({ token, deadline, kind, code, questions });
 }
@@ -127,7 +130,13 @@ export async function submitAssessment(kv, body, env) {
   const score = Math.round((correct / total) * 100);
   const passed = score >= 80 && safetyOk === safetyTotal;
   const result = { passed, score, correct, total, safetyOk, safetyTotal };
-  if (!passed) return json(result);
+  if (!passed) {
+    if (sess.acctKey) await recordAttempt(kv, sess.acctKey, {
+      date: new Date().toISOString().slice(0, 10), kind: sess.kind,
+      programme: sess.kind === "pathway" ? PATHWAYS[sess.code].name : TRACKS[sess.code].name,
+      score, passed: false });
+    return json(result);
+  }
 
   const now = new Date();
   const today = now.toISOString().slice(0, 10);
@@ -181,7 +190,14 @@ export async function submitAssessment(kv, body, env) {
     record.test = true; record.status = "revoked";
     record.revoked_date = record.date;
   }
+  record.acct = sess.acctId || null; record.email = sess.email || null;
   await kv.put("cert:" + code, JSON.stringify(record));
+  if (sess.acctKey) {
+    await linkCertificate(kv, sess.acctKey, code);
+    await recordAttempt(kv, sess.acctKey, {
+      date: record.date, kind: record.kind, programme: record.programme,
+      score, passed: true, code });
+  }
   await notifyCertificateIssued(env, kv, code, record);
   result.certificate = Object.assign({ code }, record);
   return json(result);

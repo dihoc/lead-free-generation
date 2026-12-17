@@ -67,6 +67,15 @@
       }).then(function (r) {
         return r.json().then(function (j) { return [r.status, j]; });
       }).then(function (pair) {
+        if (pair[0] === 401 && pair[1].error === "login_required") {
+          var pfx = lang === "en" ? "" : "/" + lang;
+          var msg = lang === "vi"
+            ? "Hãy đăng nhập hoặc đăng ký miễn phí trước — bằng của bạn sẽ được giữ trong tài khoản học viên."
+            : "Please sign in or register free first — your certificate is kept in your learner account.";
+          root.innerHTML = "<p role='alert'>" + esc(msg) + " <a href='" + pfx +
+            "/academy/dashboard/'>" + esc(msg.split("—")[0].trim()) + "</a></p>";
+          return;
+        }
         if (pair[0] !== 200 || !pair[1].questions) throw new Error(pair[1].error || "start");
         session = { token: pair[1].token, qs: pair[1].questions, idx: 0,
           answers: {}, deadline: pair[1].deadline };

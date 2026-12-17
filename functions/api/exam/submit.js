@@ -12,6 +12,7 @@ const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS };
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
 import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
+import { linkCertificate, recordAttempt } from "../../_lib/account.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -53,7 +54,13 @@ export async function onRequestPost(context) {
     passed, score, correct, total, safetyOk, safetyTotal,
     weakModules: Object.keys(weak).map(Number).sort(),
   };
-  if (!passed) return json(result);
+  if (!passed) {
+    if (sess.acctKey) await recordAttempt(kv, sess.acctKey, {
+      date: new Date().toISOString().slice(0, 10), kind: programme ? "programme" : "faculty",
+      programme: programme ? NAMED_PROGRAMMES[programme].name : FACULTIES[faculty].name,
+      score, passed: false });
+    return json(result);
+  }
 
   const now = new Date();
   const ymd = now.getUTCFullYear() +
@@ -83,12 +90,19 @@ export async function onRequestPost(context) {
     date: now.toISOString().slice(0, 10),
     expiry: expiry.toISOString().slice(0, 10),
     status: programme && NAMED_PROGRAMMES[programme].level && NAMED_PROGRAMMES[programme].level !== "foundation" ? "pending_portfolio" : "valid",
+    acct: sess.acctId || null, email: sess.email || null,
   };
   if (/\btest\b|test learner|notification check/i.test(record.name || "")) {
     record.test = true; record.status = "revoked";
     record.revoked_date = record.date;
   }
   await kv.put("cert:" + code, JSON.stringify(record));
+  if (sess.acctKey) {
+    await linkCertificate(kv, sess.acctKey, code);
+    await recordAttempt(kv, sess.acctKey, {
+      date: record.date, kind: record.kind, programme: record.programme,
+      score, passed: true, code });
+  }
   if (record.status === "valid") await notifyCertificateIssued(env, kv, code, record);
   if (record.status === "pending_portfolio") { result.pending = true; result.next_step = "portfolio_viva"; }
   result.certificate = Object.assign({ code }, record);

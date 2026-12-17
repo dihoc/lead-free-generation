@@ -94,8 +94,21 @@
         name: nameEl.value.trim(), qlang: qlangEl.value, honour: true, faculty: faculty()
       })
     }).then(function (r) {
-      if (!r.ok) throw new Error("start");
-      return r.json();
+      return r.json().then(function (j) {
+        if (r.status === 401 && j.error === "login_required") {
+          var pfx = LANG === "en" ? "" : "/" + LANG;
+          var msg = {
+            en: "Please sign in or register free first — your certificate is kept in your learner account.",
+            vi: "Hãy đăng nhập hoặc đăng ký miễn phí trước — bằng của bạn sẽ được giữ trong tài khoản học viên."
+          }[LANG] || "Please sign in or register free first — your certificate is kept in your learner account.";
+          root.innerHTML = "<p role='alert'>" + esc(msg) + " <a href='" + pfx +
+            "/academy/dashboard/'>" + esc(msg.split("—")[0].trim()) + "</a></p>";
+          throw new Error("login_required");
+        }
+        if (!r.ok) throw new Error("start");
+        return j;
+      });
+    }).then(function (j) {
     }).then(function (j) {
       session = {
         mode: "official", token: j.token, qs: j.questions, idx: 0,

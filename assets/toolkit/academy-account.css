@@ -1,0 +1,186 @@
+/* academy-account 17/12/2026: learner account UI. Mobile first,
+   RTL-safe (logical properties only, direction inherited from the page).
+   Scoped to #lfg-account so it cannot disturb the rest of the page. */
+#lfg-account{
+  --lfg-accent:var(--accent,#14532d);
+  --lfg-accent-bg:var(--accent,#14532d);
+  --lfg-line:var(--line,#c9d4cc);
+  --lfg-danger:#b3261e;
+  box-sizing:border-box;
+  max-width:880px;
+  margin:1rem auto 1.5rem;
+  text-align:start;
+}
+#lfg-account *,#lfg-account *::before,#lfg-account *::after{box-sizing:border-box}
+#lfg-account [hidden]{display:none!important}
+.lfg-account-loading{font-weight:600;padding:1rem 0}
+.lfg-account-card{
+  border:1.5px solid var(--lfg-line);
+  border-radius:16px;
+  padding:1rem 1.1rem;
+  margin:0 0 1rem;
+  background:var(--card,transparent);
+}
+.lfg-account-auth{max-width:480px;margin-inline:auto}
+.lfg-account-title{margin:.1rem 0 .4rem;font-size:1.45rem;line-height:1.3}
+.lfg-account-title:focus{outline:none}
+.lfg-account-h{margin:.1rem 0 .8rem;font-size:1.15rem}
+.lfg-account-sub{margin:0;opacity:.85;overflow-wrap:anywhere}
+.lfg-account-intro{margin:.2rem 0 .8rem;line-height:1.5}
+.lfg-account-empty{margin:.2rem 0;line-height:1.5}
+.lfg-account-head{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;flex-wrap:wrap;
+  border-color:var(--lfg-accent);
+  background:rgba(20,83,45,.06);
+}
+.lfg-account-head-text{min-width:0}
+
+/* tabs */
+.lfg-account-tabs{display:flex;gap:.5rem;margin:.6rem 0 1rem}
+.lfg-account-tab{
+  flex:1 1 0;min-height:48px;padding:.7rem .6rem;
+  border:2px solid var(--lfg-accent);border-radius:999px;
+  background:transparent;color:inherit;
+  font:inherit;font-weight:700;cursor:pointer;
+}
+.lfg-account-tab.is-active{background:var(--lfg-accent-bg);color:#fff}
+
+/* forms */
+.lfg-account-form{margin:0}
+.lfg-account-field{margin:0 0 .9rem}
+.lfg-account-field label{display:block;font-weight:650;margin-bottom:.3rem}
+.lfg-account-field input,.lfg-account-field select{
+  width:100%;min-height:48px;padding:.65rem .8rem;
+  border:1.5px solid #9db8a6;border-radius:10px;
+  font:inherit;font-size:1rem;background:inherit;color:inherit;
+}
+.lfg-account-field input[readonly]{opacity:.75;background:rgba(127,127,127,.08)}
+.lfg-account-field input:focus,.lfg-account-field select:focus{
+  outline:3px solid rgba(20,83,45,.35);outline-offset:1px;
+  border-color:var(--lfg-accent);
+}
+.lfg-account-alt{margin:.9rem 0 0;text-align:center}
+.lfg-account-textlink{
+  background:none;border:0;padding:.6rem .4rem;min-height:44px;
+  font:inherit;font-weight:650;color:var(--lfg-accent);
+  text-decoration:underline;cursor:pointer;
+}
+
+/* buttons */
+.lfg-account-btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:48px;padding:.7rem 1.3rem;border-radius:999px;
+  border:2px solid var(--lfg-accent);
+  font:inherit;font-weight:700;font-size:1rem;
+  text-decoration:none;cursor:pointer;text-align:center;
+}
+.lfg-account-btn.is-primary{background:var(--lfg-accent-bg);color:#fff!important}
+.lfg-account-btn.is-secondary{background:transparent;color:var(--lfg-accent)!important}
+.lfg-account-btn.is-danger{background:var(--lfg-danger);border-color:var(--lfg-danger);color:#fff!important}
+.lfg-account-btn.is-danger-outline{background:transparent;border-color:var(--lfg-danger);color:var(--lfg-danger)!important}
+.lfg-account-btn:disabled{opacity:.55;cursor:wait}
+.lfg-account-btn:focus-visible,.lfg-account-tab:focus-visible,
+.lfg-account-textlink:focus-visible{
+  outline:3px solid rgba(20,83,45,.5);outline-offset:2px;
+}
+.lfg-account-form>.lfg-account-btn{min-width:min(240px,100%)}
+.lfg-account-actions{
+  display:flex;gap:.6rem;flex-wrap:wrap;margin:.9rem 0 0;
+}
+.lfg-account-actions .lfg-account-btn{flex:1 1 140px}
+
+/* messages */
+.lfg-account-msg{
+  border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem;
+  line-height:1.5;font-weight:600;
+}
+.lfg-account-msg.is-error{
+  border:1.5px solid var(--lfg-danger);
+  background:rgba(179,38,30,.08);color:var(--lfg-danger);
+}
+.lfg-account-msg.is-ok{
+  border:1.5px solid var(--lfg-accent);
+  background:rgba(20,83,45,.08);
+}
+.lfg-account-warn{
+  border:1.5px solid var(--lfg-danger);border-radius:12px;
+  padding:.8rem 1rem;margin:0 0 1rem;line-height:1.5;
+  background:rgba(179,38,30,.06);
+}
+
+/* courses */
+.lfg-account-courses{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.lfg-account-course{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;flex-wrap:wrap;
+  border:1px solid var(--lfg-line);border-radius:14px;padding:.9rem 1rem;
+}
+.lfg-account-course-info{min-width:0;flex:1 1 220px}
+.lfg-account-course-title{margin:0;font-weight:750;font-size:1.05rem;overflow-wrap:anywhere}
+.lfg-account-course-path{
+  margin:.15rem 0 0;font-size:.85rem;opacity:.75;
+  overflow-wrap:anywhere;unicode-bidi:plaintext;
+}
+.lfg-account-course-meta{margin:.3rem 0 0;font-weight:600}
+
+/* exam history table */
+.lfg-account-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lfg-account-table{border-collapse:collapse;width:100%;min-width:560px}
+.lfg-account-table th,.lfg-account-table td{
+  text-align:start;padding:.6rem .7rem;
+  border-bottom:1px solid var(--lfg-line);vertical-align:top;
+}
+.lfg-account-table th{font-weight:750}
+.lfg-account-table .is-pass{font-weight:750;color:var(--lfg-accent)}
+.lfg-account-table .is-fail{font-weight:750;color:var(--lfg-danger)}
+.lfg-account-code{overflow-wrap:anywhere;unicode-bidi:plaintext}
+
+/* certificates */
+.lfg-account-certs{
+  display:grid;gap:1rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));
+}
+.lfg-account-cert{
+  border:1.5px solid rgba(20,83,45,.4);border-radius:14px;
+  padding:1rem;display:flex;flex-direction:column;
+  background:rgba(20,83,45,.04);
+}
+.lfg-account-cert-title{margin:0 0 .7rem;font-size:1.08rem;line-height:1.4}
+.lfg-account-details{
+  display:grid;grid-template-columns:auto 1fr;gap:.3rem .9rem;margin:0;
+}
+.lfg-account-details dt{font-weight:650;opacity:.8}
+.lfg-account-details dd{margin:0;overflow-wrap:anywhere}
+.lfg-account-cert .lfg-account-actions{margin-top:auto;padding-top:1rem}
+.lfg-account-cert-viewer{margin:0 0 1rem;scroll-margin-top:1rem}
+
+/* subnav entry (label/state set by academy-account.js) */
+.academy-subnav .lfg-account-nav a{font-weight:750}
+
+@media(max-width:640px){
+  #lfg-account{margin-top:.6rem}
+  .lfg-account-card{padding:.9rem}
+  .lfg-account-head{flex-direction:column;align-items:stretch}
+  .lfg-account-head .lfg-account-btn{width:100%}
+  .lfg-account-form>.lfg-account-btn{width:100%}
+  .lfg-account-course{flex-direction:column;align-items:stretch}
+  .lfg-account-course .lfg-account-btn{width:100%}
+  .lfg-account-actions .lfg-account-btn{flex:1 1 100%}
+}
+@media(prefers-color-scheme:dark){
+  /* light green for text/borders on dark; filled buttons keep the
+     deep green background with white text for contrast */
+  #lfg-account{--lfg-accent:#9fd8ae;--lfg-accent-bg:#14532d;--lfg-danger:#f2b8b5}
+  .lfg-account-btn.is-danger{color:#3a0a08!important}
+  .lfg-account-head,.lfg-account-cert{background:rgba(159,216,174,.08)}
+  .lfg-account-field input,.lfg-account-field select{border-color:#5f7a68}
+}
+@media(prefers-reduced-motion:reduce){
+  #lfg-account *{transition:none!important;animation:none!important}
+}
+@media print{
+  /* never hide an ancestor of the certificate face: exam.css prints
+     body.lfg-printing-cert .lfg-cert-print-area by visibility */
+  .lfg-account-actions,.lfg-account-tabs{display:none}
+}

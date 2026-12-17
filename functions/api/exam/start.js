@@ -11,6 +11,7 @@ const ALL_PROG_BANKS = { ...PROG_BANKS, ...ENV_PROG_BANKS };
 import { NAMED_PROGRAMMES } from "../../_lib/programmes.js";
 import { json, shuffle, randomToken, registry, FACULTIES } from "../../_lib/exam-common.js";
 import { attemptGate } from "../../_lib/assessment.js";
+import { requireAccount } from "../../_lib/account.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -18,7 +19,9 @@ export async function onRequestPost(context) {
   if (!kv) return json({ error: "registry_unavailable" }, 503);
   let body;
   try { body = await request.json(); } catch (e) { return json({ error: "bad_json" }, 400); }
-  const name = String((body && body.name) || "").trim().replace(/\s+/g, " ");
+  const who = await requireAccount(kv, request);
+  if (!who) return json({ error: "login_required" }, 401);
+  const name = who.acct.name;
   const qlang = body && body.qlang === "vi" ? "vi" : "en";
   if (name.length < 2 || name.length > 80 || /[<>]/.test(name)) {
     return json({ error: "bad_name" }, 400);
@@ -60,6 +63,7 @@ export async function onRequestPost(context) {
   const deadline = Date.now() + (adv ? 45 : 30) * 60000;
   await kv.put("sess:" + token, JSON.stringify({
     name, qlang, faculty, programme, perms, deadline, ids: questions.map((q) => q.id),
+    acctKey: who.key, acctId: who.acct.id, email: who.acct.email,
   }), { expirationTtl: adv ? 3600 : 2700 });
   return json({ token, deadline, faculty, programme, questions });
 }

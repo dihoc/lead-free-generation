@@ -13,7 +13,29 @@ var box=document.querySelector(".lfg-journey");if(!box)return;
 var key="lfg-journey:"+location.pathname;
 var state={done:[],practice:false,official:false,portfolio:false};
 try{state=Object.assign(state,JSON.parse(localStorage.getItem(key)||"{}"));}catch(e){}
-function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}syncSoon();}
+var syncTimer=null;
+function syncSoon(){clearTimeout(syncTimer);syncTimer=setTimeout(syncNow,800);}
+function syncNow(){
+  var prog={};prog[location.pathname]=state;
+  fetch("/api/account",{method:"POST",headers:{"Content-Type":"application/json","X-LFG-Account":"1"},
+    body:JSON.stringify({action:"progress_save",progress:prog})}).catch(function(){});
+}
+fetch("/api/account",{method:"POST",headers:{"Content-Type":"application/json","X-LFG-Account":"1"},
+  body:JSON.stringify({action:"me"})}).then(function(r){return r.json();}).then(function(j){
+  if(!j.logged_in||!j.progress)return;
+  var remote=j.progress[location.pathname];
+  if(remote){
+    var merged={done:state.done.slice(),practice:state.practice||!!remote.practice,
+      official:state.official||!!remote.official,portfolio:state.portfolio||!!remote.portfolio};
+    (remote.done||[]).forEach(function(i){if(merged.done.indexOf(i)<0)merged.done.push(i);});
+    state=merged;
+    try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}
+    items.forEach(function(li,i){var cb=li.querySelector(".lfg-lesson-check input");if(cb)cb.checked=state.done.indexOf(i)>-1;});
+    render();
+  }
+  syncNow();
+}).catch(function(){});
 var main=document.getElementById("main")||document.body;
 var lists=main.querySelectorAll("ol");
 var lessons=null;

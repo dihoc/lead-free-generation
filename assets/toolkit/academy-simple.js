@@ -7,6 +7,18 @@
     if (document.readyState !== "loading") fn();
     else document.addEventListener("DOMContentLoaded", fn);
   }
+  /* academy-account-2026-12-17: learner account link in Academy subnav. */
+  (function () {
+    if (document.querySelector('script[src*="academy-account.js"]')) return;
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "/assets/toolkit/academy-account.css?v=20261217acct1";
+    document.head.appendChild(css);
+    var sc = document.createElement("script");
+    sc.src = "/assets/toolkit/academy-account.js?v=20261217acct1";
+    sc.defer = true;
+    document.head.appendChild(sc);
+  })();
   ready(function () {
     /* Secondary H2 sections -> closed <details>, heading kept. */
     document.querySelectorAll("h2.lfg-secondary").forEach(function (h) {
