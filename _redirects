@@ -1,3 +1,4 @@
+/security.txt /.well-known/security.txt 301
 /.well-known/change-password /academy/dashboard/ 302
 https://leadfreegeneration.com/* https://leadfreegeneration.org/:splat 301
 https://www.leadfreegeneration.com/* https://leadfreegeneration.org/:splat 301
