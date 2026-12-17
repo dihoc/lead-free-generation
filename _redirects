@@ -3,6 +3,11 @@
 /rss.xml /feed.xml 301
 /index.xml /feed.xml 301
 /apple-touch-icon.png /assets/apple-touch-icon.png 301
+/favicon.png /assets/favicon-32.png 301
+/favicon.svg /assets/favicon.svg 301
+/android-chrome-192x192.png /assets/icon-192.png 301
+/android-chrome-512x512.png /assets/icon-512.png 301
+/safari-pinned-tab.svg /assets/mask-icon.svg 301
 /manifest.json /site.webmanifest 301
 /security.txt /.well-known/security.txt 301
 /.well-known/change-password /academy/dashboard/ 302
