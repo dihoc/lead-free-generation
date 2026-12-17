@@ -29,6 +29,19 @@
       ]
     },
     {
+      "name": "Academy",
+      "short_name": "Academy",
+      "url": "/ur/academy/",
+      "icons": [
+        {
+          "src": "/assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png",
+          "purpose": "any"
+        }
+      ]
+    },
+    {
       "name": "اپ ڈیٹس",
       "short_name": "اپ ڈیٹس",
       "url": "/ur/updates/",
