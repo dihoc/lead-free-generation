@@ -90,6 +90,20 @@
 }
 .lfg-account-actions .lfg-account-btn{flex:1 1 140px}
 
+/* Sign in with Google (button rendered by Google Identity Services) */
+.lfg-account-google{
+  display:flex;justify-content:center;min-height:44px;margin:.2rem 0 .4rem;
+}
+.lfg-account-google-btn{width:100%;display:flex;justify-content:center}
+.lfg-account-google-btn iframe{max-width:100%}
+.lfg-account-or{
+  display:flex;align-items:center;gap:.8rem;
+  margin:.7rem 0 1rem;text-align:center;font-weight:650;opacity:.85;
+}
+.lfg-account-or::before,.lfg-account-or::after{
+  content:"";flex:1 1 auto;border-top:1.5px solid var(--lfg-line);
+}
+
 /* messages */
 .lfg-account-msg{
   border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem;
@@ -182,5 +196,5 @@
 @media print{
   /* never hide an ancestor of the certificate face: exam.css prints
      body.lfg-printing-cert .lfg-cert-print-area by visibility */
-  .lfg-account-actions,.lfg-account-tabs{display:none}
+  .lfg-account-actions,.lfg-account-tabs,.lfg-account-google,.lfg-account-or{display:none}
 }

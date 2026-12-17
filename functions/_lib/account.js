@@ -71,7 +71,8 @@ export function normalizeName(s) {
 }
 export function publicAccount(acct) {
   return { name: acct.name, email: acct.email, lang: acct.lang || "en",
-    created: acct.created };
+    created: acct.created, google: !!acct.google_sub,
+    pw_set: acct.pw_set !== false };
 }
 
 // Per-value daily cap (e.g. per email), mirroring rateOk's IP cap in

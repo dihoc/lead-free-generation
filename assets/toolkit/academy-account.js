@@ -58,7 +58,11 @@
       err_generic: "Something went wrong. Please try again.",
       err_invalid_email: "Please enter a valid email address.",
       err_invalid_token: "This reset link is invalid or has expired. Please request a new one.",
-      err_wrong_password: "The password you entered is incorrect."
+      err_wrong_password: "The password you entered is incorrect.",
+      orWord: "or",
+      err_google_invalid: "Google sign-in failed. Please try again or use email and password.",
+      err_google_not_configured: "Google sign-in is not available yet. Please use email and password.",
+      err_google_mismatch: "This email is already linked to a different Google account. Please use email and password."
     },
     vi: {
       login: "Đăng nhập", register: "Đăng ký", logout: "Đăng xuất",
@@ -102,7 +106,11 @@
       err_generic: "Có lỗi xảy ra. Vui lòng thử lại.",
       err_invalid_email: "Vui lòng nhập email hợp lệ.",
       err_invalid_token: "Link đặt lại mật khẩu không hợp lệ hoặc đã hết hạn. Vui lòng yêu cầu link mới.",
-      err_wrong_password: "Mật khẩu bạn nhập không đúng."
+      err_wrong_password: "Mật khẩu bạn nhập không đúng.",
+      orWord: "hoặc",
+      err_google_invalid: "Đăng nhập bằng Google không thành công. Vui lòng thử lại hoặc dùng email và mật khẩu.",
+      err_google_not_configured: "Đăng nhập bằng Google chưa sẵn sàng. Vui lòng dùng email và mật khẩu.",
+      err_google_mismatch: "Email này đã gắn với một tài khoản Google khác. Vui lòng dùng email và mật khẩu."
     },
     zh: {
       login: "登录", register: "注册", logout: "退出登录",
@@ -146,7 +154,11 @@
       err_generic: "出现错误，请重试。",
       err_invalid_email: "请输入有效的电子邮箱地址。",
       err_invalid_token: "重置链接无效或已过期，请重新申请。",
-      err_wrong_password: "您输入的密码不正确。"
+      err_wrong_password: "您输入的密码不正确。",
+      orWord: "或",
+      err_google_invalid: "Google 登录失败，请重试，或使用电子邮箱和密码。",
+      err_google_not_configured: "Google 登录尚未开通，请使用电子邮箱和密码。",
+      err_google_mismatch: "该邮箱已关联另一个 Google 账户，请使用电子邮箱和密码。"
     },
     hi: {
       login: "लॉग इन करें", register: "पंजीकरण करें", logout: "लॉग आउट करें",
@@ -190,7 +202,11 @@
       err_generic: "कुछ गलत हो गया। कृपया फिर प्रयास करें।",
       err_invalid_email: "कृपया सही ईमेल पता दर्ज करें।",
       err_invalid_token: "यह रीसेट लिंक अमान्य है या समाप्त हो गया है। कृपया नया लिंक मांगें।",
-      err_wrong_password: "आपने जो पासवर्ड दर्ज किया वह गलत है।"
+      err_wrong_password: "आपने जो पासवर्ड दर्ज किया वह गलत है।",
+      orWord: "या",
+      err_google_invalid: "Google साइन-इन विफल रहा। कृपया फिर प्रयास करें या ईमेल और पासवर्ड का उपयोग करें।",
+      err_google_not_configured: "Google साइन-इन अभी उपलब्ध नहीं है। कृपया ईमेल और पासवर्ड का उपयोग करें।",
+      err_google_mismatch: "यह ईमेल पहले से किसी अन्य Google खाते से जुड़ा है। कृपया ईमेल और पासवर्ड का उपयोग करें।"
     },
     es: {
       login: "Iniciar sesión", register: "Registrarse", logout: "Cerrar sesión",
@@ -234,7 +250,11 @@
       err_generic: "Algo salió mal. Inténtelo de nuevo.",
       err_invalid_email: "Introduzca un correo electrónico válido.",
       err_invalid_token: "Este enlace no es válido o ha caducado. Solicite uno nuevo.",
-      err_wrong_password: "La contraseña introducida no es correcta."
+      err_wrong_password: "La contraseña introducida no es correcta.",
+      orWord: "o",
+      err_google_invalid: "No se pudo iniciar sesión con Google. Inténtelo de nuevo o use su correo y contraseña.",
+      err_google_not_configured: "El inicio de sesión con Google aún no está disponible. Use su correo y contraseña.",
+      err_google_mismatch: "Este correo ya está vinculado a otra cuenta de Google. Use su correo y contraseña."
     },
     fr: {
       login: "Se connecter", register: "S’inscrire", logout: "Se déconnecter",
@@ -278,7 +298,11 @@
       err_generic: "Une erreur s’est produite. Veuillez réessayer.",
       err_invalid_email: "Veuillez saisir une adresse e-mail valide.",
       err_invalid_token: "Ce lien est invalide ou expiré. Demandez-en un nouveau.",
-      err_wrong_password: "Le mot de passe saisi est incorrect."
+      err_wrong_password: "Le mot de passe saisi est incorrect.",
+      orWord: "ou",
+      err_google_invalid: "La connexion avec Google a échoué. Réessayez ou utilisez votre e-mail et votre mot de passe.",
+      err_google_not_configured: "La connexion avec Google n'est pas encore disponible. Utilisez votre e-mail et votre mot de passe.",
+      err_google_mismatch: "Cet e-mail est déjà lié à un autre compte Google. Utilisez votre e-mail et votre mot de passe."
     },
     ar: {
       login: "تسجيل الدخول", register: "إنشاء حساب", logout: "تسجيل الخروج",
@@ -322,7 +346,11 @@
       err_generic: "حدث خطأ ما. حاول مرة أخرى.",
       err_invalid_email: "أدخل بريداً إلكترونياً صحيحاً.",
       err_invalid_token: "رابط إعادة التعيين غير صالح أو منتهي الصلاحية. اطلب رابطاً جديداً.",
-      err_wrong_password: "كلمة المرور التي أدخلتها غير صحيحة."
+      err_wrong_password: "كلمة المرور التي أدخلتها غير صحيحة.",
+      orWord: "أو",
+      err_google_invalid: "فشل تسجيل الدخول عبر Google. يرجى المحاولة مرة أخرى أو استخدام البريد الإلكتروني وكلمة المرور.",
+      err_google_not_configured: "تسجيل الدخول عبر Google غير متاح بعد. يرجى استخدام البريد الإلكتروني وكلمة المرور.",
+      err_google_mismatch: "هذا البريد الإلكتروني مرتبط بالفعل بحساب Google آخر. يرجى استخدام البريد الإلكتروني وكلمة المرور."
     },
     bn: {
       login: "লগ ইন করুন", register: "নিবন্ধন করুন", logout: "লগ আউট করুন",
@@ -366,7 +394,11 @@
       err_generic: "কিছু ভুল হয়েছে। আবার চেষ্টা করুন।",
       err_invalid_email: "সঠিক ইমেল ঠিকানা লিখুন।",
       err_invalid_token: "রিসেট লিংকটি অবৈধ বা মেয়াদোত্তীর্ণ। নতুন লিংক চান।",
-      err_wrong_password: "আপনার দেওয়া পাসওয়ার্ড সঠিক নয়।"
+      err_wrong_password: "আপনার দেওয়া পাসওয়ার্ড সঠিক নয়।",
+      orWord: "অথবা",
+      err_google_invalid: "Google দিয়ে সাইন ইন ব্যর্থ হয়েছে। আবার চেষ্টা করুন অথবা ইমেল ও পাসওয়ার্ড ব্যবহার করুন।",
+      err_google_not_configured: "Google দিয়ে সাইন ইন এখনো চালু হয়নি। ইমেল ও পাসওয়ার্ড ব্যবহার করুন।",
+      err_google_mismatch: "এই ইমেলটি ইতিমধ্যে অন্য একটি Google অ্যাকাউন্টের সঙ্গে যুক্ত। ইমেল ও পাসওয়ার্ড ব্যবহার করুন।"
     },
     pt: {
       login: "Entrar", register: "Registar-se", logout: "Sair",
@@ -410,7 +442,11 @@
       err_generic: "Algo correu mal. Tente novamente.",
       err_invalid_email: "Introduza um e-mail válido.",
       err_invalid_token: "Esta ligação é inválida ou expirou. Peça uma nova.",
-      err_wrong_password: "A palavra-passe introduzida está incorreta."
+      err_wrong_password: "A palavra-passe introduzida está incorreta.",
+      orWord: "ou",
+      err_google_invalid: "Não foi possível entrar com o Google. Tente novamente ou use e-mail e senha.",
+      err_google_not_configured: "O login com o Google ainda não está disponível. Use e-mail e senha.",
+      err_google_mismatch: "Este e-mail já está vinculado a outra conta do Google. Use e-mail e senha."
     },
     ru: {
       login: "Войти", register: "Зарегистрироваться", logout: "Выйти",
@@ -454,7 +490,11 @@
       err_generic: "Что-то пошло не так. Попробуйте снова.",
       err_invalid_email: "Введите действительный адрес электронной почты.",
       err_invalid_token: "Ссылка недействительна или истекла. Запросите новую.",
-      err_wrong_password: "Введённый пароль неверен."
+      err_wrong_password: "Введённый пароль неверен.",
+      orWord: "или",
+      err_google_invalid: "Не удалось войти через Google. Попробуйте ещё раз или используйте электронную почту и пароль.",
+      err_google_not_configured: "Вход через Google пока недоступен. Используйте электронную почту и пароль.",
+      err_google_mismatch: "Эта электронная почта уже связана с другим аккаунтом Google. Используйте электронную почту и пароль."
     },
     ur: {
       login: "لاگ ان کریں", register: "رجسٹر کریں", logout: "لاگ آؤٹ کریں",
@@ -498,7 +538,11 @@
       err_generic: "کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔",
       err_invalid_email: "براہ کرم درست ای میل پتہ درج کریں۔",
       err_invalid_token: "یہ لنک غلط ہے یا اس کی میعاد ختم ہو گئی ہے۔ نیا لنک طلب کریں۔",
-      err_wrong_password: "آپ نے جو پاس ورڈ درج کیا وہ غلط ہے۔"
+      err_wrong_password: "آپ نے جو پاس ورڈ درج کیا وہ غلط ہے۔",
+      orWord: "یا",
+      err_google_invalid: "Google سے سائن ان ناکام رہا۔ دوبارہ کوشش کریں یا ای میل اور پاس ورڈ استعمال کریں۔",
+      err_google_not_configured: "Google سے سائن ان ابھی دستیاب نہیں ہے۔ ای میل اور پاس ورڈ استعمال کریں۔",
+      err_google_mismatch: "یہ ای میل پہلے ہی کسی دوسرے Google اکاؤنٹ سے منسلک ہے۔ ای میل اور پاس ورڈ استعمال کریں۔"
     },
     id: {
       login: "Masuk", register: "Daftar", logout: "Keluar",
@@ -542,7 +586,11 @@
       err_generic: "Terjadi kesalahan. Silakan coba lagi.",
       err_invalid_email: "Masukkan alamat email yang valid.",
       err_invalid_token: "Tautan ini tidak valid atau telah kedaluwarsa. Minta tautan baru.",
-      err_wrong_password: "Kata sandi yang Anda masukkan salah."
+      err_wrong_password: "Kata sandi yang Anda masukkan salah.",
+      orWord: "atau",
+      err_google_invalid: "Masuk dengan Google gagal. Silakan coba lagi atau gunakan email dan kata sandi.",
+      err_google_not_configured: "Masuk dengan Google belum tersedia. Silakan gunakan email dan kata sandi.",
+      err_google_mismatch: "Email ini sudah terhubung ke akun Google lain. Silakan gunakan email dan kata sandi."
     }
   };
 
@@ -826,6 +874,89 @@
     });
   }
 
+
+  /* ---------- Sign in with Google (Google Identity Services) ----------
+     The button renders only when the server reports a configured
+     client ID (action google_config); otherwise it stays hidden and
+     email/password is the only path. The ID token is verified
+     server-side; the browser never decides who the learner is. */
+  var googleConfigPromise = null;
+  var googleScriptPromise = null;
+  var googleInitClientId = null;
+  var googleMsgBox = null;
+  function loadGoogleConfig() {
+    if (!googleConfigPromise) {
+      googleConfigPromise = api({ action: "google_config" })
+        .then(function (j) {
+          var id = j && j.client_id;
+          return (typeof id === "string" &&
+            /^[A-Za-z0-9_-]+\.apps\.googleusercontent\.com$/.test(id))
+            ? id : null;
+        })
+        .catch(function () { return null; });
+    }
+    return googleConfigPromise;
+  }
+  function loadGoogleScript() {
+    if (!googleScriptPromise) {
+      googleScriptPromise = new Promise(function (resolve, reject) {
+        var s = document.createElement("script");
+        s.src = "https://accounts.google.com/gsi/client";
+        s.async = true;
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+    return googleScriptPromise;
+  }
+  function onGoogleCredential(resp) {
+    if (!resp || !resp.credential) {
+      showMsg(googleMsgBox, t("err_google_invalid"), "error");
+      return;
+    }
+    api({ action: "google_login", credential: resp.credential, lang: lang })
+      .then(afterAuth)
+      .catch(function (err) {
+        showMsg(googleMsgBox, errorText(err), "error");
+      });
+  }
+  function googleBlock() {
+    var wrap = el("div", "lfg-account-google");
+    wrap.hidden = true;
+    var btn = el("div", "lfg-account-google-btn");
+    wrap.appendChild(btn);
+    var divider = el("p", "lfg-account-or", t("orWord"));
+    divider.hidden = true;
+    loadGoogleConfig().then(function (clientId) {
+      if (!clientId || !wrap.isConnected) return;
+      return loadGoogleScript().then(function () {
+        if (!wrap.isConnected || !window.google || !google.accounts ||
+            !google.accounts.id) return;
+        if (googleInitClientId !== clientId) {
+          google.accounts.id.initialize({
+            client_id: clientId,
+            callback: onGoogleCredential,
+            ux_mode: "popup",
+            auto_select: false,
+            itp_support: true
+          });
+          googleInitClientId = clientId;
+        }
+        var w = Math.min(400, Math.max(240,
+          ((root && root.clientWidth) || 360) - 72));
+        google.accounts.id.renderButton(btn, {
+          type: "standard", theme: "outline", size: "large",
+          text: "signin_with", shape: "rectangular",
+          logo_alignment: "left", width: w, locale: lang
+        });
+        wrap.hidden = false;
+        divider.hidden = false;
+      });
+    }).catch(function () { /* GIS unavailable: email/password stays */ });
+    return [wrap, divider];
+  }
+
   /* ---------- logged-out views ---------- */
   function renderAuth(view, notice, noticeType) {
     if (!root) return;
@@ -850,6 +981,11 @@
     }
 
     var msg = msgBox();
+    googleMsgBox = msg;
+    if (view === "login" || view === "register") {
+      var gb = googleBlock();
+      add(card, gb[0], gb[1]);
+    }
     card.appendChild(msg);
     if (notice) showMsg(msg, notice, noticeType || "ok");
 
@@ -1122,8 +1258,8 @@
     var wForm = el("form", "lfg-account-form");
     var wCur = inp("password", "current", "current-password");
     var wNew = inp("password", "next", "new-password");
-    add(wForm, field(t("curPw"), wCur), field(t("newPw"), wNew),
-      submitBtn(t("changePw")));
+    if (account.pw_set !== false) wForm.appendChild(field(t("curPw"), wCur));
+    add(wForm, field(t("newPw"), wNew), submitBtn(t("changePw")));
     onSubmit(wForm, wMsg, function () {
       return api({
         action: "change_password", current: wCur.value, next: wNew.value
@@ -1145,12 +1281,14 @@
     var dCancel = actionBtn(t("cancel"));
     var dActions = el("p", "lfg-account-actions");
     add(dActions, submitBtn(t("delStep2"), "is-danger"), dCancel);
-    add(dForm, el("p", "lfg-account-warn", t("delWarn")),
-      field(t("password"), dPw), dActions);
+    dForm.appendChild(el("p", "lfg-account-warn", t("delWarn")));
+    if (account.pw_set !== false)
+      dForm.appendChild(field(t("password"), dPw));
+    dForm.appendChild(dActions);
     dStart.addEventListener("click", function () {
       dStart.hidden = true;
       dForm.hidden = false;
-      dPw.focus();
+      if (account.pw_set !== false) dPw.focus();
     });
     dCancel.addEventListener("click", function () {
       dForm.hidden = true;

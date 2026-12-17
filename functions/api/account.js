@@ -3,11 +3,13 @@
 // except "me" requires header X-LFG-Account: 1 (CSRF guard; the session
 // cookie is SameSite=Lax + HttpOnly + Secure). Account/session/reset
 // storage lives in _lib/account.js (KV binding CERT_REGISTRY).
-// Actions: register, login, logout, me, update_profile,
+// Actions: register, login, logout, me, google_config, google_login,
+// update_profile,
 // change_password, delete_account, forgot, reset, progress_save,
 // claim_cert. Passwords and tokens are never logged.
 import { json, registry, sha256Hex } from "../_lib/exam-common.js";
 import { rateOk } from "../_lib/academy-common.js";
+import { googleClientId, verifyGoogleIdToken } from "../_lib/google-auth.js";
 import {
   validEmail, today, normalizeEmail, emailKey, cleanName,
   validName, validLang, passwordError, normalizeName, publicAccount,
@@ -49,7 +51,7 @@ async function register(kv, request, body, env) {
   const acct = {
     id, name, email, salt: pw.salt, hash: pw.hash, iter: pw.iter,
     created: today(), lang, certs: [], progress: {}, attempts: [],
-    sessions: [],
+    sessions: [], pw_set: true,
   };
   const token = await createSession(kv, key, acct, env);
   await saveAccount(kv, key, acct);
@@ -72,6 +74,65 @@ async function login(kv, request, body, env) {
   }
   if (!(await verifyPassword(acct, body.password)))
     return err("invalid_credentials", 401);
+  const token = await createSession(kv, key, acct, env);
+  return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
+    sessionCookie(token));
+}
+
+// Public config for the dashboard: only the (public) Google client
+// ID, or null when GOOGLE_CLIENT_ID is not configured yet -- the
+// frontend then hides the Google button entirely.
+function googleConfig(env) {
+  return json({ client_id: googleClientId(env) });
+}
+
+// Sign in with Google: verify the ID token server-side, then sign in
+// to the existing account with the same verified email (linking the
+// Google subject id) or create a new account. Google-created
+// accounts get an unusable random password hash (pw_set: false) --
+// the learner can set a real password later, or keep using Google.
+async function googleLogin(kv, request, body, env) {
+  const clientId = googleClientId(env);
+  if (!clientId) return err("google_not_configured", 503);
+  if (!(await rateOk(kv, request, "acct-google-login", 30)))
+    return err("rate_limited", 429);
+  const claims = await verifyGoogleIdToken(body.credential, clientId);
+  if (!claims) return err("google_invalid", 401);
+  const email = normalizeEmail(claims.email);
+  if (!validEmail(email)) return err("google_invalid", 401);
+  let lang = "en";
+  if (body.lang != null) {
+    if (!validLang(body.lang)) return err("bad_lang");
+    lang = body.lang;
+  }
+  const key = await emailKey(email);
+  let acct = await loadAccount(kv, key);
+  if (acct) {
+    if (acct.google_sub && acct.google_sub !== claims.sub)
+      return err("google_mismatch", 409);
+    if (!acct.google_sub) {
+      acct.google_sub = claims.sub;
+      await saveAccount(kv, key, acct);
+    }
+  } else {
+    const id = await newAccountId(kv);
+    if (!id) return err("server_error", 500);
+    let name = cleanName(claims.name);
+    if (!validName(name)) name = cleanName(email.split("@")[0]);
+    if (!validName(name)) name = "Learner";
+    const pw = await newPasswordFields(newToken());
+    acct = {
+      id, name, email, salt: pw.salt, hash: pw.hash, iter: pw.iter,
+      created: today(), lang, certs: [], progress: {}, attempts: [],
+      sessions: [], pw_set: false, google_sub: claims.sub,
+    };
+    const token = await createSession(kv, key, acct, env);
+    await saveAccount(kv, key, acct);
+    await kv.put("acctid:" + id, key);
+    await kv.delete("acctdel:" + key);
+    return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
+      sessionCookie(token));
+  }
   const token = await createSession(kv, key, acct, env);
   return respond({ ok: true, logged_in: true, account: publicAccount(acct) }, 200,
     sessionCookie(token));
@@ -136,10 +197,14 @@ async function changePassword(kv, request, body, env) {
   if (!auth) return err("not_logged_in", 401);
   const pwErr = passwordError(body.next);
   if (pwErr) return err(pwErr);
-  if (!(await verifyPassword(auth.acct, body.current)))
+  // Google-created accounts have no password yet: setting the first
+  // one needs no current password (the session already proves who).
+  if (auth.acct.pw_set !== false &&
+      !(await verifyPassword(auth.acct, body.current)))
     return err("invalid_credentials", 401);
   const pw = await newPasswordFields(body.next);
   auth.acct.salt = pw.salt; auth.acct.hash = pw.hash; auth.acct.iter = pw.iter;
+  auth.acct.pw_set = true;
   auth.acct.pwv = (auth.acct.pwv || 0) + 1;
   await destroyOtherSessions(kv, auth.acct, null);
   const token = await createSession(kv, auth.key, auth.acct, env);
@@ -150,7 +215,8 @@ async function changePassword(kv, request, body, env) {
 async function deleteAccount(kv, request, body, env) {
   const auth = await getAccountInternal(kv, request, env);
   if (!auth) return err("not_logged_in", 401);
-  if (!(await verifyPassword(auth.acct, body.password)))
+  if (auth.acct.pw_set !== false &&
+      !(await verifyPassword(auth.acct, body.password)))
     return err("invalid_credentials", 401);
   const acct = auth.acct;
   // Certificates stay in the public registry; only the account linkage
@@ -220,6 +286,7 @@ async function reset(kv, request, body, env) {
   if (!acct) return err("invalid_token");
   const pw = await newPasswordFields(body.password);
   acct.salt = pw.salt; acct.hash = pw.hash; acct.iter = pw.iter;
+  acct.pw_set = true;
   acct.pwv = (acct.pwv || 0) + 1;
   await destroyOtherSessions(kv, acct, null);
   const token = await createSession(kv, rec.acct, acct, env);
@@ -318,13 +385,18 @@ export async function onRequestPost(context) {
     return err("bad_json");
   const action = String(body.action || "");
   // CSRF guard: every state-changing / credential action needs the
-  // custom header (a cross-site form cannot set it). "me" is read-only.
-  if (action !== "me" && request.headers.get("X-LFG-Account") !== "1")
+  // custom header (a cross-site form cannot set it). "me" and
+  // "google_config" are read-only (config returns only the public
+  // client ID, or null).
+  if (action !== "me" && action !== "google_config" &&
+      request.headers.get("X-LFG-Account") !== "1")
     return err("csrf", 403);
   try {
     switch (action) {
       case "register": return await register(kv, request, body, env);
       case "login": return await login(kv, request, body, env);
+      case "google_config": return googleConfig(env);
+      case "google_login": return await googleLogin(kv, request, body, env);
       case "logout": return await logout(kv, request, env);
       case "me": return await me(kv, request, env);
       case "update_profile": return await updateProfile(kv, request, body, env);
