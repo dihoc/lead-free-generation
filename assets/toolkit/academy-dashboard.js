@@ -74,7 +74,7 @@
       span.textContent = code + " ";
       var a = document.createElement("a");
       a.href = "/academy/badge/?code=" + encodeURIComponent(code);
-      a.textContent = "Badge";
+      a.textContent = (document.getElementById("lfg-dash-cert-form") || {getAttribute:function(){return null;}}).getAttribute("data-t-badge") || "Badge";
       li.appendChild(span); li.appendChild(a);
       certList.appendChild(li);
     });
@@ -94,13 +94,13 @@
             state.certs.push(code); save(state); renderCerts();
           }
           if (out) out.textContent = code + " — VALID · " + (j.programme || "") +
-            " · " + (j.date || "") + (j.expiry ? " · expiry " + j.expiry : "");
+            " · " + (j.date || "") + (j.expiry ? " · " + (form.getAttribute("data-t-expiry") || "expiry") + " " + j.expiry : "");
         } else if (out) {
           out.textContent = code + " — " + (j.status || "not valid").toUpperCase() +
-            ". Not added.";
+            ". " + (form.getAttribute("data-t-not-added") || "Not added.");
         }
       })
-      .catch(function () { if (out) out.textContent = "Network error. Please try again."; });
+      .catch(function () { if (out) out.textContent = form.getAttribute("data-t-network") || "Network error. Please try again."; });
   });
   var clear = document.getElementById("lfg-dash-clear");
   if (clear) clear.addEventListener("click", function () {
