@@ -7,6 +7,7 @@
 // submitted once only; explanations are not returned for the official exam.
 import { BANKS } from "../../_lib/exam-bank.js";
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
+import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -66,6 +67,7 @@ export async function onRequestPost(context) {
     expiry: expiry.toISOString().slice(0, 10), status: "valid",
   };
   await kv.put("cert:" + code, JSON.stringify(record));
+  await notifyCertificateIssued(env, kv, code, record);
   result.certificate = Object.assign({ code }, record);
   return json(result);
 }
