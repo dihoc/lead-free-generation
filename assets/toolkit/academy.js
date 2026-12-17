@@ -52,6 +52,11 @@
       fields[k].addEventListener("change", apply);
     }
   });
+  /* filter-enter-2026-12-17: Enter in the search box must not submit/reload */
+  var filterForm = document.getElementById("lfg-academy-filter");
+  if (filterForm) filterForm.addEventListener("submit", function (ev) {
+    ev.preventDefault(); apply();
+  });
   var reset = document.getElementById("lfg-academy-reset");
   if (reset) reset.addEventListener("click", function () {
     Object.keys(fields).forEach(function (k) { if (fields[k]) fields[k].value = ""; });
