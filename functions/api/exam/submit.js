@@ -5,8 +5,8 @@
 // issued online (Foundation); Educator/Coordinator need an evidence process
 // that is not open yet, so they are not self-selected. A sitting can be
 // submitted once only; explanations are not returned for the official exam.
-import { BANK } from "../../_lib/exam-bank.js";
-import { json, randomCodePart, registry } from "../../_lib/exam-common.js";
+import { BANKS } from "../../_lib/exam-bank.js";
+import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -22,6 +22,8 @@ export async function onRequestPost(context) {
   const sess = JSON.parse(raw);
   if (Date.now() > sess.deadline + 60000) return json({ error: "time_expired" }, 410);
 
+  const faculty = FACULTIES[sess.faculty] ? sess.faculty : "CHD";
+  const BANK = BANKS[faculty];
   const answers = (body && body.answers) || {};
   const byId = {};
   for (const q of BANK) byId[q.id] = q;
@@ -52,13 +54,16 @@ export async function onRequestPost(context) {
     String(now.getUTCDate()).padStart(2, "0");
   let code = null;
   for (let attempt = 0; attempt < 5 && !code; attempt++) {
-    const candidate = "LFG-EDU-" + ymd + "-FND-" + randomCodePart(8);
+    const candidate = "LFG-" + faculty + "-" + ymd + "-FND-" + randomCodePart(8);
     if (!(await kv.get("cert:" + candidate))) code = candidate;
   }
   if (!code) return json({ error: "code_collision" }, 500);
+  const expiry = new Date(now); expiry.setUTCFullYear(expiry.getUTCFullYear() + 3);
   const record = {
     name: sess.name, level: "Foundation", score,
-    date: now.toISOString().slice(0, 10), status: "valid",
+    faculty, programme: FACULTIES[faculty].name,
+    date: now.toISOString().slice(0, 10),
+    expiry: expiry.toISOString().slice(0, 10), status: "valid",
   };
   await kv.put("cert:" + code, JSON.stringify(record));
   result.certificate = Object.assign({ code }, record);

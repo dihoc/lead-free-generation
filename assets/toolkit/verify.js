@@ -35,7 +35,9 @@
         out.innerHTML = "<div role='status'><p><b>" + esc(T.verify_valid) + "</b></p><ul>" +
           "<li>" + esc(T.cert_code) + ": <b>" + esc(j.code) + "</b></li>" +
           "<li>" + esc(T.recipient) + ": <b>" + esc(j.name) + "</b></li>" +
+          (j.programme ? "<li>" + esc(j.faculty || "") + " — " + esc(j.programme) + "</li>" : "") +
           "<li>" + esc(T.level) + ": " + esc(j.level) + "</li>" +
+          (j.expiry ? "<li>Valid until: " + esc(j.expiry) + "</li>" : "") +
           "<li>" + esc(T.issue_date) + ": " + esc(j.date) + "</li>" +
           "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li></ul></div>";
       })

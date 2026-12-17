@@ -4,8 +4,8 @@
 // sitting in KV, and returns questions WITHOUT answers. Free; adults only;
 // the only personal data stored is the certificate name, kept in the
 // registry only if the candidate passes (shown when the code is verified).
-import { BANK } from "../../_lib/exam-bank.js";
-import { json, shuffle, randomToken, registry, sha256Hex } from "../../_lib/exam-common.js";
+import { BANKS } from "../../_lib/exam-bank.js";
+import { json, shuffle, randomToken, registry, sha256Hex, FACULTIES } from "../../_lib/exam-common.js";
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -19,10 +19,12 @@ export async function onRequestPost(context) {
     return json({ error: "bad_name" }, 400);
   }
   if (!body || body.honour !== true) return json({ error: "honour_required" }, 400);
+  const faculty = FACULTIES[body.faculty] ? body.faculty : "CHD";
+  const BANK = BANKS[faculty];
 
   // Light rate limit: at most 10 official sittings per IP per day.
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  const rlKey = "rl:" + (await sha256Hex(ip)).slice(0, 32);
+  const rlKey = "rl:" + faculty + ":" + (await sha256Hex(ip)).slice(0, 32);
   const rl = Number((await kv.get(rlKey)) || "0");
   if (rl >= 10) return json({ error: "rate_limited" }, 429);
   await kv.put(rlKey, String(rl + 1), { expirationTtl: 86400 });
@@ -48,7 +50,7 @@ export async function onRequestPost(context) {
   const token = randomToken();
   const deadline = Date.now() + 30 * 60000;
   await kv.put("sess:" + token, JSON.stringify({
-    name, qlang, perms, deadline, ids: questions.map((q) => q.id),
+    name, qlang, faculty, perms, deadline, ids: questions.map((q) => q.id),
   }), { expirationTtl: 2700 });
-  return json({ token, deadline, questions });
+  return json({ token, deadline, faculty, questions });
 }

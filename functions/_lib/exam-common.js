@@ -39,3 +39,6 @@ export async function sha256Hex(s) {
   const d = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
   return Array.from(new Uint8Array(d), (x) => x.toString(16).padStart(2, "0")).join("");
 }
+
+// Academy faculties (17/12/2026): code -> certificate programme.
+export const FACULTIES = {"CHD": {"name": "Child Health & Lead Poisoning Prevention", "accent": "#16283f"}, "EDU": {"name": "Community Education & Lead-Safe Schools", "accent": "#1e4d3a"}, "BAT": {"name": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "accent": "#3a3a3a"}, "WST": {"name": "Waste Management, EPR & Local Environmental Policy", "accent": "#5a3d1e"}, "GIS": {"name": "Data, GIS & Environmental Exposure Monitoring", "accent": "#0f4c4c"}, "RES": {"name": "Scientific Research, Writing & Evidence Communication", "accent": "#3d2b56"}, "NPO": {"name": "Nonprofit Leadership, Ethical Fundraising & Programme Management", "accent": "#5c1f2e"}};

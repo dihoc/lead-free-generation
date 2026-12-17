@@ -12,6 +12,12 @@
   var T = CFG.t, LANG = CFG.lang;
   var root = document.getElementById("lfg-exam");
   var bank = null, session = null, timer = null;
+  var FACULTY_NAMES = {"CHD": "Child Health & Lead Poisoning Prevention", "EDU": "Community Education & Lead-Safe Schools", "BAT": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "WST": "Waste Management, EPR & Local Environmental Policy", "GIS": "Data, GIS & Environmental Exposure Monitoring", "RES": "Scientific Research, Writing & Evidence Communication", "NPO": "Nonprofit Leadership, Ethical Fundraising & Programme Management"};
+  var FACULTY_ACCENTS = {"CHD": "#16283f", "EDU": "#1e4d3a", "BAT": "#3a3a3a", "WST": "#5a3d1e", "GIS": "#0f4c4c", "RES": "#3d2b56", "NPO": "#5c1f2e"};
+  function faculty() {
+    var el = document.getElementById("lfg-exam-faculty");
+    return el && FACULTY_NAMES[el.value] ? el.value : "CHD";
+  }
 
   function esc(s) {
     return String(s).replace(/[&<>"']/g, function (c) {
@@ -30,11 +36,14 @@
   }
 
   function loadBank() {
-    if (bank) return Promise.resolve(bank);
-    return fetch("/assets/toolkit/exam-questions.json").then(function (r) {
+    var fac = faculty();
+    if (bank && bank._fac === fac) return Promise.resolve(bank);
+    return fetch("/assets/toolkit/exam-practice.json").then(function (r) {
       if (!r.ok) throw new Error("bank");
       return r.json();
-    }).then(function (j) { bank = j.questions; return bank; });
+    }).then(function (j) {
+      bank = j.faculties[fac] || j.faculties.CHD; bank._fac = fac; return bank;
+    });
   }
 
   function pickMock() {
@@ -76,7 +85,7 @@
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        name: nameEl.value.trim(), qlang: qlangEl.value, honour: true
+        name: nameEl.value.trim(), qlang: qlangEl.value, honour: true, faculty: faculty()
       })
     }).then(function (r) {
       if (!r.ok) throw new Error("start");
@@ -222,7 +231,9 @@
       "<p class='lfg-cert-presented'>Presented to</p>" +
       "<p class='lfg-cert-name'>" + esc(cert.name) + "</p>" +
       "<p class='lfg-cert-body'>In recognition of successfully completing<br>" +
-      "the Lead-Free Generation education programme<br>and passing its online examination<br>" +
+      "the Lead-Free Generation Academy programme<br>" +
+      esc(cert.programme || "Child Health & Lead Poisoning Prevention") +
+      "<br>and passing its online examination<br>" +
       "at the <b>" + esc(cert.level) + "</b> level</p>" +
       "<p class='lfg-cert-meta'>Score&nbsp; " + cert.score + " / 100<br>" + esc(dateStr) + "</p>" +
       "<p class='lfg-cert-no'><b>Certificate No.:</b> " + esc(code) + "</p>" +
@@ -244,6 +255,10 @@
 
   var examForm = document.getElementById("lfg-exam-form");
   if (examForm) examForm.addEventListener("submit", function (ev) { ev.preventDefault(); });
+  var facParam = new URLSearchParams(location.search).get("faculty");
+  var facEl = document.getElementById("lfg-exam-faculty");
+  if (facEl && facParam && FACULTY_NAMES[facParam.toUpperCase()])
+    facEl.value = facParam.toUpperCase();
   var mockBtn = document.getElementById("lfg-start-mock");
   var offBtn = document.getElementById("lfg-start-official");
   if (mockBtn) mockBtn.addEventListener("click", startMock);
