@@ -12,8 +12,8 @@
   var T = CFG.t, LANG = CFG.lang;
   var root = document.getElementById("lfg-exam");
   var bank = null, session = null, timer = null;
-  var FACULTY_NAMES = {"CHD": "Child Health & Lead Poisoning Prevention", "EDU": "Community Education & Lead-Safe Schools", "BAT": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "WST": "Waste Management, EPR & Local Environmental Policy", "GIS": "Data, GIS & Environmental Exposure Monitoring", "RES": "Scientific Research, Writing & Evidence Communication", "NPO": "Nonprofit Leadership, Ethical Fundraising & Programme Management"};
-  var FACULTY_ACCENTS = {"CHD": "#16283f", "EDU": "#1e4d3a", "BAT": "#3a3a3a", "WST": "#5a3d1e", "GIS": "#0f4c4c", "RES": "#3d2b56", "NPO": "#5c1f2e"};
+  var FACULTY_NAMES = {"CHD": "Child Health & Lead Poisoning Prevention", "EDU": "Community Education & Lead-Safe Schools", "BAT": "Lead Battery Life Cycle, Safe Recycling & Occupational Safety", "WST": "Waste Management, EPR & Local Environmental Policy", "GIS": "Data, GIS & Environmental Exposure Monitoring", "RES": "Scientific Research, Writing & Evidence Communication", "NPO": "Nonprofit Leadership, Ethical Fundraising & Programme Management", "ESGF": "ESG Foundations", "SRGI": "Sustainability Reporting with GRI and ISSB", "GHG12": "Greenhouse Gas Inventory: Scope 1 and 2", "CCOI": "Carbon Credits and Offset Integrity", "CBAMX": "CBAM Compliance for Exporters"};
+  var FACULTY_ACCENTS = {"CHD": "#16283f", "EDU": "#1e4d3a", "BAT": "#3a3a3a", "WST": "#5a3d1e", "GIS": "#0f4c4c", "RES": "#3d2b56", "NPO": "#5c1f2e", "ESGF": "#14532d", "SRGI": "#14532d", "GHG12": "#7c2d12", "CCOI": "#7c2d12", "CBAMX": "#7c2d12"};
   function faculty() {
     var el = document.getElementById("lfg-exam-faculty");
     return el && FACULTY_NAMES[el.value] ? el.value : "CHD";

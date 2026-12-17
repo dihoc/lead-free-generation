@@ -6,8 +6,9 @@
 // that is not open yet, so they are not self-selected. A sitting can be
 // submitted once only; explanations are not returned for the official exam.
 import { BANKS } from "../../_lib/exam-bank.js";
+import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
 import { json, randomCodePart, registry, FACULTIES } from "../../_lib/exam-common.js";
-import { facultyCertTitle } from "../../_lib/programmes.js";
+import { facultyCertTitle, NAMED_PROGRAMMES, namedCertTitle } from "../../_lib/programmes.js";
 import { notifyCertificateIssued } from "../../_lib/cert-notify.js";
 
 export async function onRequestPost(context) {
@@ -24,8 +25,10 @@ export async function onRequestPost(context) {
   const sess = JSON.parse(raw);
   if (Date.now() > sess.deadline + 60000) return json({ error: "time_expired" }, 410);
 
-  const faculty = FACULTIES[sess.faculty] ? sess.faculty : "CHD";
-  const BANK = BANKS[faculty];
+  const programme = NAMED_PROGRAMMES[sess.programme] ? sess.programme : null;
+  const faculty = programme ? NAMED_PROGRAMMES[programme].faculty
+    : (FACULTIES[sess.faculty] ? sess.faculty : "CHD");
+  const BANK = programme ? PROG_BANKS[programme] : BANKS[faculty];
   const answers = (body && body.answers) || {};
   const byId = {};
   for (const q of BANK) byId[q.id] = q;
@@ -56,20 +59,24 @@ export async function onRequestPost(context) {
     String(now.getUTCDate()).padStart(2, "0");
   let code = null;
   for (let attempt = 0; attempt < 5 && !code; attempt++) {
-    const candidate = "LFG-" + faculty + "-" + ymd + "-FND-" + randomCodePart(8);
+    const candidate = programme
+      ? "LFG-" + faculty + "-" + programme + "-" + ymd + "-FND-" + randomCodePart(8)
+      : "LFG-" + faculty + "-" + ymd + "-FND-" + randomCodePart(8);
     if (!(await kv.get("cert:" + candidate))) code = candidate;
   }
   if (!code) return json({ error: "code_collision" }, 500);
   const expiry = new Date(now); expiry.setUTCFullYear(expiry.getUTCFullYear() + 3);
   const record = {
-    name: sess.name, kind: "faculty", level: "Foundation",
-    level_slug: "foundation", score,
-    faculty, programme: FACULTIES[faculty].name,
-    cert_title: facultyCertTitle(faculty, "foundation"),
-    accent: FACULTIES[faculty].accent,
+    name: sess.name, kind: programme ? "programme" : "faculty",
+    level: "Foundation", level_slug: "foundation", score,
+    faculty, programme_code: programme,
+    programme: programme ? NAMED_PROGRAMMES[programme].name : FACULTIES[faculty].name,
+    cert_title: programme ? namedCertTitle(programme)
+      : facultyCertTitle(faculty, "foundation"),
+    accent: programme ? NAMED_PROGRAMMES[programme].accent : FACULTIES[faculty].accent,
     basis: "Completing the Lead-Free Generation Academy programme " +
-      FACULTIES[faculty].name + " (" + faculty +
-      " faculty) and passing its online examination at the Foundation level",
+      (programme ? NAMED_PROGRAMMES[programme].name : FACULTIES[faculty].name) +
+      " (" + faculty + " faculty) and passing its online examination at the Foundation level",
     date: now.toISOString().slice(0, 10),
     expiry: expiry.toISOString().slice(0, 10), status: "valid",
   };

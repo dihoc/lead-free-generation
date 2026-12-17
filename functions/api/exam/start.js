@@ -5,6 +5,8 @@
 // the only personal data stored is the certificate name, kept in the
 // registry only if the candidate passes (shown when the code is verified).
 import { BANKS } from "../../_lib/exam-bank.js";
+import { PROG_BANKS } from "../../_lib/esg-carbon-bank.js";
+import { NAMED_PROGRAMMES } from "../../_lib/programmes.js";
 import { json, shuffle, randomToken, registry, FACULTIES } from "../../_lib/exam-common.js";
 import { attemptGate } from "../../_lib/assessment.js";
 
@@ -20,13 +22,15 @@ export async function onRequestPost(context) {
     return json({ error: "bad_name" }, 400);
   }
   if (!body || body.honour !== true) return json({ error: "honour_required" }, 400);
-  if (!FACULTIES[body.faculty]) return json({ error: "bad_faculty" }, 400);
-  const faculty = body.faculty;
-  const BANK = BANKS[faculty];
+  const programme = NAMED_PROGRAMMES[body.faculty] ? body.faculty : null;
+  if (!programme && !FACULTIES[body.faculty]) return json({ error: "bad_faculty" }, 400);
+  const faculty = programme ? NAMED_PROGRAMMES[programme].faculty : body.faculty;
+  const BANK = programme ? PROG_BANKS[programme] : BANKS[faculty];
+  if (!BANK) return json({ error: "bad_faculty" }, 400);
 
   // Regulations attempt rule: max 3 official attempts per faculty in
   // 30 days, at least 7 days apart (per candidate name + IP).
-  const gate = await attemptGate(kv, request, "foundation:" + faculty, name);
+  const gate = await attemptGate(kv, request, "foundation:" + (programme || faculty), name);
   if (!gate.ok) return json({ error: gate.error }, 429);
 
   const picked = [];
@@ -50,7 +54,7 @@ export async function onRequestPost(context) {
   const token = randomToken();
   const deadline = Date.now() + 30 * 60000;
   await kv.put("sess:" + token, JSON.stringify({
-    name, qlang, faculty, perms, deadline, ids: questions.map((q) => q.id),
+    name, qlang, faculty, programme, perms, deadline, ids: questions.map((q) => q.id),
   }), { expirationTtl: 2700 });
-  return json({ token, deadline, faculty, questions });
+  return json({ token, deadline, faculty, programme, questions });
 }

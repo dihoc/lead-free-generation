@@ -11,7 +11,23 @@ export const FACULTIES = {
   GIS: { name: "Data, GIS & Environmental Exposure Monitoring", accent: "#0f4c4c" },
   RES: { name: "Scientific Research, Writing & Evidence Communication", accent: "#3d2b56" },
   NPO: { name: "Nonprofit Leadership, Ethical Fundraising & Programme Management", accent: "#5c1f2e" },
+  ESG: { name: "ESG, Sustainability Reporting & Climate Governance", accent: "#14532d" },
+  CAR: { name: "Carbon, Climate & Energy", accent: "#7c2d12" },
 };
+
+// Named Foundation programmes (ESG/Carbon wave 1): own bank, own
+// certificate title, own code segment. Never a generic title.
+export const NAMED_PROGRAMMES = {
+  ESGF: { faculty: "ESG", name: "ESG Foundations", accent: "#14532d" },
+  SRGI: { faculty: "ESG", name: "Sustainability Reporting with GRI and ISSB", accent: "#14532d" },
+  GHG12: { faculty: "CAR", name: "Greenhouse Gas Inventory: Scope 1 and 2", accent: "#7c2d12" },
+  CCOI: { faculty: "CAR", name: "Carbon Credits and Offset Integrity", accent: "#7c2d12" },
+  CBAMX: { faculty: "CAR", name: "CBAM Compliance for Exporters", accent: "#7c2d12" },
+};
+export function namedCertTitle(code) {
+  return "Certificate in " + NAMED_PROGRAMMES[code].name;
+}
+
 
 // level slug -> code segment, display level, validity years, previous level
 export const LEVELS = {
@@ -76,8 +92,10 @@ export function trackCertTitle(code) {
 const FAC = Object.keys(FACULTIES).join("|");
 const PWY = Object.keys(PATHWAYS).join("|");
 const TRK = Object.keys(TRACKS).join("|");
+const NAMED = Object.keys(NAMED_PROGRAMMES).join("|");
 export const CERT_RE = new RegExp(
   "^LFG-(?:(?:" + FAC + ")-\\d{8}-(?:FND|PRC|COO|TRA|ADV)" +
+  "|(?:ESG|CAR)-(?:" + NAMED + ")-\\d{8}-FND" +
   "|(?:" + PWY + ")-\\d{8}-PWY" +
   "|(?:" + TRK + ")-\\d{8}-TRK)-[A-Z2-9]{8}$");
 export const FOUNDATION_RE = new RegExp(
@@ -85,6 +103,9 @@ export const FOUNDATION_RE = new RegExp(
 
 // Parse a certificate code into {kind, programmeCode, levelSlug} or null.
 export function parseCode(code) {
+  const nm = /^LFG-(ESG|CAR)-([A-Z0-9]+)-\d{8}-FND-[A-Z2-9]{8}$/.exec(code || "");
+  if (nm && CERT_RE.test(code))
+    return { kind: "programme", programmeCode: nm[2], faculty: nm[1], levelSlug: "foundation" };
   const m = /^LFG-([A-Z]{3})-\d{8}-([A-Z]{3})-[A-Z2-9]{8}$/.exec(code || "");
   if (!m || !CERT_RE.test(code)) return null;
   const [, pc, lc] = m;
@@ -100,6 +121,7 @@ export function certTitleFor(record, code) {
   if (record && record.cert_title) return record.cert_title;
   const p = parseCode(code || (record && record.code) || "");
   if (!p) return "Lead-Free Generation Academy Certificate";
+  if (p.kind === "programme") return namedCertTitle(p.programmeCode);
   if (p.kind === "pathway") return pathwayCertTitle(p.programmeCode);
   if (p.kind === "track") return trackCertTitle(p.programmeCode);
   if (!record || !record.faculty || !record.programme)
@@ -112,7 +134,8 @@ export function accentFor(record, code) {
   const p = parseCode(code || "");
   if (!p) return "#16283f";
   const table = p.kind === "pathway" ? PATHWAYS
-    : p.kind === "track" ? TRACKS : FACULTIES;
+    : p.kind === "track" ? TRACKS
+    : p.kind === "programme" ? NAMED_PROGRAMMES : FACULTIES;
   return (table[p.programmeCode] || {}).accent || "#16283f";
 }
 
