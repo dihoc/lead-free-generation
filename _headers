@@ -251,3 +251,195 @@
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   ! Cross-Origin-Embedder-Policy
 
+/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/zh/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/zh/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/zh/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/zh/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/hi/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/hi/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/hi/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/hi/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/es/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/es/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/es/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/es/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/fr/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/fr/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/fr/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/fr/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/ar/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/ar/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/ar/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/ar/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/bn/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/bn/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/bn/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/bn/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/pt/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/pt/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/pt/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/pt/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/ru/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/ru/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/ru/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/ru/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/ur/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/ur/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/ur/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/ur/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/id/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/id/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/id/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/id/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
+/vi/feed.xml
+  ! Content-Type
+  Content-Type: application/rss+xml; charset=utf-8
+
+/vi/atom.xml
+  ! Content-Type
+  Content-Type: application/atom+xml; charset=utf-8
+
+/vi/feed.json
+  ! Content-Type
+  Content-Type: application/feed+json; charset=utf-8
+
+/vi/opensearch.xml
+  ! Content-Type
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+
