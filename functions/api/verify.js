@@ -5,6 +5,9 @@
 // is in the registry; invented codes are rejected. Revoked, suspended
 // and expired records report their status. Legacy pre-Academy records
 // verify as legacy, never as a faculty award.
+// Public lookup never returns the examination score (18/12/2026):
+// valid/name/programme/level/dates/status only. The score stays
+// in the registry record and the holder's own notification.
 import { json, registry } from "../_lib/exam-common.js";
 import { CERT_RE, parseCode, certTitleFor, accentFor } from "../_lib/programmes.js";
 
@@ -23,7 +26,7 @@ export async function onRequestGet(context) {
   const parsed = parseCode(code);
   const base = {
     code, name: r.name, kind: r.kind || parsed.kind,
-    level: r.level || null, score: r.score != null ? r.score : null,
+    level: r.level || null,
     date: r.date, faculty: r.faculty || null,
     pathway: r.pathway || null, track: r.track || null,
     programme: r.programme || null,

@@ -59,7 +59,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Press](https://leadfreegeneration.org/press/): press room — contact with a two-working-day reply aim, fact sheet (txt/docx/pdf), data graphics, founder photo and 50/100-word biographies, logo downloads including print-size PNGs, press FAQ, published figures by area, two guides for journalists (how the 815 million figure is calculated; reporting on informal battery recycling without blaming the recyclers; full text English and Vietnamese), and articles newspapers may republish free under CC BY 4.0. Press coverage so far: none yet.
 - [Articles for republication](https://leadfreegeneration.org/press/republish/): ten ready-to-publish articles on childhood lead poisoning, plus a technology explainer and a background briefing for journalists, free for newspapers to republish under CC BY 4.0 with attribution; plain-text downloads in English, ten also in Vietnamese.
 - [Search](https://leadfreegeneration.org/search/): search every page and article on this site.
-- [Donate](https://leadfreegeneration.org/donate/): we cannot accept donations yet — no registered legal entity, no bank account, no charitable status.
+- [Funding discussion](https://leadfreegeneration.org/donate/): funding discussion only — we cannot accept donations or any money yet; no registered legal entity, no bank account, no charitable status.
 - [Financials](https://leadfreegeneration.org/financials/): no grants or income received yet; expenditure not yet published or independently accounted for; no audit yet.
 - [People](https://leadfreegeneration.org/about/team/): the founder, and the roles still to be appointed.
 - [Careers](https://leadfreegeneration.org/careers/): recruitment open for 24 volunteer collaborator roles with project-based stipends (10 core, 14 reserve); no fixed salary promised before funding is approved.
@@ -85,7 +85,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Online examination and certificate](https://leadfreegeneration.org/learn/exam/): Free mock exam and the Academy's 30-question online examination with certificate. Pass with at least 80% and every safety question correct.
 - [Free toolkit](https://leadfreegeneration.org/toolkit/): Free CC BY 4.0 packs for local government, schools, press, families and small workshops. Children and environment at the centre; education the main pillar.
 - [Lead-Free Schools](https://leadfreegeneration.org/toolkit/schools/): Free self-download school pack: four pupil sessions, teacher and parent materials, hard safeguarding gate. No school is a partner yet.
-- [Verify a certificate](https://leadfreegeneration.org/verify/): Verify a Lead-Free Generation education certificate number in the organisation registry: registered name, level, score and date.
+- [Verify a certificate](https://leadfreegeneration.org/verify/): Verify a Lead-Free Generation education certificate number in the organisation registry: registered name, programme, level and date; the examination score is not shown on public lookup.
 - [Province toolkit](https://leadfreegeneration.org/where-we-work/province-toolkit/): Three-tier province toolkit with selection scoring criteria. Tier 1 is open and free now; no province is a partner yet. A province does not need to wait for us.
 
 ## Other language versions

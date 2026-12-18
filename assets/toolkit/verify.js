@@ -27,7 +27,6 @@
       "<li>" + esc(T.issue_date) + ": " + esc(j.date) + "</li>" +
       "<li>Valid until: " + esc(j.expiry || "no expiry — completion record") + "</li>" +
       (j.revoked && j.revoked_date ? "<li>Revoked: " + esc(j.revoked_date) + "</li>" : "") +
-      (j.score != null ? "<li>" + esc(T.your_score.replace("{score}", j.score)) + "</li>" : "") +
       "</ul></div>";
   }
   function run() {
