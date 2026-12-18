@@ -94,7 +94,7 @@ The method, not the machine circuit, is shared with country partners — the mac
 
 ## Complete URL list
 
-Every indexable page on this site, in every language, plus every article. Utility pages (search, sitemap listing, certificate verification, Academy dashboard and badge) are noindex and are not listed here:
+Every indexable page on this site, in every language, plus every article. Utility pages (search, sitemap listing, certificate verification, Academy dashboard and badge) are noindex and are not included in the complete URL list below:
 - https://leadfreegeneration.org/
 - https://leadfreegeneration.org/zh/
 - https://leadfreegeneration.org/hi/
