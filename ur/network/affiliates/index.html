@@ -146,18 +146,18 @@
 <p>یہ فارم بھیجنا درخواست ہے، منظوری نہیں۔ سسٹم AFF- سے شروع کوڈ دیتا ہے؛ نیچے حیثیت دیکھنے کے لیے اسے رکھیں۔ ہم اوپر کی شرائط پر درخواست جانچتے ہیں اور آپ کے رابطہ شخص سے رابطہ کرتے ہیں۔</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
 <p><label>تنظیم کا نام<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
-<label>درجہ<br><select name="tier"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
+<label>درجہ<br><select name="tier" autocomplete="off"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
 <p><label>ملک<br><input name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
 <label>رابطہ شخص (پورا نام)<br><input name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
 <p><label>رابطہ ای میل (تنظیم کا)<br><input name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
 <label>تنظیم کی ویب سائٹ<br><input name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>کام کا شعبہ<br><input name="field" required autocapitalize="words" spellcheck="false"></label></p>
-<p><label>ظاہر کرنے کے قابل مفاد ٹکراؤ (سیسہ صنعت فنڈنگ، حصص، معاہدے، سیاسی تعلقات؛ نہ ہو تو 'کوئی نہیں' لکھیں)<br><textarea name="conflicts" rows="3" maxlength="2000" required></textarea></label></p>
-<p><label>صرف Industry: آپ کی سیسہ و بیٹری سرگرمیاں اور لائسنس (دوسرے درجے خالی چھوڑیں)<br><textarea name="industry_activity" rows="3" maxlength="2000"></textarea></label></p>
-<p><label>صرف Industry: مراحل سمیت قابلِ پیمائش سیسہ تحفظ روڈ میپ (دوسرے درجے خالی چھوڑیں)<br><textarea name="industry_plan" rows="3" maxlength="2000"></textarea></label></p>
+<p><label>ظاہر کرنے کے قابل مفاد ٹکراؤ (سیسہ صنعت فنڈنگ، حصص، معاہدے، سیاسی تعلقات؛ نہ ہو تو 'کوئی نہیں' لکھیں)<br><textarea name="conflicts" rows="3" maxlength="2000" required autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
+<p><label>صرف Industry: آپ کی سیسہ و بیٹری سرگرمیاں اور لائسنس (دوسرے درجے خالی چھوڑیں)<br><textarea name="industry_activity" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
+<p><label>صرف Industry: مراحل سمیت قابلِ پیمائش سیسہ تحفظ روڈ میپ (دوسرے درجے خالی چھوڑیں)<br><textarea name="industry_plan" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label><input type="checkbox" name="public_consent"> منظوری پر ہم عوامی رجسٹر میں تنظیم کا نام، درجہ، ملک اور کام کا شعبہ شائع کرنے پر رضامند ہیں۔ رابطہ ای میل شائع نہیں ہوگا۔</label></p>
 <p><label><input type="checkbox" name="attest" required> میں اس تنظیم کے لیے درخواست دینے کا مجاز ہوں، معلومات درست ہیں، ہم اوپر کے عہد قبول کرتے ہیں، اور اس فارم میں بچوں یا دوسروں کے نام، تصاویر یا ذاتی معلومات نہیں ہیں۔</label></p>
-<p><label>پسندیدہ زبان<br><select name="language"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur" selected>اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
+<p><label>پسندیدہ زبان<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur" selected>اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p hidden><label>تنظیم کی ویب سائٹ <input name="website_hp" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">درخواست بھیجیں</button></p>
 <p data-form-result hidden aria-live="polite"></p>
