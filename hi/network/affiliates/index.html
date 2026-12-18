@@ -145,13 +145,13 @@
 <h2>कार्यक्रम सहयोगी संगठन बनने हेतु आवेदन</h2>
 <p>यह फ़ॉर्म भेजना आवेदन है, स्वीकृति नहीं। सिस्टम AFF- से शुरू कोड देता है; नीचे स्थिति देखने के लिए उसे रखें। हम उपरोक्त शर्तों पर आवेदन जाँचते हैं और आपके संपर्क व्यक्ति से संपर्क करते हैं।</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>संगठन का नाम<br><input name="org" required autocomplete="organization"></label>
+<p><label>संगठन का नाम<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
 <label>श्रेणी<br><select name="tier"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>देश<br><input name="country" required autocomplete="country-name"></label>
-<label>संपर्क व्यक्ति (पूरा नाम)<br><input name="contact_name" required autocomplete="name"></label></p>
-<p><label>संपर्क ईमेल (संगठन का)<br><input name="contact_email" type="email" required autocomplete="email"></label>
-<label>संगठन वेबसाइट<br><input name="website" type="url" autocomplete="url" placeholder="https://"></label></p>
-<p><label>कार्य-क्षेत्र<br><input name="field" required></label></p>
+<p><label>देश<br><input name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
+<label>संपर्क व्यक्ति (पूरा नाम)<br><input name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>संपर्क ईमेल (संगठन का)<br><input name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
+<label>संगठन वेबसाइट<br><input name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>कार्य-क्षेत्र<br><input name="field" required autocapitalize="words" spellcheck="false"></label></p>
 <p><label>घोषित करने योग्य हित-टकराव (सीसा उद्योग धन, शेयर, अनुबंध, राजनीतिक संबंध; न हो तो 'कोई नहीं' लिखें)<br><textarea name="conflicts" rows="3" maxlength="2000" required></textarea></label></p>
 <p><label>केवल Industry: आपकी सीसा व बैटरी गतिविधियाँ और लाइसेंस (अन्य श्रेणियाँ खाली छोड़ें)<br><textarea name="industry_activity" rows="3" maxlength="2000"></textarea></label></p>
 <p><label>केवल Industry: लक्ष्यों सहित मापने योग्य सीसा-सुरक्षा योजना (अन्य श्रेणियाँ खाली छोड़ें)<br><textarea name="industry_plan" rows="3" maxlength="2000"></textarea></label></p>
@@ -163,7 +163,7 @@
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>आपका आवेदन कोड<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX"></label>
+<p><label>आपका आवेदन कोड<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">स्थिति जाँचें</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

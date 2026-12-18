@@ -145,13 +145,13 @@
 <h2>Demander à devenir organisation affiliée au programme</h2>
 <p>Envoyer ce formulaire est une demande, pas une approbation. Le système émet un code commençant par AFF- ; conservez-le pour suivre votre statut ci-dessous. Nous examinons les demandes selon les conditions ci-dessus et contactons votre personne de contact.</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>Nom de l'organisation<br><input name="org" required autocomplete="organization"></label>
+<p><label>Nom de l'organisation<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
 <label>Catégorie<br><select name="tier"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>Pays<br><input name="country" required autocomplete="country-name"></label>
-<label>Personne de contact (nom complet)<br><input name="contact_name" required autocomplete="name"></label></p>
-<p><label>Courriel de contact (institutionnel)<br><input name="contact_email" type="email" required autocomplete="email"></label>
-<label>Site web de l'organisation<br><input name="website" type="url" autocomplete="url" placeholder="https://"></label></p>
-<p><label>Domaine de travail<br><input name="field" required></label></p>
+<p><label>Pays<br><input name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
+<label>Personne de contact (nom complet)<br><input name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>Courriel de contact (institutionnel)<br><input name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
+<label>Site web de l'organisation<br><input name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Domaine de travail<br><input name="field" required autocapitalize="words" spellcheck="false"></label></p>
 <p><label>Conflits d'intérêts à déclarer (financement de l'industrie du plomb, participations, contrats, relations politiques ; écrivez « aucun » le cas échéant)<br><textarea name="conflicts" rows="3" maxlength="2000" required></textarea></label></p>
 <p><label>Industry uniquement : activités plomb et batteries et licences (autres catégories : laisser vide)<br><textarea name="industry_activity" rows="3" maxlength="2000"></textarea></label></p>
 <p><label>Industry uniquement : feuille de route mesurable de sécurité face au plomb avec étapes (autres catégories : laisser vide)<br><textarea name="industry_plan" rows="3" maxlength="2000"></textarea></label></p>
@@ -163,7 +163,7 @@
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>Votre code de demande<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX"></label>
+<p><label>Votre code de demande<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Vérifier le statut</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

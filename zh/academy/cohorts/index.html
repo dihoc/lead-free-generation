@@ -128,18 +128,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>姓名<br><input name="name" required autocomplete="name"></label>
-<label>电子邮件<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>姓名<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>电子邮件<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>学院<br><select name="faculty"><option value="CHD">CHD — 儿童健康与铅中毒预防</option><option value="EDU">EDU — 社区教育与铅安全学校</option><option value="BAT">BAT — 铅电池生命周期、安全回收与职业安全</option><option value="WST">WST — 废物管理、EPR 与地方环境政策</option><option value="GIS">GIS — 数据、GIS 与环境暴露监测</option><option value="RES">RES — 科学研究、写作与证据传播</option><option value="NPO">NPO — 非营利领导、伦理筹款与项目管理</option></select></label>
 <label>首选语言<br><select name="language"><option value="en">English</option><option value="zh" selected>中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>您的身份<br><select name="audience"><option value="teachers">教师与学校</option><option value="parents">家长与家庭</option><option value="officials">官员</option><option value="enterprises">企业与劳动者</option><option value="researchers">研究者与学生</option><option value="community">社区与非政府组织</option></select></label></p>
-<p><label>组织推荐码（可选）<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label></p>
+<p><label>组织推荐码（可选）<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
 <p><label><input type="checkbox" name="attest" required> 我确认已满18岁，且内容不含儿童或其他人的姓名、照片或个人数据。</label></p><p hidden><label>网站 <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">提交</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>您的申请/登记编号<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX"></label>
+<p><label>您的申请/登记编号<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">查询状态</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -149,8 +149,8 @@
 <h2>Academy Live · 社区 · 大使</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>我想<br><select name="kind"><option value="topic">提议 Academy Live 主题</option><option value="notify">通知我 Academy Live 活动</option><option value="community">加入学院社区</option><option value="ambassador">成为社区大使</option></select></label></p>
-<p><label>姓名<br><input name="name" required autocomplete="name"></label>
-<label>电子邮件<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>姓名<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>电子邮件<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>学院<br><select name="faculty"><option value="CHD">CHD — 儿童健康与铅中毒预防</option><option value="EDU">EDU — 社区教育与铅安全学校</option><option value="BAT">BAT — 铅电池生命周期、安全回收与职业安全</option><option value="WST">WST — 废物管理、EPR 与地方环境政策</option><option value="GIS">GIS — 数据、GIS 与环境暴露监测</option><option value="RES">RES — 科学研究、写作与证据传播</option><option value="NPO">NPO — 非营利领导、伦理筹款与项目管理</option></select></label>
 <label>首选语言<br><select name="language"><option value="en">English</option><option value="zh" selected>中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>主题或问题<br><textarea name="topic" rows="4" maxlength="1000"></textarea></label></p>
@@ -161,13 +161,13 @@
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>组织名称<br><input name="org" required autocomplete="organization"></label>
-<label>电子邮件<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>组织名称<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<label>电子邮件<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">提交</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>推荐码<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label>
+<p><label>推荐码<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">查询状态</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

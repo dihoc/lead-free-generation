@@ -127,7 +127,7 @@
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge" data-t-cert="证书" data-t-valid-until="有效期至" data-t-verify="在登记册中验证" data-t-share="分享到 LinkedIn" data-t-copy="复制分享文本" data-t-copied="已复制" data-t-no-badge="此编号不颁发徽章。" data-t-network="网络错误。请重试。">
 <form id="lfg-badge-form" method="get" action="/api/academy/badge">
-<p><label>证书编号<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX"></label>
+<p><label>证书编号<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">显示徽章</button></p>
 </form>
 <div id="lfg-badge-result" aria-live="polite"></div>

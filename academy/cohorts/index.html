@@ -127,18 +127,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>Full name<br><input name="name" required autocomplete="name"></label>
-<label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>Full name<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>Email<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculty<br><select name="faculty"><option value="CHD">CHD — Child Health &amp; Lead Poisoning Prevention</option><option value="EDU">EDU — Community Education &amp; Lead-Safe Schools</option><option value="BAT">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</option><option value="WST">WST — Waste Management, EPR &amp; Local Environmental Policy</option><option value="GIS">GIS — Data, GIS &amp; Environmental Exposure Monitoring</option><option value="RES">RES — Scientific Research, Writing &amp; Evidence Communication</option><option value="NPO">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</option></select></label>
 <label>Preferred language<br><select name="language"><option value="en" selected>English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>Who you are<br><select name="audience"><option value="teachers">Teachers & schools</option><option value="parents">Parents & families</option><option value="officials">Officials</option><option value="enterprises">Enterprises & workers</option><option value="researchers">Researchers & students</option><option value="community">Community & NGOs</option></select></label></p>
-<p><label>Organisation referral code (optional)<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label></p>
+<p><label>Organisation referral code (optional)<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
 <p><label><input type="checkbox" name="attest" required> I confirm I am 18 or older and this contains no child names, photos or personal data of others.</label></p><p hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">Submit</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>Your application / registration code<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX"></label>
+<p><label>Your application / registration code<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Check status</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -148,8 +148,8 @@
 <h2>Academy Live · Community · Ambassador</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>I want to<br><select name="kind"><option value="topic">Propose an Academy Live topic</option><option value="notify">Notify me about Academy Live sessions</option><option value="community">Join a faculty community</option><option value="ambassador">Become a community ambassador</option></select></label></p>
-<p><label>Full name<br><input name="name" required autocomplete="name"></label>
-<label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>Full name<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>Email<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculty<br><select name="faculty"><option value="CHD">CHD — Child Health &amp; Lead Poisoning Prevention</option><option value="EDU">EDU — Community Education &amp; Lead-Safe Schools</option><option value="BAT">BAT — Lead Battery Life Cycle, Safe Recycling &amp; Occupational Safety</option><option value="WST">WST — Waste Management, EPR &amp; Local Environmental Policy</option><option value="GIS">GIS — Data, GIS &amp; Environmental Exposure Monitoring</option><option value="RES">RES — Scientific Research, Writing &amp; Evidence Communication</option><option value="NPO">NPO — Nonprofit Leadership, Ethical Fundraising &amp; Programme Management</option></select></label>
 <label>Preferred language<br><select name="language"><option value="en" selected>English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>Topic or question<br><textarea name="topic" rows="4" maxlength="1000"></textarea></label></p>
@@ -160,13 +160,13 @@
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>Organisation name<br><input name="org" required autocomplete="organization"></label>
-<label>Email<br><input name="email" type="email" required autocomplete="email"></label></p>
+<p><label>Organisation name<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<label>Email<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">Submit</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>Referral code<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX"></label>
+<p><label>Referral code<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Check status</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
