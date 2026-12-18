@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ru">
   <title>Lead-Free Generation Organization — Обновления</title>
   <subtitle>Не допускать свинец в кровь детей</subtitle>
-  <link href="https://leadfreegeneration.org/ru/updates/" />
+  <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/" />
   <link href="https://leadfreegeneration.org/ru/atom.xml" rel="self" type="application/atom+xml" />
   <id>https://leadfreegeneration.org/ru/atom.xml</id>
   <updated>2026-12-18T00:00:00+00:00</updated>
@@ -13,7 +13,7 @@
   <logo>https://leadfreegeneration.org/assets/icon-512.png?v=shield-green-20261217</logo>
   <entry>
     <title>Что означает Keeping Lead Out of Children&#x27;s Blood?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-does-keeping-lead-out-of-childrens-blood-mean/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-does-keeping-lead-out-of-childrens-blood-mean/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-does-keeping-lead-out-of-childrens-blood-mean/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -24,7 +24,7 @@
   </entry>
   <entry>
     <title>Как школы могут защитить детей от свинца?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-can-schools-protect-children-from-lead/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-schools-protect-children-from-lead/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-can-schools-protect-children-from-lead/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -35,7 +35,7 @@
   </entry>
   <entry>
     <title>В чём разница между переработкой свинца и регенерацией аккумуляторов?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-lead-recycling-and-battery-regeneration/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-lead-recycling-and-battery-regeneration/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-lead-recycling-and-battery-regeneration/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -46,7 +46,7 @@
   </entry>
   <entry>
     <title>Как свинец удаляют из питьевой воды?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-is-lead-removed-from-drinking-water/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-is-lead-removed-from-drinking-water/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-is-lead-removed-from-drinking-water/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -57,7 +57,7 @@
   </entry>
   <entry>
     <title>Какие профессии подвергают работников воздействию свинца?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-jobs-expose-workers-to-lead/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-jobs-expose-workers-to-lead/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-jobs-expose-workers-to-lead/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -68,7 +68,7 @@
   </entry>
   <entry>
     <title>Есть ли свинец в рисе?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-rice/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-rice/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-rice/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -79,7 +79,7 @@
   </entry>
   <entry>
     <title>Есть ли свинец в губной помаде?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-lipstick/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-lipstick/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-lipstick/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -90,7 +90,7 @@
   </entry>
   <entry>
     <title>Что такое дом, безопасный в отношении свинца?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-a-lead-safe-home/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-lead-safe-home/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-a-lead-safe-home/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -101,7 +101,7 @@
   </entry>
   <entry>
     <title>Увеличивает ли дефицит железа усвоение свинца?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/does-iron-deficiency-increase-lead-absorption/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/does-iron-deficiency-increase-lead-absorption/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/does-iron-deficiency-increase-lead-absorption/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -112,7 +112,7 @@
   </entry>
   <entry>
     <title>Можно ли увидеть или почувствовать на вкус свинец в питьевой воде?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-see-or-taste-lead-in-drinking-water/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-see-or-taste-lead-in-drinking-water/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-see-or-taste-lead-in-drinking-water/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -123,7 +123,7 @@
   </entry>
   <entry>
     <title>Можно ли оживить мёртвый свинцово-кислотный аккумулятор английской солью?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-revive-a-dead-lead-acid-battery-with-epsom-salt/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-revive-a-dead-lead-acid-battery-with-epsom-salt/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-revive-a-dead-lead-acid-battery-with-epsom-salt/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -134,7 +134,7 @@
   </entry>
   <entry>
     <title>Что означает «tái tạo ắc quy»?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-does-tai-tao-ac-quy-mean/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-does-tai-tao-ac-quy-mean/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-does-tai-tao-ac-quy-mean/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -145,7 +145,7 @@
   </entry>
   <entry>
     <title>Как температура влияет на зарядку свинцово-кислотного аккумулятора?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-does-temperature-affect-lead-acid-battery-charging/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-does-temperature-affect-lead-acid-battery-charging/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-does-temperature-affect-lead-acid-battery-charging/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -156,7 +156,7 @@
   </entry>
   <entry>
     <title>Почему свинцово-кислотные аккумуляторы теряют заряд со временем?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-do-lead-acid-batteries-lose-charge-over-time/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-lead-acid-batteries-lose-charge-over-time/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-do-lead-acid-batteries-lose-charge-over-time/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -167,7 +167,7 @@
   </entry>
   <entry>
     <title>Можно ли хранить свинцово-кислотные аккумуляторы на бетоне?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-lead-acid-batteries-be-stored-on-concrete/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-acid-batteries-be-stored-on-concrete/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-lead-acid-batteries-be-stored-on-concrete/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -178,7 +178,7 @@
   </entry>
   <entry>
     <title>В чём разница между стартерным аккумулятором и аккумулятором глубокого цикла?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-a-starter-battery-and-a-deep-cycle-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-a-starter-battery-and-a-deep-cycle-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-the-difference-between-a-starter-battery-and-a-deep-cycle-battery/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -189,7 +189,7 @@
   </entry>
   <entry>
     <title>Как проверить свинцово-кислотный аккумулятор мультиметром?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-do-you-test-a-lead-acid-battery-with-a-multimeter/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-test-a-lead-acid-battery-with-a-multimeter/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-do-you-test-a-lead-acid-battery-with-a-multimeter/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -200,7 +200,7 @@
   </entry>
   <entry>
     <title>Что такое необслуживаемый свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-a-maintenance-free-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-maintenance-free-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-a-maintenance-free-lead-acid-battery/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -211,7 +211,7 @@
   </entry>
   <entry>
     <title>Можно ли зарядить свинцово-кислотный аккумулятор после того, как он полностью разрядился?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-be-recharged-after-it-is-completely-flat/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-be-recharged-after-it-is-completely-flat/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-be-recharged-after-it-is-completely-flat/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -222,7 +222,7 @@
   </entry>
   <entry>
     <title>Как безопасно запустить автомобиль с разряженным свинцово-кислотным аккумулятором от внешнего источника?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-do-you-jump-start-a-car-with-a-dead-lead-acid-battery-safely/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-jump-start-a-car-with-a-dead-lead-acid-battery-safely/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-do-you-jump-start-a-car-with-a-dead-lead-acid-battery-safely/</id>
     <published>2026-12-18T00:00:00+00:00</published>
@@ -233,7 +233,7 @@
   </entry>
   <entry>
     <title>Кто такой Prof Duong Van Sinh?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/who-is-prof-duong-van-sinh/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/who-is-prof-duong-van-sinh/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/who-is-prof-duong-van-sinh/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -244,7 +244,7 @@
   </entry>
   <entry>
     <title>Почему свинцово-кислотные аккумуляторы перерабатывают больше литиевых?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-are-lead-acid-batteries-recycled-more-than-lithium-batteries/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-are-lead-acid-batteries-recycled-more-than-lithium-batteries/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-are-lead-acid-batteries-recycled-more-than-lithium-batteries/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -255,7 +255,7 @@
   </entry>
   <entry>
     <title>Можно ли перерабатывать свинец бесконечно?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-lead-be-recycled-infinitely/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-be-recycled-infinitely/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-lead-be-recycled-infinitely/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -266,7 +266,7 @@
   </entry>
   <entry>
     <title>Как часто добавлять воду в свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-often-should-you-add-water-to-a-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-often-should-you-add-water-to-a-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-often-should-you-add-water-to-a-lead-acid-battery/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -277,7 +277,7 @@
   </entry>
   <entry>
     <title>Можно ли заряжать AGM аккумулятор обычным зарядным устройством?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-charge-an-agm-battery-with-a-regular-charger/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-charge-an-agm-battery-with-a-regular-charger/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-charge-an-agm-battery-with-a-regular-charger/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -288,7 +288,7 @@
   </entry>
   <entry>
     <title>Что означает CCA на автомобильном аккумуляторе?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-does-cca-mean-on-a-car-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-does-cca-mean-on-a-car-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-does-cca-mean-on-a-car-battery/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -299,7 +299,7 @@
   </entry>
   <entry>
     <title>Можно ли регенерировать свинцово-кислотный аккумулятор глубокого цикла?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-deep-cycle-lead-acid-battery-be-regenerated/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-deep-cycle-lead-acid-battery-be-regenerated/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-deep-cycle-lead-acid-battery-be-regenerated/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -310,7 +310,7 @@
   </entry>
   <entry>
     <title>Стоит ли регенерация аккумулятора?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-battery-regeneration-worth-it/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-battery-regeneration-worth-it/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-battery-regeneration-worth-it/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -321,7 +321,7 @@
   </entry>
   <entry>
     <title>Сколько раз можно регенерировать свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-many-times-can-a-lead-acid-battery-be-regenerated/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-many-times-can-a-lead-acid-battery-be-regenerated/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-many-times-can-a-lead-acid-battery-be-regenerated/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -332,7 +332,7 @@
   </entry>
   <entry>
     <title>Можно ли смешивать старые и новые свинцово-кислотные аккумуляторы?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-mix-old-and-new-lead-acid-batteries/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-mix-old-and-new-lead-acid-batteries/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-mix-old-and-new-lead-acid-batteries/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -343,7 +343,7 @@
   </entry>
   <entry>
     <title>Почему на клеммах моего аккумулятора белый порошок?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-is-there-white-powder-on-my-car-battery-terminals/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-is-there-white-powder-on-my-car-battery-terminals/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-is-there-white-powder-on-my-car-battery-terminals/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -354,7 +354,7 @@
   </entry>
   <entry>
     <title>Может ли свинцово-кислотный аккумулятор взорваться?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-explode/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-explode/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-lead-acid-battery-explode/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -365,7 +365,7 @@
   </entry>
   <entry>
     <title>Что такое сульфатация свинцово-кислотного аккумулятора?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-sulfation-in-a-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-sulfation-in-a-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-sulfation-in-a-lead-acid-battery/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -376,7 +376,7 @@
   </entry>
   <entry>
     <title>Почему аккумулятор моей машины умирает каждую ночь?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-does-my-car-battery-keep-dying-overnight/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-my-car-battery-keep-dying-overnight/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-does-my-car-battery-keep-dying-overnight/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -387,7 +387,7 @@
   </entry>
   <entry>
     <title>Когда запретили свинцовую краску?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/when-was-lead-paint-banned/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/when-was-lead-paint-banned/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/when-was-lead-paint-banned/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -398,7 +398,7 @@
   </entry>
   <entry>
     <title>Может ли свинец влиять на фертильность?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-lead-affect-fertility/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-affect-fertility/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-lead-affect-fertility/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -409,7 +409,7 @@
   </entry>
   <entry>
     <title>Есть ли свинец в протеиновом порошке?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-protein-powder/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-protein-powder/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-protein-powder/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -420,7 +420,7 @@
   </entry>
   <entry>
     <title>Какой уровень свинца в крови опасен для взрослых?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-a-dangerous-blood-lead-level-for-adults/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-dangerous-blood-lead-level-for-adults/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-a-dangerous-blood-lead-level-for-adults/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -431,7 +431,7 @@
   </entry>
   <entry>
     <title>Сколько свинец остаётся в организме?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-long-does-lead-stay-in-your-body/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-does-lead-stay-in-your-body/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-long-does-lead-stay-in-your-body/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -442,7 +442,7 @@
   </entry>
   <entry>
     <title>Можно ли обратить отравление свинцом?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-lead-poisoning-be-reversed/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-poisoning-be-reversed/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-lead-poisoning-be-reversed/</id>
     <published>2026-12-17T00:00:00+00:00</published>
@@ -453,7 +453,7 @@
   </entry>
   <entry>
     <title>Нужна ли мне проверка биографии, чтобы волонтёрить с детьми?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/do-i-need-a-background-check-to-volunteer-with-children/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/do-i-need-a-background-check-to-volunteer-with-children/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/do-i-need-a-background-check-to-volunteer-with-children/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -464,7 +464,7 @@
   </entry>
   <entry>
     <title>Могу ли я использовать название и логотип некоммерческой организации в своей стране?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-i-use-a-nonprofits-name-and-logo-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-i-use-a-nonprofits-name-and-logo-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-i-use-a-nonprofits-name-and-logo-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -475,7 +475,7 @@
   </entry>
   <entry>
     <title>Может ли некоммерческая организация быть франшизой?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-nonprofit-be-franchised/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-nonprofit-be-franchised/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-nonprofit-be-franchised/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -486,7 +486,7 @@
   </entry>
   <entry>
     <title>Что такое фискальное спонсорство для некоммерческого проекта?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-fiscal-sponsorship-for-a-nonprofit-project/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-fiscal-sponsorship-for-a-nonprofit-project/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-fiscal-sponsorship-for-a-nonprofit-project/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -497,7 +497,7 @@
   </entry>
   <entry>
     <title>Что должно включать соглашение о партнёрстве некоммерческих организаций?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-should-a-nonprofit-partnership-agreement-include/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-a-nonprofit-partnership-agreement-include/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-should-a-nonprofit-partnership-agreement-include/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -508,7 +508,7 @@
   </entry>
   <entry>
     <title>Написать концептуальную записку для некоммерческого проекта</title>
-    <link href="https://leadfreegeneration.org/ru/updates/write-a-concept-note-for-a-nonprofit-project/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/write-a-concept-note-for-a-nonprofit-project/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/write-a-concept-note-for-a-nonprofit-project/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -519,7 +519,7 @@
   </entry>
   <entry>
     <title>Может ли новая некоммерческая организация получить гранты?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-new-nonprofit-get-grants/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-new-nonprofit-get-grants/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-new-nonprofit-get-grants/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -530,7 +530,7 @@
   </entry>
   <entry>
     <title>Как получить финансирование для некоммерческого проекта</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-to-get-funding-for-a-nonprofit-project/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-to-get-funding-for-a-nonprofit-project/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-to-get-funding-for-a-nonprofit-project/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -541,7 +541,7 @@
   </entry>
   <entry>
     <title>Сколько стоит начать некоммерческую организацию?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-much-does-it-cost-to-start-a-nonprofit/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-much-does-it-cost-to-start-a-nonprofit/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-much-does-it-cost-to-start-a-nonprofit/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -552,7 +552,7 @@
   </entry>
   <entry>
     <title>Могу ли я начать некоммерческую организацию без денег?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-i-start-a-nonprofit-with-no-money/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-i-start-a-nonprofit-with-no-money/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-i-start-a-nonprofit-with-no-money/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -563,7 +563,7 @@
   </entry>
   <entry>
     <title>Открыть представительство иностранной некоммерческой организации</title>
-    <link href="https://leadfreegeneration.org/ru/updates/open-a-representative-office-for-a-foreign-nonprofit/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/open-a-representative-office-for-a-foreign-nonprofit/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/open-a-representative-office-for-a-foreign-nonprofit/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -574,7 +574,7 @@
   </entry>
   <entry>
     <title>Как зарегистрировать НПО в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-to-register-an-ngo-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-to-register-an-ngo-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-to-register-an-ngo-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -585,7 +585,7 @@
   </entry>
   <entry>
     <title>Начать проект профилактики отравления свинцом в своём сообществе</title>
-    <link href="https://leadfreegeneration.org/ru/updates/start-a-lead-poisoning-prevention-project-in-my-community/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/start-a-lead-poisoning-prevention-project-in-my-community/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/start-a-lead-poisoning-prevention-project-in-my-community/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -596,7 +596,7 @@
   </entry>
   <entry>
     <title>Я хочу начать некоммерческий проект в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/i-want-to-start-a-nonprofit-project-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/i-want-to-start-a-nonprofit-project-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/i-want-to-start-a-nonprofit-project-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -607,7 +607,7 @@
   </entry>
   <entry>
     <title>Реализовать некоммерческую программу в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/implement-a-nonprofit-programme-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/implement-a-nonprofit-programme-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/implement-a-nonprofit-programme-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -618,7 +618,7 @@
   </entry>
   <entry>
     <title>Начать некоммерческую программу в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/start-a-nonprofit-programme-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/start-a-nonprofit-programme-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/start-a-nonprofit-programme-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -629,7 +629,7 @@
   </entry>
   <entry>
     <title>Вступить в международную НПО как член</title>
-    <link href="https://leadfreegeneration.org/ru/updates/join-an-international-ngo-as-a-member/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/join-an-international-ngo-as-a-member/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/join-an-international-ngo-as-a-member/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -640,7 +640,7 @@
   </entry>
   <entry>
     <title>Начать отделение некоммерческой организации в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/start-a-chapter-of-a-nonprofit-organization-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/start-a-chapter-of-a-nonprofit-organization-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/start-a-chapter-of-a-nonprofit-organization-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -651,7 +651,7 @@
   </entry>
   <entry>
     <title>Стать волонтёром-послом некоммерческой организации</title>
-    <link href="https://leadfreegeneration.org/ru/updates/become-a-volunteer-ambassador-for-a-nonprofit/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/become-a-volunteer-ambassador-for-a-nonprofit/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/become-a-volunteer-ambassador-for-a-nonprofit/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -662,7 +662,7 @@
   </entry>
   <entry>
     <title>Стать страновым координатором международной некоммерческой организации</title>
-    <link href="https://leadfreegeneration.org/ru/updates/become-a-country-coordinator-for-an-international-nonprofit/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/become-a-country-coordinator-for-an-international-nonprofit/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/become-a-country-coordinator-for-an-international-nonprofit/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -673,7 +673,7 @@
   </entry>
   <entry>
     <title>Стать страновым представителем некоммерческой организации</title>
-    <link href="https://leadfreegeneration.org/ru/updates/become-a-country-representative-for-a-nonprofit-organization/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/become-a-country-representative-for-a-nonprofit-organization/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/become-a-country-representative-for-a-nonprofit-organization/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -684,7 +684,7 @@
   </entry>
   <entry>
     <title>Стать партнёром НПО в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/partner-with-an-ngo-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/partner-with-an-ngo-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/partner-with-an-ngo-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -695,7 +695,7 @@
   </entry>
   <entry>
     <title>Некоммерческие организации, ищущие партнёров</title>
-    <link href="https://leadfreegeneration.org/ru/updates/nonprofits-looking-for-partners/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/nonprofits-looking-for-partners/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/nonprofits-looking-for-partners/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -706,7 +706,7 @@
   </entry>
   <entry>
     <title>Ищу некоммерческих партнёров в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/looking-for-nonprofit-partners-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/looking-for-nonprofit-partners-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/looking-for-nonprofit-partners-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -717,7 +717,7 @@
   </entry>
   <entry>
     <title>Могут ли студенты вступить в некоммерческую организацию?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-students-join-a-nonprofit-organization/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-students-join-a-nonprofit-organization/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-students-join-a-nonprofit-organization/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -728,7 +728,7 @@
   </entry>
   <entry>
     <title>Могу ли я быть волонтёром некоммерческой организации без опыта?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-i-volunteer-for-a-nonprofit-without-experience/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-i-volunteer-for-a-nonprofit-without-experience/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-i-volunteer-for-a-nonprofit-without-experience/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -739,7 +739,7 @@
   </entry>
   <entry>
     <title>Волонтёрить онлайн для некоммерческой организации из дома</title>
-    <link href="https://leadfreegeneration.org/ru/updates/volunteer-online-for-a-nonprofit-from-home/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/volunteer-online-for-a-nonprofit-from-home/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/volunteer-online-for-a-nonprofit-from-home/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -750,7 +750,7 @@
   </entry>
   <entry>
     <title>Найти некоммерческие организации, ищущие волонтёров рядом со мной</title>
-    <link href="https://leadfreegeneration.org/ru/updates/find-nonprofit-organizations-looking-for-volunteers-near-me/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/find-nonprofit-organizations-looking-for-volunteers-near-me/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/find-nonprofit-organizations-looking-for-volunteers-near-me/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -761,7 +761,7 @@
   </entry>
   <entry>
     <title>Я хочу быть волонтёром некоммерческой организации в своей стране</title>
-    <link href="https://leadfreegeneration.org/ru/updates/i-want-to-volunteer-for-a-nonprofit-in-my-country/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/i-want-to-volunteer-for-a-nonprofit-in-my-country/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/i-want-to-volunteer-for-a-nonprofit-in-my-country/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -772,7 +772,7 @@
   </entry>
   <entry>
     <title>Я хочу вступить в некоммерческую организацию</title>
-    <link href="https://leadfreegeneration.org/ru/updates/i-want-to-join-a-nonprofit-organization/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/i-want-to-join-a-nonprofit-organization/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/i-want-to-join-a-nonprofit-organization/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -783,7 +783,7 @@
   </entry>
   <entry>
     <title>Являются ли свинцово-кислотные аккумуляторы опасными отходами?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/are-lead-acid-batteries-hazardous-waste/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/are-lead-acid-batteries-hazardous-waste/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/are-lead-acid-batteries-hazardous-waste/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -794,7 +794,7 @@
   </entry>
   <entry>
     <title>Есть ли свинец в шоколаде?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-chocolate/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-chocolate/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-chocolate/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -805,7 +805,7 @@
   </entry>
   <entry>
     <title>Может ли свинец переходить в грудное молоко?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-lead-pass-into-breast-milk/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-lead-pass-into-breast-milk/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-lead-pass-into-breast-milk/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -816,7 +816,7 @@
   </entry>
   <entry>
     <title>Что лучше для солнечного хранения: свинцово-кислотный или литиевый?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/which-is-better-for-solar-storage-lead-acid-or-lithium/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -827,7 +827,7 @@
   </entry>
   <entry>
     <title>Можно ли наливать водопроводную воду в свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-put-tap-water-in-a-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-put-tap-water-in-a-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-put-tap-water-in-a-lead-acid-battery/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -838,7 +838,7 @@
   </entry>
   <entry>
     <title>Как долго свинцово-кислотный аккумулятор может стоять неиспользуемым?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-long-can-a-lead-acid-battery-sit-unused/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-can-a-lead-acid-battery-sit-unused/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-long-can-a-lead-acid-battery-sit-unused/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -849,7 +849,7 @@
   </entry>
   <entry>
     <title>Почему автомобильные аккумуляторы умирают в холодную погоду?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-do-car-batteries-die-in-cold-weather/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-do-car-batteries-die-in-cold-weather/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-do-car-batteries-die-in-cold-weather/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -860,7 +860,7 @@
   </entry>
   <entry>
     <title>Что происходит, если перезарядить свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-happens-if-you-overcharge-a-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-happens-if-you-overcharge-a-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-happens-if-you-overcharge-a-lead-acid-battery/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -871,7 +871,7 @@
   </entry>
   <entry>
     <title>Почему свинцово-кислотный аккумулятор пахнет тухлыми яйцами?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/why-does-a-lead-acid-battery-smell-like-rotten-eggs/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -882,7 +882,7 @@
   </entry>
   <entry>
     <title>Что делать, если автомобильный аккумулятор протекает?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-a-car-battery-is-leaking/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-a-car-battery-is-leaking/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-should-you-do-if-a-car-battery-is-leaking/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -893,7 +893,7 @@
   </entry>
   <entry>
     <title>Что делать, если аккумуляторная кислота попала на кожу?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-should-you-do-if-battery-acid-gets-on-your-skin/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -904,7 +904,7 @@
   </entry>
   <entry>
     <title>Что такое залог за ядро аккумулятора и как его вернуть?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-a-battery-core-charge-and-how-do-you-get-it-back/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -915,7 +915,7 @@
   </entry>
   <entry>
     <title>Опасна ли свинцовая краска, если она не отслаивается?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-lead-paint-dangerous-if-it-is-not-peeling/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-lead-paint-dangerous-if-it-is-not-peeling/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-lead-paint-dangerous-if-it-is-not-peeling/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -926,7 +926,7 @@
   </entry>
   <entry>
     <title>Точны ли домашние наборы для тестирования на свинец?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/are-home-lead-test-kits-accurate/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/are-home-lead-test-kits-accurate/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/are-home-lead-test-kits-accurate/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -937,7 +937,7 @@
   </entry>
   <entry>
     <title>Удаляет ли фильтр для воды свинец?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/does-a-water-filter-remove-lead/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/does-a-water-filter-remove-lead/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/does-a-water-filter-remove-lead/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -948,7 +948,7 @@
   </entry>
   <entry>
     <title>Как узнать, что свинцово-кислотный аккумулятор плохой?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-do-you-know-if-a-lead-acid-battery-is-bad/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -959,7 +959,7 @@
   </entry>
   <entry>
     <title>Сколько времени требуется, чтобы зарядить свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-long-does-it-take-to-charge-a-lead-acid-battery/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -970,7 +970,7 @@
   </entry>
   <entry>
     <title>Какое напряжение должен показывать полностью заряженный 12-вольтовый свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-voltage-should-a-fully-charged-12v-lead-acid-battery-read/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -981,7 +981,7 @@
   </entry>
   <entry>
     <title>Есть ли свинец в детском питании?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-baby-food/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/is-there-lead-in-baby-food/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/is-there-lead-in-baby-food/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -992,7 +992,7 @@
   </entry>
   <entry>
     <title>Каковы признаки и симптомы отравления свинцом у взрослых?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-adults/</id>
     <published>2026-12-16T00:00:00+00:00</published>
@@ -1003,7 +1003,7 @@
   </entry>
   <entry>
     <title>Что такое Lead-Free Generation Organization?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-lead-free-generation-organization/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-lead-free-generation-organization/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-lead-free-generation-organization/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1014,7 +1014,7 @@
   </entry>
   <entry>
     <title>Как во Вьетнаме собирают использованные свинцово-кислотные аккумуляторы?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-are-used-lead-acid-batteries-collected-in-vietnam/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1025,7 +1025,7 @@
   </entry>
   <entry>
     <title>Можно ли снова использовать использованные свинцово-кислотные аккумуляторы для хранения энергии?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-used-lead-acid-batteries-be-used-again-for-energy-storage/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1036,7 +1036,7 @@
   </entry>
   <entry>
     <title>Как покупатели могут узнать, был ли переработанный свинец произведён безопасно?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-can-buyers-tell-if-recycled-lead-was-produced-safely/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1047,7 +1047,7 @@
   </entry>
   <entry>
     <title>Кто платит за переработку аккумуляторов в рамках EPR?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/who-pays-for-battery-recycling-under-epr/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/who-pays-for-battery-recycling-under-epr/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/who-pays-for-battery-recycling-under-epr/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1058,7 +1058,7 @@
   </entry>
   <entry>
     <title>Что такое циркулярная экономика для аккумуляторов и как она работает?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-is-a-circular-economy-for-batteries-and-how-does-it-work/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1069,7 +1069,7 @@
   </entry>
   <entry>
     <title>Можно ли регенерировать герметичный свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-a-sealed-lead-acid-battery-be-regenerated/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-a-sealed-lead-acid-battery-be-regenerated/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-a-sealed-lead-acid-battery-be-regenerated/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1080,7 +1080,7 @@
   </entry>
   <entry>
     <title>Какие аккумуляторы можно регенерировать, а какие нельзя?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/which-batteries-can-be-regenerated-and-which-cannot/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/which-batteries-can-be-regenerated-and-which-cannot/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/which-batteries-can-be-regenerated-and-which-cannot/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1091,7 +1091,7 @@
   </entry>
   <entry>
     <title>Как безопасно убрать свинцовую пыль дома?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-do-you-clean-lead-dust-safely-at-home/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-do-you-clean-lead-dust-safely-at-home/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-do-you-clean-lead-dust-safely-at-home/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1102,7 +1102,7 @@
   </entry>
   <entry>
     <title>Сколько служит регенерированный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-long-does-a-regenerated-battery-last/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-does-a-regenerated-battery-last/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-long-does-a-regenerated-battery-last/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1113,7 +1113,7 @@
   </entry>
   <entry>
     <title>Сколько стоит регенерация аккумулятора?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-much-does-battery-regeneration-cost/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-much-does-battery-regeneration-cost/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-much-does-battery-regeneration-cost/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1124,7 +1124,7 @@
   </entry>
   <entry>
     <title>Когда ребёнка следует проверить на свинец?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/when-should-a-child-be-tested-for-lead/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/when-should-a-child-be-tested-for-lead/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/when-should-a-child-be-tested-for-lead/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1135,7 +1135,7 @@
   </entry>
   <entry>
     <title>Как перерабатывают автомобильный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-is-a-car-battery-recycled/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-is-a-car-battery-recycled/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-is-a-car-battery-recycled/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1146,7 +1146,7 @@
   </entry>
   <entry>
     <title>Можно ли десульфатировать свинцово-кислотный аккумулятор дома?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/can-you-desulfate-a-lead-acid-battery-at-home/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/can-you-desulfate-a-lead-acid-battery-at-home/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/can-you-desulfate-a-lead-acid-battery-at-home/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1157,7 +1157,7 @@
   </entry>
   <entry>
     <title>Какие аккумуляторы и батареи можно выбрасывать в бытовой мусор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/which-batteries-can-go-in-household-trash/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/which-batteries-can-go-in-household-trash/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/which-batteries-can-go-in-household-trash/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1168,7 +1168,7 @@
   </entry>
   <entry>
     <title>Каковы наиболее распространённые источники воздействия свинца на детей?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-are-the-most-common-sources-of-lead-exposure-for-children/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1179,7 +1179,7 @@
   </entry>
   <entry>
     <title>Что происходит, если выбросить автомобильный аккумулятор в мусор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-happens-if-you-throw-a-car-battery-in-the-trash/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1190,7 +1190,7 @@
   </entry>
   <entry>
     <title>Каковы признаки и симптомы отравления свинцом у детей?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/what-are-the-signs-and-symptoms-of-lead-poisoning-in-children/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1201,7 +1201,7 @@
   </entry>
   <entry>
     <title>Сколько служит свинцово-кислотный аккумулятор?</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-long-does-a-lead-acid-battery-last/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-long-does-a-lead-acid-battery-last/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-long-does-a-lead-acid-battery-last/</id>
     <published>2026-12-15T00:00:00+00:00</published>
@@ -1212,7 +1212,7 @@
   </entry>
   <entry>
     <title>Как читать паспорт безопасности свинцово-кислотного аккумулятора: 16 разделов, которые имеют значение</title>
-    <link href="https://leadfreegeneration.org/ru/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/" />
+    <link rel="alternate" type="text/html" hreflang="ru" href="https://leadfreegeneration.org/ru/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/" />
     <link rel="enclosure" type="image/png" length="80529" href="https://leadfreegeneration.org/assets/og-image.png?v=shield-green-20261217" />
     <id>https://leadfreegeneration.org/ru/updates/how-to-read-a-lead-acid-battery-safety-data-sheet/</id>
     <published>2026-12-15T00:00:00+00:00</published>
