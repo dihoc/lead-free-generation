@@ -1,0 +1,29 @@
+{
+  "prefetch": [
+    {
+      "source": "document",
+      "where": {
+        "and": [
+          {
+            "href_matches": [
+              "/",
+              "/*/"
+            ]
+          },
+          {
+            "not": {
+              "href_matches": "/api/*"
+            }
+          },
+          {
+            "not": {
+              "selector_matches": "[download]"
+            }
+          }
+        ]
+      },
+      "eagerness": "moderate",
+      "referrer_policy": "strict-origin-when-cross-origin"
+    }
+  ]
+}
