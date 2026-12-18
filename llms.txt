@@ -62,12 +62,12 @@ The method, not the machine circuit, is shared with country partners — the mac
 - [Donate](https://leadfreegeneration.org/donate/): we cannot accept donations yet — no registered legal entity, no bank account, no charitable status.
 - [Financials](https://leadfreegeneration.org/financials/): no grants or income received yet; expenditure not yet published or independently accounted for; no audit yet.
 - [People](https://leadfreegeneration.org/about/team/): the founder, and the roles still to be appointed.
-- [Careers](https://leadfreegeneration.org/careers/): no open roles yet.
+- [Careers](https://leadfreegeneration.org/careers/): recruitment open for 24 volunteer collaborator roles with project-based stipends (10 core, 14 reserve); no fixed salary promised before funding is approved.
 - [Network](https://leadfreegeneration.org/network/): first Country Representative BatteryLife2 in India; who can join and how to apply.
 - [Programme Affiliates](https://leadfreegeneration.org/network/affiliates/): Organisations can join free as Community, Education, Public Sector, Industry or Observer Affiliates. No voting rights, no funding, no endorsement.
 - [Re-granting fund](https://leadfreegeneration.org/get-involved/fund/): a future fund, modelled on the published Opportunity Fund terms; no money to re-grant yet.
 - [Advisory board](https://leadfreegeneration.org/about/advisory-board/): no advisers appointed yet.
-- [Volunteer](https://leadfreegeneration.org/get-involved/volunteer/): no volunteer programme yet.
+- [Volunteer](https://leadfreegeneration.org/get-involved/volunteer/): volunteer collaborator recruitment open for 24 roles; safeguarding vetting for every role.
 - [Champions & universities](https://leadfreegeneration.org/get-involved/champions-universities/): Free introduction pack and template letters for community champions and university student projects. No fee, no commitment, no partner claimed.
 - [Data](https://leadfreegeneration.org/data/): Layer 1 published-source data is live on [Lead sources data](https://leadfreegeneration.org/data/lead-sources/) with CSV and GeoJSON downloads; fuller data hub, dashboard and API still to build.
 - [Policies](https://leadfreegeneration.org/policy/): child safeguarding v0.1 published; four more policies not yet published.
