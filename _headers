@@ -149,9 +149,6 @@
 /assets/search-index*
   X-Robots-Tag: noindex
 
-/speculation-rules.json
-  X-Robots-Tag: noindex
-
 /humans.txt
   X-Robots-Tag: noindex
 
@@ -167,4 +164,5 @@
 /speculation-rules.json
   ! Content-Type
   Content-Type: application/speculationrules+json; charset=utf-8
+  X-Robots-Tag: noindex
 
