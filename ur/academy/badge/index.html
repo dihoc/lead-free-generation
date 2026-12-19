@@ -132,7 +132,7 @@
 <p class="lead">A digital badge tied to a real registry certificate. Enter a certificate number: the badge appears only for a valid certificate; fake, expired or revoked codes get no badge.</p>
 <div id="lfg-badge" data-t-cert="سرٹیفکیٹ" data-t-valid-until="تک کارآمد" data-t-verify="رجسٹری میں تصدیق کریں" data-t-share="LinkedIn پر شیئر کریں" data-t-copy="شیئر متن کاپی کریں" data-t-copied="کاپی ہو گیا" data-t-no-badge="اس کوڈ کے لیے کوئی بیج جاری نہیں ہوتا۔" data-t-network="نیٹ ورک خرابی۔ دوبارہ کوشش کریں۔">
 <form id="lfg-badge-form" method="get" action="/api/academy/badge">
-<p><label>سرٹیفکیٹ نمبر<br><input name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>سرٹیفکیٹ نمبر<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-EDU-20261217-FND-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">بیج دکھائیں</button></p>
 </form>
 <div id="lfg-badge-result" aria-live="polite"></div>

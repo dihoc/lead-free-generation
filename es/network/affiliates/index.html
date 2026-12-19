@@ -150,13 +150,13 @@
 <h2>Solicitar ser organización afiliada al programa</h2>
 <p>Enviar este formulario es una solicitud, no una aprobación. El sistema emite un código que empieza por AFF-; guárdelo para consultar su estado abajo. Revisamos las solicitudes según las condiciones anteriores y contactamos a su persona de contacto.</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>Nombre de la organización<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>Nombre de la organización<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
 <label>Categoría<br><select name="tier" autocomplete="off"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>País<br><input name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
-<label>Persona de contacto (nombre completo)<br><input name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
-<p><label>Correo de contacto (institucional)<br><input name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
-<label>Sitio web de la organización<br><input name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
-<p><label>Campo de trabajo<br><input name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
+<p><label>País<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
+<label>Persona de contacto (nombre completo)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>Correo de contacto (institucional)<br><input enterkeyhint="next" name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
+<label>Sitio web de la organización<br><input enterkeyhint="next" name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Campo de trabajo<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
 <p><label>Conflictos de interés a declarar (financiación de la industria del plomo, participaciones, contratos, relaciones políticas; escriba «ninguno» si no hay)<br><textarea name="conflicts" rows="3" maxlength="2000" required autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Solo Industry: actividades con plomo y baterías y licencias (otras categorías, dejar en blanco)<br><textarea name="industry_activity" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Solo Industry: hoja de ruta medible de seguridad frente al plomo con hitos (otras categorías, dejar en blanco)<br><textarea name="industry_plan" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
@@ -168,7 +168,7 @@
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>Su código de solicitud<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Su código de solicitud<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Consultar estado</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

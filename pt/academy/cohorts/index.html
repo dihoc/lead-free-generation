@@ -133,18 +133,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>Nome completo<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nome completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculdade<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Saúde infantil e prevenção do envenenamento por chumbo</option><option value="EDU">EDU — Educação comunitária e escolas seguras face ao chumbo</option><option value="BAT">BAT — Ciclo de vida das baterias de chumbo, reciclagem segura e segurança no trabalho</option><option value="WST">WST — Gestão de resíduos, EPR e política ambiental local</option><option value="GIS">GIS — Dados, GIS e monitorização da exposição ambiental</option><option value="RES">RES — Investigação científica, escrita e comunicação de evidências</option><option value="NPO">NPO — Liderança sem fins lucrativos, angariação ética e gestão de programas</option></select></label>
 <label>Idioma preferido<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt" selected>Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>Quem você é<br><select name="audience" autocomplete="off"><option value="teachers">Docentes e escolas</option><option value="parents">Pais e famílias</option><option value="officials">Funcionários públicos</option><option value="enterprises">Empresas e trabalhadores</option><option value="researchers">Investigadores e estudantes</option><option value="community">Comunidade e ONG</option></select></label></p>
-<p><label>Código de recomendação da organização (opcional)<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
+<p><label>Código de recomendação da organização (opcional)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
 <p><label><input type="checkbox" name="attest" required> Confirmo que tenho 18 anos ou mais e que isto não contém nomes, fotos nem dados pessoais de crianças ou de outras pessoas.</label></p><p hidden><label>Site <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">Enviar</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>Seu código de candidatura / registro<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Seu código de candidatura / registro<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Verificar estado</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -154,8 +154,8 @@
 <h2>Academy Live · Comunidade · Embaixador</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Quero<br><select name="kind" autocomplete="off"><option value="topic">Propor um tema Academy Live</option><option value="notify">Avisar-me das sessões Academy Live</option><option value="community">Juntar-se a uma comunidade de faculdade</option><option value="ambassador">Tornar-se embaixador comunitário</option></select></label></p>
-<p><label>Nome completo<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nome completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculdade<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Saúde infantil e prevenção do envenenamento por chumbo</option><option value="EDU">EDU — Educação comunitária e escolas seguras face ao chumbo</option><option value="BAT">BAT — Ciclo de vida das baterias de chumbo, reciclagem segura e segurança no trabalho</option><option value="WST">WST — Gestão de resíduos, EPR e política ambiental local</option><option value="GIS">GIS — Dados, GIS e monitorização da exposição ambiental</option><option value="RES">RES — Investigação científica, escrita e comunicação de evidências</option><option value="NPO">NPO — Liderança sem fins lucrativos, angariação ética e gestão de programas</option></select></label>
 <label>Idioma preferido<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt" selected>Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>Tema ou pergunta<br><textarea name="topic" rows="4" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
@@ -166,13 +166,13 @@
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>Nome da organização<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nome da organização<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="send" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">Enviar</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>Código de recomendação<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Código de recomendação<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Verificar estado</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

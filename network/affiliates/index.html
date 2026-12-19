@@ -150,13 +150,13 @@
 <h2>Apply to become a Programme Affiliate</h2>
 <p>Submitting this form is an application, not an approval. The server issues a code beginning AFF-; keep it to check your status below. We review applications against the conditions above and contact your named contact person.</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>Organisation name<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>Organisation name<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
 <label>Tier<br><select name="tier" autocomplete="off"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>Country<br><input name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
-<label>Contact person (full name)<br><input name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
-<p><label>Contact email (organisational)<br><input name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
-<label>Organisation website<br><input name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
-<p><label>Field of work<br><input name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
+<p><label>Country<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
+<label>Contact person (full name)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>Contact email (organisational)<br><input enterkeyhint="next" name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
+<label>Organisation website<br><input enterkeyhint="next" name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Field of work<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
 <p><label>Conflicts of interest to declare (lead-industry funding, shareholdings, contracts, political relationships; write 'none' if none)<br><textarea name="conflicts" rows="3" maxlength="2000" required autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Industry only: your lead and battery activities and licences (other tiers leave blank)<br><textarea name="industry_activity" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Industry only: your measurable lead-safety roadmap with milestones (other tiers leave blank)<br><textarea name="industry_plan" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
@@ -168,7 +168,7 @@
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>Your application code<br><input name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Your application code<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Check status</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

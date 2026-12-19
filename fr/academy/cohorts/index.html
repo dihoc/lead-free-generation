@@ -133,18 +133,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>Nom complet<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nom complet<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculté<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Santé des enfants et prévention de l'intoxication au plomb</option><option value="EDU">EDU — Éducation communautaire et écoles sûres face au plomb</option><option value="BAT">BAT — Cycle de vie des batteries au plomb, recyclage sûr et sécurité au travail</option><option value="WST">WST — Gestion des déchets, EPR et politique environnementale locale</option><option value="GIS">GIS — Données, GIS et surveillance de l'exposition environnementale</option><option value="RES">RES — Recherche scientifique, rédaction et communication des preuves</option><option value="NPO">NPO — Direction à but non lucratif, collecte éthique et gestion de programmes</option></select></label>
 <label>Langue préférée<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr" selected>Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>Qui vous êtes<br><select name="audience" autocomplete="off"><option value="teachers">Enseignants et écoles</option><option value="parents">Parents et familles</option><option value="officials">Responsables publics</option><option value="enterprises">Entreprises et travailleurs</option><option value="researchers">Chercheurs et étudiants</option><option value="community">Communauté et ONG</option></select></label></p>
-<p><label>Code de recommandation de l&#x27;organisation (facultatif)<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
+<p><label>Code de recommandation de l&#x27;organisation (facultatif)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
 <p><label><input type="checkbox" name="attest" required> Je confirme avoir 18 ans ou plus et que ce contenu ne contient ni noms, ni photos, ni données personnelles d&#x27;enfants ou d&#x27;autres personnes.</label></p><p hidden><label>Site web <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">Envoyer</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>Votre code de dossier / d&#x27;inscription<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Votre code de dossier / d&#x27;inscription<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Vérifier le statut</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -154,8 +154,8 @@
 <h2>Academy Live · Communauté · Ambassadeur</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Je souhaite<br><select name="kind" autocomplete="off"><option value="topic">Proposer un sujet Academy Live</option><option value="notify">Me prévenir des sessions Academy Live</option><option value="community">Rejoindre une communauté de faculté</option><option value="ambassador">Devenir ambassadeur communautaire</option></select></label></p>
-<p><label>Nom complet<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nom complet<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Faculté<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Santé des enfants et prévention de l'intoxication au plomb</option><option value="EDU">EDU — Éducation communautaire et écoles sûres face au plomb</option><option value="BAT">BAT — Cycle de vie des batteries au plomb, recyclage sûr et sécurité au travail</option><option value="WST">WST — Gestion des déchets, EPR et politique environnementale locale</option><option value="GIS">GIS — Données, GIS et surveillance de l'exposition environnementale</option><option value="RES">RES — Recherche scientifique, rédaction et communication des preuves</option><option value="NPO">NPO — Direction à but non lucratif, collecte éthique et gestion de programmes</option></select></label>
 <label>Langue préférée<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr" selected>Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>Sujet ou question<br><textarea name="topic" rows="4" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
@@ -166,13 +166,13 @@
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>Nom de l&#x27;organisation<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
-<label>E-mail<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Nom de l&#x27;organisation<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<label>E-mail<br><input enterkeyhint="send" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">Envoyer</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>Code de recommandation<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Code de recommandation<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Vérifier le statut</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

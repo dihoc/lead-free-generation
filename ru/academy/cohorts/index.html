@@ -133,18 +133,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>Полное имя<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>Электронная почта<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Полное имя<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>Электронная почта<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Факультет<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Здоровье детей и профилактика отравления свинцом</option><option value="EDU">EDU — Образование сообществ и школы, безопасные в отношении свинца</option><option value="BAT">BAT — Жизненный цикл свинцовых аккумуляторов, безопасная переработка и охрана труда</option><option value="WST">WST — Управление отходами, EPR и местная экологическая политика</option><option value="GIS">GIS — Данные, GIS и мониторинг воздействия окружающей среды</option><option value="RES">RES — Научные исследования, письмо и коммуникация доказательств</option><option value="NPO">NPO — Руководство некоммерческими организациями, этичный фандрайзинг и управление программами</option></select></label>
 <label>Предпочтительный язык<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru" selected>Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>Кто вы<br><select name="audience" autocomplete="off"><option value="teachers">Учителя и школы</option><option value="parents">Родители и семьи</option><option value="officials">Должностные лица</option><option value="enterprises">Предприятия и работники</option><option value="researchers">Исследователи и студенты</option><option value="community">Сообщество и НКО</option></select></label></p>
-<p><label>Реферальный код организации (необязательно)<br><input name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
+<p><label>Реферальный код организации (необязательно)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
 <p><label><input type="checkbox" name="attest" required> Подтверждаю, что мне 18 лет или больше и здесь нет имён, фото или персональных данных детей и других людей.</label></p><p hidden><label>Веб-сайт <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><button type="submit">Отправить</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>Ваш код заявки / регистрации<br><input name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Ваш код заявки / регистрации<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Проверить статус</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -154,8 +154,8 @@
 <h2>Academy Live · Сообщество · Посол</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Я хочу<br><select name="kind" autocomplete="off"><option value="topic">Предложить тему Academy Live</option><option value="notify">Сообщать мне о сессиях Academy Live</option><option value="community">Присоединиться к сообществу факультета</option><option value="ambassador">Стать послом сообщества</option></select></label></p>
-<p><label>Полное имя<br><input name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
-<label>Электронная почта<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Полное имя<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<label>Электронная почта<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Факультет<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Здоровье детей и профилактика отравления свинцом</option><option value="EDU">EDU — Образование сообществ и школы, безопасные в отношении свинца</option><option value="BAT">BAT — Жизненный цикл свинцовых аккумуляторов, безопасная переработка и охрана труда</option><option value="WST">WST — Управление отходами, EPR и местная экологическая политика</option><option value="GIS">GIS — Данные, GIS и мониторинг воздействия окружающей среды</option><option value="RES">RES — Научные исследования, письмо и коммуникация доказательств</option><option value="NPO">NPO — Руководство некоммерческими организациями, этичный фандрайзинг и управление программами</option></select></label>
 <label>Предпочтительный язык<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru" selected>Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>Тема или вопрос<br><textarea name="topic" rows="4" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
@@ -166,13 +166,13 @@
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>Название организации<br><input name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
-<label>Электронная почта<br><input name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
+<p><label>Название организации<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<label>Электронная почта<br><input enterkeyhint="send" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">Отправить</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>Реферальный код<br><input name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Реферальный код<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
 <button type="submit">Проверить статус</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
