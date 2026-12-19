@@ -150,25 +150,25 @@
 <h2>কর্মসূচি-সহযোগী সংগঠন হতে আবেদন</h2>
 <p>এই ফর্ম পাঠানো আবেদন, অনুমোদন নয়। সিস্টেম AFF- দিয়ে শুরু কোড দেয়; নিচে অবস্থা দেখতে তা রাখুন। আমরা উপরের শর্তে আবেদন যাচাই করি এবং আপনার যোগাযোগ ব্যক্তির সঙ্গে যোগাযোগ করি।</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>সংগঠনের নাম<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>সংগঠনের নাম<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>স্তর<br><select name="tier" autocomplete="off"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>দেশ<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
-<label>যোগাযোগ ব্যক্তি (পূর্ণ নাম)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>দেশ<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false" type="text"></label>
+<label>যোগাযোগ ব্যক্তি (পূর্ণ নাম)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label></p>
 <p><label>যোগাযোগ ইমেইল (সংগঠনের)<br><input enterkeyhint="next" name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
 <label>সংগঠনের ওয়েবসাইট<br><input enterkeyhint="next" name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
-<p><label>কর্মক্ষেত্র<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
+<p><label>কর্মক্ষেত্র<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off" type="text"></label></p>
 <p><label>ঘোষণাযোগ্য স্বার্থ-সংঘাত (সিসা শিল্প অর্থায়ন, শেয়ার, চুক্তি, রাজনৈতিক সম্পর্ক; না থাকলে 'নেই' লিখুন)<br><textarea name="conflicts" rows="3" maxlength="2000" required autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>কেবল Industry: আপনার সিসা ও ব্যাটারি কার্যক্রম ও লাইসেন্স (অন্য স্তর খালি রাখুন)<br><textarea name="industry_activity" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>কেবল Industry: মাইলফলকসহ পরিমাপযোগ্য সিসা-নিরাপত্তা রোডম্যাপ (অন্য স্তর খালি রাখুন)<br><textarea name="industry_plan" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label><input type="checkbox" name="public_consent"> অনুমোদিত হলে আমরা প্রকাশ্য রেজিস্টারে সংগঠনের নাম, স্তর, দেশ ও কর্মক্ষেত্র প্রকাশে সম্মত। যোগাযোগ ইমেইল প্রকাশ হবে না।</label></p>
 <p><label><input type="checkbox" name="attest" required> আমি এই সংগঠনের জন্য আবেদনে অনুমোদিত, তথ্য সত্য, আমরা উপরের প্রতিশ্রুতি গ্রহণ করি এবং এই ফর্মে শিশু বা অন্যের নাম, ছবি বা ব্যক্তিগত তথ্য নেই।</label></p>
 <p><label>পছন্দের ভাষা<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn" selected>বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
-<p hidden><label>সংগঠনের ওয়েবসাইট <input name="website_hp" tabindex="-1" autocomplete="off"></label></p>
+<p hidden><label>সংগঠনের ওয়েবসাইট <input name="website_hp" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">আবেদন পাঠান</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>আপনার আবেদন কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>আপনার আবেদন কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">অবস্থা যাচাই</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

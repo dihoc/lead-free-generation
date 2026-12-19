@@ -133,18 +133,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>Nombre completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<p><label>Nombre completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>Correo electrónico<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Facultad<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Salud infantil y prevención del envenenamiento por plomo</option><option value="EDU">EDU — Educación comunitaria y escuelas seguras frente al plomo</option><option value="BAT">BAT — Ciclo de vida de las baterías de plomo, reciclaje seguro y seguridad laboral</option><option value="WST">WST — Gestión de residuos, EPR y política ambiental local</option><option value="GIS">GIS — Datos, GIS y monitoreo de la exposición ambiental</option><option value="RES">RES — Investigación científica, redacción y comunicación de la evidencia</option><option value="NPO">NPO — Liderazgo sin fines de lucro, recaudación ética y gestión de programas</option></select></label>
 <label>Idioma preferido<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es" selected>Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>Quién es usted<br><select name="audience" autocomplete="off"><option value="teachers">Docentes y escuelas</option><option value="parents">Padres y familias</option><option value="officials">Funcionarios</option><option value="enterprises">Empresas y trabajadores</option><option value="researchers">Investigadores y estudiantes</option><option value="community">Comunidad y ONG</option></select></label></p>
-<p><label>Código de recomendación de la organización (opcional)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
-<p><label><input type="checkbox" name="attest" required> Confirmo que tengo 18 años o más y que esto no contiene nombres, fotos ni datos personales de menores u otras personas.</label></p><p hidden><label>Sitio web <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<p><label>Código de recomendación de la organización (opcional)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label></p>
+<p><label><input type="checkbox" name="attest" required> Confirmo que tengo 18 años o más y que esto no contiene nombres, fotos ni datos personales de menores u otras personas.</label></p><p hidden><label>Sitio web <input name="website" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">Enviar</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>Su código de solicitud / registro<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Su código de solicitud / registro<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">Consultar estado</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -154,25 +154,25 @@
 <h2>Academy Live · Comunidad · Embajador</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>Quiero<br><select name="kind" autocomplete="off"><option value="topic">Proponer un tema de Academy Live</option><option value="notify">Avíseme de las sesiones de Academy Live</option><option value="community">Unirse a una comunidad de facultad</option><option value="ambassador">Ser embajador comunitario</option></select></label></p>
-<p><label>Nombre completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<p><label>Nombre completo<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>Correo electrónico<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>Facultad<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — Salud infantil y prevención del envenenamiento por plomo</option><option value="EDU">EDU — Educación comunitaria y escuelas seguras frente al plomo</option><option value="BAT">BAT — Ciclo de vida de las baterías de plomo, reciclaje seguro y seguridad laboral</option><option value="WST">WST — Gestión de residuos, EPR y política ambiental local</option><option value="GIS">GIS — Datos, GIS y monitoreo de la exposición ambiental</option><option value="RES">RES — Investigación científica, redacción y comunicación de la evidencia</option><option value="NPO">NPO — Liderazgo sin fines de lucro, recaudación ética y gestión de programas</option></select></label>
 <label>Idioma preferido<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es" selected>Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>Tema o pregunta<br><textarea name="topic" rows="4" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
-<p><label><input type="checkbox" name="attest" required> Confirmo que tengo 18 años o más y que esto no contiene nombres, fotos ni datos personales de menores u otras personas.</label></p><p hidden><label>Sitio web <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<p><label><input type="checkbox" name="attest" required> Confirmo que tengo 18 años o más y que esto no contiene nombres, fotos ni datos personales de menores u otras personas.</label></p><p hidden><label>Sitio web <input name="website" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">Enviar</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>Nombre de la organización<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>Nombre de la organización<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>Correo electrónico<br><input enterkeyhint="send" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">Enviar</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>Código de recomendación<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>Código de recomendación<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">Consultar estado</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

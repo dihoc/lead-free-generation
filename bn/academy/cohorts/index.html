@@ -133,18 +133,18 @@
 <h2>Register for a 4-week cohort</h2>
 <p>Four guided weeks: weekly modules, a real community project, question sessions. Free. The start date is emailed when a group in your faculty and language forms.</p>
 <form data-academy-form="cohort" method="post" action="/api/academy/cohort">
-<p><label>পূর্ণ নাম<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<p><label>পূর্ণ নাম<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>ইমেইল<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>অনুষদ<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — শিশু স্বাস্থ্য ও সিসা বিষক্রিয়া প্রতিরোধ</option><option value="EDU">EDU — সম্প্রদায় শিক্ষা ও সিসা-নিরাপদ বিদ্যালয়</option><option value="BAT">BAT — সিসা ব্যাটারির জীবনচক্র, নিরাপদ পুনর্ব্যবহার ও পেশাগত নিরাপত্তা</option><option value="WST">WST — বর্জ্য ব্যবস্থাপনা, EPR ও স্থানীয় পরিবেশ নীতি</option><option value="GIS">GIS — ডেটা, GIS ও পরিবেশগত সংস্পর্শ পর্যবেক্ষণ</option><option value="RES">RES — বৈজ্ঞানিক গবেষণা, লেখা ও প্রমাণ যোগাযোগ</option><option value="NPO">NPO — অলাভজনক নেতৃত্ব, নৈতিক তহবিল সংগ্রহ ও কর্মসূচি ব্যবস্থাপনা</option></select></label>
 <label>পছন্দের ভাষা<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn" selected>বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label>
 <label>আপনি কে<br><select name="audience" autocomplete="off"><option value="teachers">শিক্ষক ও বিদ্যালয়</option><option value="parents">অভিভাবক ও পরিবার</option><option value="officials">কর্মকর্তা</option><option value="enterprises">প্রতিষ্ঠান ও শ্রমিক</option><option value="researchers">গবেষক ও শিক্ষার্থী</option><option value="community">সম্প্রদায় ও NGO</option></select></label></p>
-<p><label>সংস্থার রেফারেল কোড (ঐচ্ছিক)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label></p>
-<p><label><input type="checkbox" name="attest" required> আমি নিশ্চিত করছি আমার বয়স 18+ এবং এতে শিশু বা অন্য কারো নাম, ছবি বা ব্যক্তিগত তথ্য নেই।</label></p><p hidden><label>ওয়েবসাইট <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<p><label>সংস্থার রেফারেল কোড (ঐচ্ছিক)<br><input enterkeyhint="send" name="referral" autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label></p>
+<p><label><input type="checkbox" name="attest" required> আমি নিশ্চিত করছি আমার বয়স 18+ এবং এতে শিশু বা অন্য কারো নাম, ছবি বা ব্যক্তিগত তথ্য নেই।</label></p><p hidden><label>ওয়েবসাইট <input name="website" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">জমা দিন</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="cohort" method="get" action="/api/academy/cohort">
-<p><label>আপনার আবেদন/নিবন্ধন কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>আপনার আবেদন/নিবন্ধন কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="COH-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">অবস্থা দেখুন</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
@@ -154,25 +154,25 @@
 <h2>Academy Live · সম্প্রদায় · দূত</h2>
 <form data-academy-form="events" method="post" action="/api/academy/events">
 <p><label>আমি চাই<br><select name="kind" autocomplete="off"><option value="topic">Academy Live বিষয় প্রস্তাব করুন</option><option value="notify">Academy Live সেশনের খবর দিন</option><option value="community">অনুষদ সম্প্রদায়ে যোগ দিন</option><option value="ambassador">সম্প্রদায় দূত হোন</option></select></label></p>
-<p><label>পূর্ণ নাম<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label>
+<p><label>পূর্ণ নাম<br><input enterkeyhint="next" name="name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>ইমেইল<br><input enterkeyhint="next" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><label>অনুষদ<br><select name="faculty" autocomplete="off"><option value="CHD">CHD — শিশু স্বাস্থ্য ও সিসা বিষক্রিয়া প্রতিরোধ</option><option value="EDU">EDU — সম্প্রদায় শিক্ষা ও সিসা-নিরাপদ বিদ্যালয়</option><option value="BAT">BAT — সিসা ব্যাটারির জীবনচক্র, নিরাপদ পুনর্ব্যবহার ও পেশাগত নিরাপত্তা</option><option value="WST">WST — বর্জ্য ব্যবস্থাপনা, EPR ও স্থানীয় পরিবেশ নীতি</option><option value="GIS">GIS — ডেটা, GIS ও পরিবেশগত সংস্পর্শ পর্যবেক্ষণ</option><option value="RES">RES — বৈজ্ঞানিক গবেষণা, লেখা ও প্রমাণ যোগাযোগ</option><option value="NPO">NPO — অলাভজনক নেতৃত্ব, নৈতিক তহবিল সংগ্রহ ও কর্মসূচি ব্যবস্থাপনা</option></select></label>
 <label>পছন্দের ভাষা<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn" selected>বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
 <p><label>বিষয় বা প্রশ্ন<br><textarea name="topic" rows="4" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
-<p><label><input type="checkbox" name="attest" required> আমি নিশ্চিত করছি আমার বয়স 18+ এবং এতে শিশু বা অন্য কারো নাম, ছবি বা ব্যক্তিগত তথ্য নেই।</label></p><p hidden><label>ওয়েবসাইট <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<p><label><input type="checkbox" name="attest" required> আমি নিশ্চিত করছি আমার বয়স 18+ এবং এতে শিশু বা অন্য কারো নাম, ছবি বা ব্যক্তিগত তথ্য নেই।</label></p><p hidden><label>ওয়েবসাইট <input name="website" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">জমা দিন</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <h2>Organisation referral code</h2>
 <p>Schools, provinces, enterprises and NGOs get their own code to count registrations through their organisation. No commission, no multi-level scheme, no learner data sold.</p>
 <form data-academy-form="referral" method="post" action="/api/academy/referral">
-<p><label>সংস্থার নাম<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>সংস্থার নাম<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>ইমেইল<br><input enterkeyhint="send" name="email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label></p>
 <p><button type="submit">জমা দিন</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-academy-status="referral" method="get" action="/api/academy/referral">
-<p><label>রেফারেল কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>রেফারেল কোড<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="LFG-ORG-XXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">অবস্থা দেখুন</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>

@@ -150,25 +150,25 @@
 <h2>التقدم لتصبح منظمة منتسبة إلى البرنامج</h2>
 <p>إرسال هذا النموذج طلبٌ وليس اعتمادًا. يصدر النظام رمزًا يبدأ بـ AFF-؛ احتفظ به للتحقق من حالتك أدناه. نراجع الطلبات وفق الشروط أعلاه ونتصل بشخص الاتصال لديك.</p>
 <form data-network-form="affiliate" method="post" action="/api/network/affiliate">
-<p><label>اسم المنظمة<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false"></label>
+<p><label>اسم المنظمة<br><input enterkeyhint="next" name="org" required autocomplete="organization" autocapitalize="words" spellcheck="false" type="text"></label>
 <label>الفئة<br><select name="tier" autocomplete="off"><option value="community">Community Affiliate</option><option value="education">Education Affiliate</option><option value="public">Public Sector Affiliate</option><option value="industry">Industry Affiliate</option><option value="observer">Observer</option></select></label></p>
-<p><label>البلد<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false"></label>
-<label>شخص الاتصال (الاسم الكامل)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false"></label></p>
+<p><label>البلد<br><input enterkeyhint="next" name="country" required autocomplete="country-name" autocapitalize="words" spellcheck="false" type="text"></label>
+<label>شخص الاتصال (الاسم الكامل)<br><input enterkeyhint="next" name="contact_name" required autocomplete="name" autocapitalize="words" spellcheck="false" type="text"></label></p>
 <p><label>بريد الاتصال (المؤسسي)<br><input enterkeyhint="next" name="contact_email" type="email" required autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false"></label>
 <label>موقع المنظمة<br><input enterkeyhint="next" name="website" type="url" autocomplete="url" placeholder="https://" inputmode="url" autocapitalize="off" spellcheck="false"></label></p>
-<p><label>مجال العمل<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off"></label></p>
+<p><label>مجال العمل<br><input enterkeyhint="next" name="field" required autocapitalize="words" spellcheck="false" autocomplete="off" type="text"></label></p>
 <p><label>تضارب المصالح الواجب التصريح به (تمويل صناعة الرصاص، الحصص، العقود، العلاقات السياسية؛ اكتب «لا يوجد» إن لم يوجد)<br><textarea name="conflicts" rows="3" maxlength="2000" required autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Industry فقط: أنشطة الرصاص والبطاريات والتراخيص (الفئات الأخرى تترك فارغًا)<br><textarea name="industry_activity" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label>Industry فقط: خارطة طريق قابلة للقياس لسلامة الرصاص مع المحطات (الفئات الأخرى تترك فارغًا)<br><textarea name="industry_plan" rows="3" maxlength="2000" autocomplete="off" autocapitalize="sentences" spellcheck="true"></textarea></label></p>
 <p><label><input type="checkbox" name="public_consent"> إذا اعتُمدنا، نوافق على نشر اسم منظمتنا وفئتها وبلدها ومجال عملها في السجل العام. لا يُنشر بريد الاتصال.</label></p>
 <p><label><input type="checkbox" name="attest" required> أنا مخوّل بالتقدم لهذه المنظمة، والمعلومات صحيحة، ونقبل الالتزامات أعلاه، ولا يحتوي هذا النموذج على أسماء أو صور أو بيانات شخصية لأطفال أو آخرين.</label></p>
 <p><label>اللغة المفضلة<br><select name="language" autocomplete="off"><option value="en">English</option><option value="zh">中文</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar" selected>العربية</option><option value="bn">বাংলা</option><option value="pt">Português</option><option value="ru">Русский</option><option value="ur">اردو</option><option value="id">Bahasa Indonesia</option><option value="vi">Tiếng Việt</option></select></label></p>
-<p hidden><label>موقع المنظمة <input name="website_hp" tabindex="-1" autocomplete="off"></label></p>
+<p hidden><label>موقع المنظمة <input name="website_hp" tabindex="-1" autocomplete="off" type="text"></label></p>
 <p><button type="submit">إرسال الطلب</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
 <form data-network-status="affiliate" method="get" action="/api/network/affiliate">
-<p><label>رمز طلبك<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+<p><label>رمز طلبك<br><input enterkeyhint="send" name="code" required autocomplete="off" placeholder="AFF-XXXXXXXX" autocapitalize="characters" autocorrect="off" spellcheck="false" type="text"></label>
 <button type="submit">التحقق من الحالة</button></p>
 <p data-form-result hidden aria-live="polite"></p>
 </form>
