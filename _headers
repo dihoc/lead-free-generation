@@ -444,6 +444,90 @@
   ! Content-Type
   Content-Type: application/opensearchdescription+xml; charset=utf-8
 
+/assets/search-index*
+  X-Robots-Tag: noindex
+
+/speculation-rules.json
+  X-Robots-Tag: noindex
+
+/humans.txt
+  X-Robots-Tag: noindex
+
+/.well-known/security.txt
+  X-Robots-Tag: noindex
+
+/site.webmanifest
+  X-Robots-Tag: noindex
+
+/opensearch.xml
+  X-Robots-Tag: noindex
+
+/zh/site.webmanifest
+  X-Robots-Tag: noindex
+
+/zh/opensearch.xml
+  X-Robots-Tag: noindex
+
+/hi/site.webmanifest
+  X-Robots-Tag: noindex
+
+/hi/opensearch.xml
+  X-Robots-Tag: noindex
+
+/es/site.webmanifest
+  X-Robots-Tag: noindex
+
+/es/opensearch.xml
+  X-Robots-Tag: noindex
+
+/fr/site.webmanifest
+  X-Robots-Tag: noindex
+
+/fr/opensearch.xml
+  X-Robots-Tag: noindex
+
+/ar/site.webmanifest
+  X-Robots-Tag: noindex
+
+/ar/opensearch.xml
+  X-Robots-Tag: noindex
+
+/bn/site.webmanifest
+  X-Robots-Tag: noindex
+
+/bn/opensearch.xml
+  X-Robots-Tag: noindex
+
+/pt/site.webmanifest
+  X-Robots-Tag: noindex
+
+/pt/opensearch.xml
+  X-Robots-Tag: noindex
+
+/ru/site.webmanifest
+  X-Robots-Tag: noindex
+
+/ru/opensearch.xml
+  X-Robots-Tag: noindex
+
+/ur/site.webmanifest
+  X-Robots-Tag: noindex
+
+/ur/opensearch.xml
+  X-Robots-Tag: noindex
+
+/id/site.webmanifest
+  X-Robots-Tag: noindex
+
+/id/opensearch.xml
+  X-Robots-Tag: noindex
+
+/vi/site.webmanifest
+  X-Robots-Tag: noindex
+
+/vi/opensearch.xml
+  X-Robots-Tag: noindex
+
 /speculation-rules.json
   ! Content-Type
   Content-Type: application/speculationrules+json; charset=utf-8
