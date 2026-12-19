@@ -166,3 +166,6 @@
   Content-Type: application/speculationrules+json; charset=utf-8
   X-Robots-Tag: noindex
 
+/browserconfig.xml
+  X-Robots-Tag: noindex
+
